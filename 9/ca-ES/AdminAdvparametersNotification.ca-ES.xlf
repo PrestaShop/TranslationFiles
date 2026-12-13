@@ -182,6 +182,11 @@
         <target state="final">S'ha produït un error durant la càrrega i la còpia d'arxius.</target>
         <note>File: src/Core/Import/File/FileUploader.php [Line: 79]</note>
       </trans-unit>
+      <trans-unit id="91150f2cf4c2c5e1551838b9b9ea0bf3" approved="yes">
+        <source>Another extra property already stores its values in the same database column. Use the same entity name as the existing property, or a different property name.</source>
+        <target state="final">Una altra propietat addicional ja emmagatzema els vostres valors a la mateixa columna de la base de dades. Utilitzeu el mateix nom d'entitat que la propietat existent, o bé un nom de propietat diferent.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 495]</note>
+      </trans-unit>
       <trans-unit id="96928d6d818f56de18860a85e4a06f43" approved="yes">
         <source>Are you sure you want to delete this entity:</source>
         <target state="final">Segur que voleu suprimir aquesta entitat:</target>
@@ -522,6 +527,11 @@
         <target state="final">No s'han detectat canvis als vostres fitxers.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/system_information.html.twig [Line: 243]</note>
       </trans-unit>
+      <trans-unit id="ca009c501c45582d7faccbec1c86b35f" approved="yes">
+        <source>No database table exists for this entity, so the extra property cannot be created. Check the entity name.</source>
+        <target state="final">No existeix cap taula de base de dades per a aquesta entitat, per la qual cosa no es pot crear la propietat addicional. Comproveu el nom de l'entitat.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 455]</note>
+      </trans-unit>
       <trans-unit id="8c9067e52e4440d8a20e74fdc745b0c6" approved="yes">
         <source>No file was uploaded.</source>
         <target state="final">No s'ha carregat cap fitxer.</target>
@@ -807,6 +817,16 @@
         <target state="final">La ID de client #%d no existeix a la base de dades, i per tant no es pot validar.</target>
         <note>File: controllers/admin/AdminImportController.php [Line: 3067]</note>
       </trans-unit>
+      <trans-unit id="944e3e42b3f96443b82752517320aa99" approved="yes">
+        <source>The database column for this extra property could not be created or updated.</source>
+        <target state="final">La columna de la base de dades d'aquesta propietat addicional no s'ha pogut crear ni modificar.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 475]</note>
+      </trans-unit>
+      <trans-unit id="0c20c0e6f5861da1f9dec64dde85dea3" approved="yes">
+        <source>The default value does not match the field type (or is not one of the allowed choice values).</source>
+        <target state="final">El valor per defecte no coincideix amb el tipus de camp (o no és un dels valors permesos).</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 500]</note>
+      </trans-unit>
       <trans-unit id="cfe45dd92c1b71a640ea19767578f38c" approved="yes">
         <source>The employee must be associated with at least one shop.</source>
         <target state="final">Aquest treballador ha d'estar associat com a mínim a una botiga</target>
@@ -821,6 +841,16 @@
         <source>The extension of your file should be ".csv".</source>
         <target state="final">L'extensió del vostre fitxer hauria de ser ".csv".</target>
         <note>File: src/Core/Import/File/FileUploader.php [Line: 123]</note>
+      </trans-unit>
+      <trans-unit id="22ff9bc2f114bfebfd9f3cf01b880ba9" approved="yes">
+        <source>The extra property definition could not be saved to the registry.</source>
+        <target state="final">No s'ha pogut desar la definició de la propietat addicional al registre.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 470]</note>
+      </trans-unit>
+      <trans-unit id="3a7503d499b4724142b5f21f04ab38f0" approved="yes">
+        <source>The extra property definition could not be saved.</source>
+        <target state="final">No s'ha pogut desar la definició de la propietat addicional.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 450]</note>
       </trans-unit>
       <trans-unit id="9c24ee12582d563f5a24444e4c3f82b4" approved="yes">
         <source>The extra property definition was not found.</source>
@@ -897,6 +927,11 @@
         <target state="final">No es pot sobreescriure el fitxer de configuració.</target>
         <note>File: src/Adapter/Cache/CachingConfiguration.php [Line: 126]</note>
       </trans-unit>
+      <trans-unit id="60955b4b76f55a29540b9e4644e9c199" approved="yes">
+        <source>The store association contains a store that does not exist. Refresh the page and try again.</source>
+        <target state="final">L'associació de botigues conté una botiga que no existeix. Refresqueu la pàgina i torneu-ho a provar.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 490]</note>
+      </trans-unit>
       <trans-unit id="895cd25ab668fac19d9bb499192ba4a0" approved="yes">
         <source>The submitted extra property definition is invalid. Check the form values and try again.</source>
         <target state="final">La definició de la propietat addicional enviada és invàlida. Comproveu els valors del formulari i torneu-ho a provar.</target>
@@ -912,10 +947,20 @@
         <target state="final">El fitxer carregat depassa la directiva upload_max_filesize a php.ini. Si la configuració del vostre servidor ho permet, podeu afegir una directiva al vostre .htaccess.</target>
         <note>File: src/Core/Import/File/FileUploader.php [Line: 100]</note>
       </trans-unit>
+      <trans-unit id="53a5ff10333a649efabf3a1cc864988d" approved="yes">
+        <source>The uploaded file is not a valid import file.</source>
+        <target state="final">El fitxer pujat no és un fitxer d'importació vàlid.</target>
+        <note>File: src/Core/Import/File/FileUploader.php [Line: 125]</note>
+      </trans-unit>
       <trans-unit id="4f12b222c9659d62afa795987259933f" approved="yes">
         <source>The uploaded file was only partially uploaded.</source>
         <target state="final">El fitxer carregat va ser només parcialment carregat.</target>
         <note>File: src/Core/Import/File/FileUploader.php [Line: 109]</note>
+      </trans-unit>
+      <trans-unit id="9fdf939a69b673b5f5de3d1870e985ff" approved="yes">
+        <source>The validation constraints could not be saved: they contain a constraint, an option or a value that is not supported. Use only the constraints and options offered by the validation builder.</source>
+        <target state="final">No s'han pogut desar les restriccions de validació: contenen una restricció, una opció o un valor que no s'admet. Feu servir solament les restriccions i opcions que ofereix el generador de validacions.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 485]</note>
       </trans-unit>
       <trans-unit id="a080a85258618039d010a2136f85e69f" approved="yes">
         <source>There is an empty row in the file that won't be imported.</source>
@@ -932,6 +977,11 @@
         <target state="final">La consulta SQL no ha tornat resultats.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/RequestSql/view.html.twig [Line: 44]</note>
       </trans-unit>
+      <trans-unit id="9b607ff9f77b44e633817d37813060f8" approved="yes">
+        <source>This change would put existing data at risk (type or scope change, size decrease, nullable tightening, or removed choice value) and was refused. Delete and recreate the property instead.</source>
+        <target state="final">Aquest canvi posaria en risc les dades existents (canvi de tipus o abast, disminució de mida, ajustament que permet valors nul·ls o supressió d'un valor d'elecció) i s'ha rebutjat. Suprimeix i recrea la propietat.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 465]</note>
+      </trans-unit>
       <trans-unit id="76974e84d16b3ee889478bf760deb0b6" approved="yes">
         <source>This extra property is managed by a module and cannot be modified from the back office.</source>
         <target state="final">Aquesta propietat addicional està gestionada per un mòdul i no es pot modificar al back office.</target>
@@ -946,6 +996,11 @@
         <source>This key already exists.</source>
         <target state="final">Aquesta clau ja existeix </target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/WebserviceController.php [Line: 365]</note>
+      </trans-unit>
+      <trans-unit id="fb6cb93bd941592399741867a9a5cf1f" approved="yes">
+        <source>This property is already registered on this entity with a different scope. Use the existing scope or delete the existing definition first.</source>
+        <target state="final">Aquesta propietat ja ha estat registrada en aquesta entitat amb un àmbit diferent. Feu servir l'àmbit existent o suprimiu primer la definició existent.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 460]</note>
       </trans-unit>
       <trans-unit id="197f1953efd11637a634a7f9b269eac3" approved="yes">
         <source>To proceed, please upload a file first.</source>
