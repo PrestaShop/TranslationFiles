@@ -42,6 +42,11 @@
         <target state="final">%category_name% (ID: %id%) ei voi tallentaa</target>
         <note>File: src/Adapter/Import/Handler/CategoryImportHandler.php [Line: 285]</note>
       </trans-unit>
+      <trans-unit id="341fc30b0b77b9031b3af5e792fa033f" approved="yes">
+        <source>%count% module-owned definition(s) were skipped and cannot be deleted from the back office.</source>
+        <target state="final">%count% moduulin omistamaa määritystä ohitettiin; niitä ei voi poistaa hallintapaneelista.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 400]</note>
+      </trans-unit>
       <trans-unit id="994e8f1b72a9fe7a9e8949343be6bde7" approved="yes">
         <source>%data% cannot be saved</source>
         <target state="final">%data% ei voi tallentaa</target>
@@ -51,6 +56,11 @@
         <source>%s import</source>
         <target state="final">%s tuonti</target>
         <note>File: src/Adapter/Import/Handler/AbstractImportHandler.php [Line: 299]</note>
+      </trans-unit>
+      <trans-unit id="06ccbe3a1cc58c65a4b559188a5effac" approved="yes">
+        <source>%s is invalid. Please enter an integer between %s and %s.</source>
+        <target state="final">%s on virheellinen. Anna kokonaisluku väliltä %s - %s.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/AdministrationController.php [Line: 199]</note>
       </trans-unit>
       <trans-unit id="5b8f192b08644fdc9fd1fd86bcbbc57b" approved="yes">
         <source>(click to open "Generators" page)</source>
@@ -91,6 +101,16 @@
         <source>A category cannot be its own parent. The parent category ID is either missing or unknown (ID: %1$s).</source>
         <target state="final">Kategoria ei voi olla sen yläkategoria. Yläkategorian ID joko puuttuu tai on tuntematon (ID; %1$s).</target>
         <note>File: src/Adapter/Import/Handler/CategoryImportHandler.php [Line: 402]</note>
+      </trans-unit>
+      <trans-unit id="01e9a0109babd8b4eceda818ec2cac56" approved="yes">
+        <source>A label wording is required when the property is displayed in forms or grids.</source>
+        <target state="final">Otsikkoteksti on pakollinen, kun ominaisuus näytetään lomakkeissa tai listauksissa.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionType.php [Line: 110]</note>
+      </trans-unit>
+      <trans-unit id="7b99c298039291770453f97afb242859" approved="yes">
+        <source>A quick access link to this URL already exists.</source>
+        <target state="final">Tähän URL-osoitteeseen osoittava pikalinkki on jo olemassa.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/QuickAccessController.php [Line: 284]</note>
       </trans-unit>
       <trans-unit id="b8388ec68dcac2402d944fbb3382b0f1" approved="yes">
         <source>Abort import</source>
@@ -142,10 +162,30 @@
         <target state="final">Tapahtui virhe varmuuskopioitaessa. Ei voida paikallistaa kaaviota %s</target>
         <note>File: classes/PrestaShopBackup.php [Line: 261]</note>
       </trans-unit>
+      <trans-unit id="f0cd19d962eccf83b6da85a5c0754c11" approved="yes">
+        <source>An error occurred while creating the API Client.</source>
+        <target state="final">API-asiakkaan luonti epäonnistui virheen vuoksi.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/AdminAPIController.php [Line: 332]</note>
+      </trans-unit>
+      <trans-unit id="c1c3aceb250362ac812a707301c23951" approved="yes">
+        <source>An error occurred while creating the tag.</source>
+        <target state="final">Tunnisteen luomisessa tapahtui virhe.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/ShopParameters/TagController.php [Line: 206]</note>
+      </trans-unit>
+      <trans-unit id="8c0a2789fdadc0101f0a2cec08140b3b" approved="yes">
+        <source>An error occurred while updating the tag.</source>
+        <target state="final">Tunnisteen päivittämisessä tapahtui virhe.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/ShopParameters/TagController.php [Line: 211]</note>
+      </trans-unit>
       <trans-unit id="50844c635a86264cc59d737d532df573" approved="yes">
         <source>An error occurred while uploading / copying the file.</source>
         <target state="final">Tapahtui virhe ladatessa ja kopioitaessa tiedostoa.</target>
         <note>File: src/Core/Import/File/FileUploader.php [Line: 79]</note>
+      </trans-unit>
+      <trans-unit id="91150f2cf4c2c5e1551838b9b9ea0bf3" approved="yes">
+        <source>Another extra property already stores its values in the same database column. Use the same entity name as the existing property, or a different property name.</source>
+        <target state="final">Toinen lisäominaisuus tallentaa jo arvonsa samaan tietokantasarakkeeseen. Käytä samaa entiteetin nimeä kuin olemassa olevassa ominaisuudessa tai eri ominaisuuden nimeä.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 495]</note>
       </trans-unit>
       <trans-unit id="96928d6d818f56de18860a85e4a06f43" approved="yes">
         <source>Are you sure you want to delete this entity:</source>
@@ -227,6 +267,16 @@
         <target state="final">Haluatko varmasti poistaa palvelimen %serverIp%:%serverPort%?</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/memcache_servers.html.twig [Line: 49]</note>
       </trans-unit>
+      <trans-unit id="329e8c024c62a8fcf12fc05d3e6d221c" approved="yes">
+        <source>Duplicate form "%id%" — each form may only be referenced once.</source>
+        <target state="final">Lomake "%id%" on määritetty kahdesti — kuhunkin lomakkeeseen voi viitata vain kerran.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionAdvancedType.php [Line: 85]</note>
+      </trans-unit>
+      <trans-unit id="ecd8b1f09c6d4e89a3c44b9eafeda8d3" approved="yes">
+        <source>Duplicate grid "%id%" — each grid may only be referenced once.</source>
+        <target state="final">Listaus "%id%" on määritetty kahdesti — kuhunkin listaukseen voi viitata vain kerran.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionAdvancedType.php [Line: 89]</note>
+      </trans-unit>
       <trans-unit id="e8b6f82eaf10566aa372329388e13e39" approved="yes">
         <source>EAN-13 "%ean13%" has incorrect value for product with ID %id%.</source>
         <target state="final">Virheellinen EAN13-arvo ("%ean13%") tuotteelle ID: %id%.</target>
@@ -284,7 +334,7 @@
       </trans-unit>
       <trans-unit id="4fc7f05f412a1684ce4996e51ffff7fe" approved="yes">
         <source>Enable the MySQL support on your server.</source>
-        <target state="final">Ota MtSQL-tuki käyttöön palvelimellasi.</target>
+        <target state="final">Ota MySQL-tuki käyttöön palvelimellasi.</target>
         <note>File: src/Adapter/Requirement/CheckRequirements.php [Line: 88]</note>
       </trans-unit>
       <trans-unit id="aa08f94ed008490c748301ea5db9568b" approved="yes">
@@ -337,6 +387,11 @@
         <target state="final">Virhe: Tiedostoon ei voi kirjoittaa. Varmista, että tiedostolle %s on asetettu oikeat oikeudet</target>
         <note>File: src/Core/SqlManager/Configuration/SqlRequestConfiguration.php [Line: 78]</note>
       </trans-unit>
+      <trans-unit id="cb2149fee22deb71d4eca9f25e4ab432" approved="yes">
+        <source>Error: The cookie name is required when the cookie value is set.</source>
+        <target state="final">Virhe: Evästeen arvoa ei voi asettaa ilman nimeä.</target>
+        <note>File: src/Adapter/Debug/DebugModeConfiguration.php [Line: 71]</note>
+      </trans-unit>
       <trans-unit id="4959a069997257077022c1b96b3b8001" approved="yes">
         <source>Errors occurred:</source>
         <target state="final">Tapahtui virheitä:</target>
@@ -346,6 +401,11 @@
         <source>Experimental features are still under development. Enabling them could therefore have unintended consequences and cause data loss.</source>
         <target state="final">Kokeellisia ominaisuuksia kehitetään edelleen. Niiden käyttöönotolla voi siksi olla ei-toivottuja seurauksia ja ne voivat aiheuttaa tietojen menetystä.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/FeatureFlag/index.html.twig [Line: 53]</note>
+      </trans-unit>
+      <trans-unit id="88fe11b7408b39e40eafd2123d4756a6" approved="yes">
+        <source>For security reasons, you cannot delete the Administrator's role.</source>
+        <target state="final">Turvallisuussyistä et voi poistaa Administrator-roolia.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ProfileController.php [Line: 283]</note>
       </trans-unit>
       <trans-unit id="5b739e824ccebf9cd8c5b4ef774c59a7" approved="yes">
         <source>I have read the disclaimer. Please create a new backup.</source>
@@ -377,6 +437,16 @@
         <target state="final">Virheellinen tunniste</target>
         <note>File: classes/PrestaShopBackup.php [Line: 173]</note>
       </trans-unit>
+      <trans-unit id="896a806b97a0a3c930492e9a596a54e6" approved="yes">
+        <source>Invalid JSON: %error%</source>
+        <target state="final">Virheellinen JSON: %error%</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 132]</note>
+      </trans-unit>
+      <trans-unit id="c722fa2e2fb02dcebc2283646cb71a20" approved="yes">
+        <source>Invalid placement position.</source>
+        <target state="final">Virheellinen sijoituspaikka.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyGridPlacementRowType.php [Line: 57]</note>
+      </trans-unit>
       <trans-unit id="f36c9a20c2ce51f491c944e41fde5ace" approved="yes">
         <source>It appears the backup was successful, however you must download and carefully verify the backup file before proceeding.</source>
         <target state="final">Varmuuskopiointi näyttäisi onnistuneen, mutta sinun tulee ladata varmuuskopiotiedosto ja varmistaa sen oikeellisuus huolellisesti ennen jatkamista.</target>
@@ -396,6 +466,11 @@
         <source>Linking accessories...</source>
         <target state="final">Liitetään tarvikkeita...</target>
         <note>File: admin-dev/themes/default/template/controllers/import/modal_import_progress.tpl [Line: 61]</note>
+      </trans-unit>
+      <trans-unit id="8aab8e1b701bde5084c43f76ffbb1a8f" approved="yes">
+        <source>Loading fields…</source>
+        <target state="final">Ladataan kenttiä…</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 184]</note>
       </trans-unit>
       <trans-unit id="118f9dbc8442c6be19dfc0b70d965929" approved="yes">
         <source>Look at your listings to make sure it's all there as you wished.</source>
@@ -432,10 +507,30 @@
         <target state="final">Uusia ominaisuuksia on saatavilla. Kokeile niitä rohkeasti!</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/FeatureFlag/index.html.twig [Line: 23]</note>
       </trans-unit>
+      <trans-unit id="ffb8cd47a38a247c8e843fddc0c40be7" approved="yes">
+        <source>No Admin API operation with URI template "%path%" was detected — the property will not be exposed until such an endpoint exists.</source>
+        <target state="final">Admin API -operaatiota URI-mallilla "%path%" ei havaittu — ominaisuutta ei julkaista ennen kuin tällainen päätepiste on olemassa.</target>
+        <note>File: src/Core/ExtraProperty/Catalog/AssociationExistenceChecker.php [Line: 138]</note>
+      </trans-unit>
+      <trans-unit id="38686ce8ef9c3dd9300de73ee85008da" approved="yes">
+        <source>No back-office form with id "%formId%" was detected — the placement will be ignored until such a form exists.</source>
+        <target state="final">Hallintapaneelin lomaketta tunnuksella "%formId%" ei havaittu — sijoitus ohitetaan, kunnes tällainen lomake on olemassa.</target>
+        <note>File: src/Core/ExtraProperty/Catalog/AssociationExistenceChecker.php [Line: 69]</note>
+      </trans-unit>
+      <trans-unit id="a08f259941cb5e859e241c0212092fd5" approved="yes">
+        <source>No back-office grid with id "%gridId%" was detected — the placement will be ignored until such a grid exists.</source>
+        <target state="final">Hallintapaneelin listausta tunnuksella "%gridId%" ei havaittu — sijoitus ohitetaan, kunnes tällainen listaus on olemassa.</target>
+        <note>File: src/Core/ExtraProperty/Catalog/AssociationExistenceChecker.php [Line: 95]</note>
+      </trans-unit>
       <trans-unit id="4757718002cbae6feee5c372b66b6a29" approved="yes">
         <source>No change has been detected in your files.</source>
         <target state="final">Tiedostoissasi ei löydetty muutoksia.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/system_information.html.twig [Line: 243]</note>
+      </trans-unit>
+      <trans-unit id="ca009c501c45582d7faccbec1c86b35f" approved="yes">
+        <source>No database table exists for this entity, so the extra property cannot be created. Check the entity name.</source>
+        <target state="final">Tälle entiteetille ei ole tietokantataulua, joten lisäominaisuutta ei voi luoda. Tarkista entiteetin nimi.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 455]</note>
       </trans-unit>
       <trans-unit id="8c9067e52e4440d8a20e74fdc745b0c6" approved="yes">
         <source>No file was uploaded.</source>
@@ -451,6 +546,11 @@
         <source>No valid tables were found to backup.</source>
         <target state="final">Tauluja ei löydy varmuuskopioitavaksi.</target>
         <note>File: classes/PrestaShopBackup.php [Line: 315]</note>
+      </trans-unit>
+      <trans-unit id="16c0ffb063c880778dbeddcd7143c227" approved="yes">
+        <source>Not in catalog</source>
+        <target state="final">Ei luettelossa</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 370]</note>
       </trans-unit>
       <trans-unit id="418dde4b22e22a725e75b2819c0373b2" approved="yes">
         <source>Note that the Category import does not support having two categories with the same name.</source>
@@ -502,10 +602,30 @@
         <target state="final">Tuote #%id%: kuvaa (%url%) ei voi tallentaa.</target>
         <note>File: src/Adapter/Import/Handler/ProductImportHandler.php [Line: 1105]</note>
       </trans-unit>
+      <trans-unit id="0d96ef3283e08deb509dfe7bdf2a03ef" approved="yes">
+        <source>Product with reference %1$s (ID: %2$s) could not be saved because the product name is missing.</source>
+        <target state="final">Tuotetta (%1$s, ID: %2$s) ei voitu tallentaa, koska sille ei ole määritetty nimeä.</target>
+        <note>File: controllers/admin/AdminImportController.php [Line: 1535]</note>
+      </trans-unit>
+      <trans-unit id="1ab2368d1bd33a9b66abd347d1c9b530" approved="yes">
+        <source>Registered by the module "%module%" — definitions owned by modules are read-only.</source>
+        <target state="final">Moduulin "%module%" rekisteröimä — moduulien omistamat määritykset ovat vain luettavissa.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 22]</note>
+      </trans-unit>
       <trans-unit id="4798b868d51d8e259321deff0452c0f9" approved="yes">
         <source>Rewrite link for %1$s (ID %2$s): re-written as %3$s.</source>
         <target state="final">Uudelleenkirjoituslinkki %1$s (ID: %2$s): uudelleenkirjoitettu %3$s.</target>
         <note>File: src/Adapter/Import/Handler/ProductImportHandler.php [Line: 737]</note>
+      </trans-unit>
+      <trans-unit id="c64f03a0316f495425715feacdddb42a" approved="yes">
+        <source>Set write permissions for the "app/Resources/translations/" folder and subfolders, recursively.</source>
+        <target state="final">Aseta kirjoitusoikeudet "app/Resources/translations/"-kansiolle ja alikansioille, rekursiivisesti.</target>
+        <note>File: src/Adapter/Requirement/CheckRequirements.php [Line: 100]</note>
+      </trans-unit>
+      <trans-unit id="c0bda45f4bd14c8138cc5107c813167f" approved="yes">
+        <source>Set write permissions for the "app/config/" folder and subfolders, recursively.</source>
+        <target state="final">Aseta kirjoitusoikeudet "app/config/"-kansiolle ja alikansioille, rekursiivisesti.</target>
+        <note>File: src/Adapter/Requirement/CheckRequirements.php [Line: 99]</note>
       </trans-unit>
       <trans-unit id="d667dd7ea28dcabe347120a1ea277658" approved="yes">
         <source>Set write permissions for the "cache" folder.</source>
@@ -551,6 +671,16 @@
         <source>Set write permissions for the "themes/%s/cache/" folder and subfolders, recursively.</source>
         <target state="final">Anna kirjoitusoikeudet "themes/%s/cache/"-kansiolle ja alikansioille, rekursiivisesti.</target>
         <note>File: src/Adapter/Requirement/CheckRequirements.php [Line: 96]</note>
+      </trans-unit>
+      <trans-unit id="9c56996f2d8597e1f4ff15556128ee7d" approved="yes">
+        <source>Set write permissions for the "themes/%s/lang/" folder and subfolders, recursively.</source>
+        <target state="final">Aseta kirjoitusoikeudet "themes/%s/lang/"-kansiolle ja alikansioille, rekursiivisesti.</target>
+        <note>File: src/Adapter/Requirement/CheckRequirements.php [Line: 97]</note>
+      </trans-unit>
+      <trans-unit id="cf707d7f4da3b1134a8c9470fae8720c" approved="yes">
+        <source>Set write permissions for the "themes/%s/pdf/lang/" folder and subfolders, recursively.</source>
+        <target state="final">Aseta kirjoitusoikeudet "themes/%s/pdf/lang/"-kansiolle ja alikansioille, rekursiivisesti.</target>
+        <note>File: src/Adapter/Requirement/CheckRequirements.php [Line: 98]</note>
       </trans-unit>
       <trans-unit id="fed1803fba6b27ae43103e333a5600eb" approved="yes">
         <source>Set write permissions for the "translations" folder and subfolders.</source>
@@ -647,6 +777,11 @@
         <target state="final">Asetus "SameSite=None" on käytettävissä vain suojatussa tilassa.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/AdministrationController.php [Line: 193]</note>
       </trans-unit>
+      <trans-unit id="b5e7329ccd32fd63175163357c4d2632" approved="yes">
+        <source>The URL must point to a back office page (must start with "index.php").</source>
+        <target state="final">URL-osoitteen on osoitettava hallintapaneelin sivulle (sen on alettava merkkijonolla "index.php").</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/QuickAccess/QuickAccessType.php [Line: 69]</note>
+      </trans-unit>
       <trans-unit id="fe7ff4ed0a66abe86361ba0f8d6e919a" approved="yes">
         <source>The backup file does not exist</source>
         <target state="final">Varmuuskopiotiedostoa ei ole olemassa</target>
@@ -667,6 +802,11 @@
         <target state="final">Vahvistusviestiä ei voitu lähettää, mutta tuonti onnistui. Hyvä!</target>
         <note>File: controllers/admin/AdminImportController.php [Line: 4208]</note>
       </trans-unit>
+      <trans-unit id="b0df7a86aa1ae776ccf35e2cd0445f8f" approved="yes">
+        <source>The constraint name is required.</source>
+        <target state="final">Rajoitteen nimi on pakollinen.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyConstraintRowType.php [Line: 73]</note>
+      </trans-unit>
       <trans-unit id="608ec99cc3ef74d962769c1958a1fa62" approved="yes">
         <source>The customer ID #%d does not exist in the database, and therefore cannot be saved.</source>
         <target state="final">Asiakastunnistetta #%d ei löydy tietokannasta eikä sitä voi täten tallettaa.</target>
@@ -677,15 +817,70 @@
         <target state="final">Asiakastunnistetta id #%d ei löydy tietokannasta eikä sitä voi siitä syystä vahvistaa.</target>
         <note>File: controllers/admin/AdminImportController.php [Line: 3067]</note>
       </trans-unit>
+      <trans-unit id="944e3e42b3f96443b82752517320aa99" approved="yes">
+        <source>The database column for this extra property could not be created or updated.</source>
+        <target state="final">Tämän lisäominaisuuden tietokantasaraketta ei voitu luoda tai päivittää.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 475]</note>
+      </trans-unit>
+      <trans-unit id="0c20c0e6f5861da1f9dec64dde85dea3" approved="yes">
+        <source>The default value does not match the field type (or is not one of the allowed choice values).</source>
+        <target state="final">Oletusarvo ei vastaa kentän tyyppiä (tai se ei ole yksi sallituista valinta-arvoista).</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 500]</note>
+      </trans-unit>
       <trans-unit id="cfe45dd92c1b71a640ea19767578f38c" approved="yes">
         <source>The employee must be associated with at least one shop.</source>
         <target state="final">Työntekijä tulee liittää ainakin yhteen kauppaan.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/EmployeeController.php [Line: 436]</note>
       </trans-unit>
+      <trans-unit id="61756a6d6d90e8eb32468a9e2dc80a95" approved="yes">
+        <source>The endpoint path is required.</source>
+        <target state="final">Päätepisteen polku on pakollinen.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyApiPlacementRowType.php [Line: 60]</note>
+      </trans-unit>
       <trans-unit id="519a3cfe5400ef0f781671c700aaed05" approved="yes">
         <source>The extension of your file should be ".csv".</source>
         <target state="final">Tiedostotyyppi tulee olla ".csv".</target>
         <note>File: src/Core/Import/File/FileUploader.php [Line: 123]</note>
+      </trans-unit>
+      <trans-unit id="22ff9bc2f114bfebfd9f3cf01b880ba9" approved="yes">
+        <source>The extra property definition could not be saved to the registry.</source>
+        <target state="final">Lisäominaisuuden määritystä ei voitu tallentaa rekisteriin.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 470]</note>
+      </trans-unit>
+      <trans-unit id="3a7503d499b4724142b5f21f04ab38f0" approved="yes">
+        <source>The extra property definition could not be saved.</source>
+        <target state="final">Lisäominaisuuden määritystä ei voitu tallentaa.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 450]</note>
+      </trans-unit>
+      <trans-unit id="9c24ee12582d563f5a24444e4c3f82b4" approved="yes">
+        <source>The extra property definition was not found.</source>
+        <target state="final">Lisäominaisuuden määritystä ei löytynyt.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 444]</note>
+      </trans-unit>
+      <trans-unit id="ffccf8f3737fd905f76b2f7c7283169e" approved="yes">
+        <source>The form identifier is required.</source>
+        <target state="final">Lomakkeen tunnus on pakollinen.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyFormPlacementRowType.php [Line: 75]</note>
+      </trans-unit>
+      <trans-unit id="e97331b344525b2f2292dcb052bff95c" approved="yes">
+        <source>The form options are not compatible with the form field type: the field could not be built. Fix the "Advanced form integration" card and try again.</source>
+        <target state="final">Lomakkeen asetukset eivät ole yhteensopivia lomakekentän tyypin kanssa: kenttää ei voitu muodostaa. Korjaa "Edistynyt lomakeintegraatio" -osio ja yritä uudelleen.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 480]</note>
+      </trans-unit>
+      <trans-unit id="269935d0b4839194b169775568d2dc5e" approved="yes">
+        <source>The form options must be a valid JSON object.</source>
+        <target state="final">Lomakkeen asetusten on oltava kelvollinen JSON-objekti.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionType.php [Line: 146]</note>
+      </trans-unit>
+      <trans-unit id="1858270d6067e7250d67ab6a61b36bfe" approved="yes">
+        <source>The grid "%gridId%" has no column with id "%columnId%" — the extra column will be appended at the default position instead.</source>
+        <target state="final">Listauksessa "%gridId%" ei ole saraketta tunnuksella "%columnId%" — lisäsarake lisätään sen sijaan oletuspaikkaan.</target>
+        <note>File: src/Core/ExtraProperty/Catalog/AssociationExistenceChecker.php [Line: 105]</note>
+      </trans-unit>
+      <trans-unit id="b91c6da7f28d12aa1602c2d376b502f0" approved="yes">
+        <source>The grid identifier is required.</source>
+        <target state="final">Listauksen tunnus on pakollinen.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyGridPlacementRowType.php [Line: 72]</note>
       </trans-unit>
       <trans-unit id="af395851b27882221a6df82c727bca3e" approved="yes">
         <source>The import directory doesn't exist. Please check your file path.</source>
@@ -696,6 +891,11 @@
         <source>The import directory must be writable (CHMOD 755 / 777).</source>
         <target state="final">Tuontikansiolla pitää olla kirjoitusoikeudet (CHMOD 755 / 777).</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ImportController.php [Line: 379]</note>
+      </trans-unit>
+      <trans-unit id="1ffbb6a3722eb0c39784c1c646e104cd" approved="yes">
+        <source>The import file cannot be read.</source>
+        <target state="final">Tuontitiedostoa ei voida lukea.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ImportDataConfigurationController.php [Line: 64]</note>
       </trans-unit>
       <trans-unit id="c3ecc0e8b4dc11a1d2c66d81439b4a42" approved="yes">
         <source>The limit chosen is larger than the server's maximum upload limit. Please increase the limits of your server.</source>
@@ -727,6 +927,16 @@
         <target state="final">Asetustiedostoa ei voida uudelleenkirjoittaa.</target>
         <note>File: src/Adapter/Cache/CachingConfiguration.php [Line: 126]</note>
       </trans-unit>
+      <trans-unit id="60955b4b76f55a29540b9e4644e9c199" approved="yes">
+        <source>The store association contains a store that does not exist. Refresh the page and try again.</source>
+        <target state="final">Kauppaliitos sisältää kaupan, jota ei ole olemassa. Päivitä sivu ja yritä uudelleen.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 490]</note>
+      </trans-unit>
+      <trans-unit id="895cd25ab668fac19d9bb499192ba4a0" approved="yes">
+        <source>The submitted extra property definition is invalid. Check the form values and try again.</source>
+        <target state="final">Lähetetty lisäominaisuuden määritys on virheellinen. Tarkista lomakkeen arvot ja yritä uudelleen.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 513]</note>
+      </trans-unit>
       <trans-unit id="0bedafc96db94da3f85caa7101944eb5" approved="yes">
         <source>The uploaded file exceeds the post_max_size directive in php.ini. If your server configuration allows it, you may add a directive in your .htaccess, for example:</source>
         <target state="final">Lähetetty tiedosto ylittää post_max_size arvon (php.ini). Jos palvelimesi tukee sitä, voit tehdä määrityksen .htaccess-tiedostossa, kuten esimerkiksi:</target>
@@ -737,10 +947,20 @@
         <target state="final">Lähetetty tiedosto ylittää upload_max_filesize arvon (php.ini). Jos palvelimesi tukee sitä, voit tehdä määrityksen .htaccess tiedostossa.</target>
         <note>File: src/Core/Import/File/FileUploader.php [Line: 100]</note>
       </trans-unit>
+      <trans-unit id="53a5ff10333a649efabf3a1cc864988d" approved="yes">
+        <source>The uploaded file is not a valid import file.</source>
+        <target state="final">Lähetetty tiedosto ei ole kelvollinen tuontitiedosto.</target>
+        <note>File: src/Core/Import/File/FileUploader.php [Line: 125]</note>
+      </trans-unit>
       <trans-unit id="4f12b222c9659d62afa795987259933f" approved="yes">
         <source>The uploaded file was only partially uploaded.</source>
         <target state="final">Tiedostoa ei ladattu kokonaisuudessaan.</target>
         <note>File: src/Core/Import/File/FileUploader.php [Line: 109]</note>
+      </trans-unit>
+      <trans-unit id="9fdf939a69b673b5f5de3d1870e985ff" approved="yes">
+        <source>The validation constraints could not be saved: they contain a constraint, an option or a value that is not supported. Use only the constraints and options offered by the validation builder.</source>
+        <target state="final">Validointirajoitteita ei voitu tallentaa: ne sisältävät rajoitteen, asetuksen tai arvon, jota ei tueta. Käytä vain validointityökalun tarjoamia rajoitteita ja asetuksia.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 485]</note>
       </trans-unit>
       <trans-unit id="a080a85258618039d010a2136f85e69f" approved="yes">
         <source>There is an empty row in the file that won't be imported.</source>
@@ -757,6 +977,16 @@
         <target state="final">Tällä SQL-kyselyllä ei löytynyt tuloksia.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/RequestSql/view.html.twig [Line: 44]</note>
       </trans-unit>
+      <trans-unit id="9b607ff9f77b44e633817d37813060f8" approved="yes">
+        <source>This change would put existing data at risk (type or scope change, size decrease, nullable tightening, or removed choice value) and was refused. Delete and recreate the property instead.</source>
+        <target state="final">Tämä muutos vaarantaisi olemassa olevat tiedot (tyypin tai laajuuden muutos, koon pienennys, NULL-arvojen kieltäminen tai valinta-arvon poisto), joten se hylättiin. Poista ominaisuus ja luo se uudelleen.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 465]</note>
+      </trans-unit>
+      <trans-unit id="76974e84d16b3ee889478bf760deb0b6" approved="yes">
+        <source>This extra property is managed by a module and cannot be modified from the back office.</source>
+        <target state="final">Tätä lisäominaisuutta hallitsee moduuli, eikä sitä voi muokata hallintapaneelista.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 518]</note>
+      </trans-unit>
       <trans-unit id="4d247cbe2dbd06ce20b9affd635e7982" approved="yes">
         <source>This function only backs up your database, not your files.</source>
         <target state="final">Tämä toiminto varmuuskopioi vain tietokantasi, ei tiedostojasi.</target>
@@ -766,6 +996,11 @@
         <source>This key already exists.</source>
         <target state="final">Avain löytyy ennestään.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/WebserviceController.php [Line: 365]</note>
+      </trans-unit>
+      <trans-unit id="fb6cb93bd941592399741867a9a5cf1f" approved="yes">
+        <source>This property is already registered on this entity with a different scope. Use the existing scope or delete the existing definition first.</source>
+        <target state="final">Tämä ominaisuus on jo rekisteröity tälle entiteetille eri laajuudella. Käytä olemassa olevaa laajuutta tai poista ensin olemassa oleva määritys.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ExtraPropertyDefinitionController.php [Line: 460]</note>
       </trans-unit>
       <trans-unit id="197f1953efd11637a634a7f9b269eac3" approved="yes">
         <source>To proceed, please upload a file first.</source>
@@ -816,6 +1051,11 @@
         <source>Updated files</source>
         <target state="final">Päivitetyt tiedostot</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/system_information.html.twig [Line: 241]</note>
+      </trans-unit>
+      <trans-unit id="cc4bf3e36714c7ce1b5c2d64c51d4c9b" approved="yes">
+        <source>Valid JSON</source>
+        <target state="final">Kelvollinen JSON</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 131]</note>
       </trans-unit>
       <trans-unit id="6e17621d481059924339f91ed431a116" approved="yes">
         <source>Validating data...</source>
@@ -869,7 +1109,7 @@
       </trans-unit>
       <trans-unit id="a375d9230fd61b4a70ac109ab7b11082" approved="yes">
         <source>You cannot edit the SuperAdmin profile.</source>
-        <target state="final">Pääkäyttäjän tiliä (ns. "SuperAdmin -tili") ei ole mahdollista poistaa!</target>
+        <target state="final">SuperAdmin-profiilia ei voi muokata.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/EmployeeController.php [Line: 282]</note>
       </trans-unit>
       <trans-unit id="e7cd23389f09dae6b4e79d876849a83d" approved="yes">

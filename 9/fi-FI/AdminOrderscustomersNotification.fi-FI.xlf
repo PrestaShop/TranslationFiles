@@ -2,10 +2,20 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
   <file original="Admin.Orderscustomers.Notification.xlf" source-language="en" target-language="fi" datatype="plaintext">
     <body>
+      <trans-unit id="c7482ebf23122c67ab318991104558e3" approved="yes">
+        <source>%class% requires at least one shipment ID.</source>
+        <target state="final">%class% vaatii vähintään yhden lähetystunnuksen.</target>
+        <note>File: src/Adapter/PDF/ShipmentDeliverySlipPdfGenerator.php [Line: 52]</note>
+      </trans-unit>
       <trans-unit id="c0498039cc042a1109b53933dc33b2e7" approved="yes">
         <source>A default customer group must be selected in group box.</source>
         <target state="final">Oletusasiakasryhmä pitää valita ryhmälaatikosta.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Customer/CustomerController.php [Line: 944]</note>
+      </trans-unit>
+      <trans-unit id="50d268f2b383ed10c280a1ac7f090fc0" approved="yes">
+        <source>A merchandise return must contain at least one product.</source>
+        <target state="final">Palautuksessa on oltava vähintään yksi tuote.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/CustomerService/OrderReturnController.php [Line: 257]</note>
       </trans-unit>
       <trans-unit id="1923e1e610686f1182bf54f573b86921" approved="yes">
         <source>A partial refund was successfully created.</source>
@@ -27,6 +37,11 @@
         <target state="final">Tälle sähköpostiosoitteelle on luotu jo asiakastili:</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/EmployeeController.php [Line: 448]</note>
       </trans-unit>
+      <trans-unit id="a4123555a2d41b94560ea6eb8259bf40" approved="yes">
+        <source>An error occured while fulfilling shipment</source>
+        <target state="final">Lähetyksen lähetetyksi merkitsemisessä tapahtui virhe</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 875]</note>
+      </trans-unit>
       <trans-unit id="18893a82469e2cd9492fc8d46fa8ac01" approved="yes">
         <source>An error occurred while changing the status for order #%d, or we were unable to send an email to the customer.</source>
         <target state="final">Virhe vaihtaessa tilauksen #%d tilaa tai asiakkaalle ei voinut lähettää sähköpostia.</target>
@@ -47,9 +62,19 @@
         <target state="final">Virhe lähetettäessä sähköpostia asiakkaalle.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 2309]</note>
       </trans-unit>
+      <trans-unit id="4c264429703fa66786e0345deebeedf4" approved="yes">
+        <source>An error occurred while trying to delete the merchandise return.</source>
+        <target state="final">Palautuksen poistamisessa tapahtui virhe.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/CustomerService/OrderReturnController.php [Line: 272]</note>
+      </trans-unit>
+      <trans-unit id="f1258643e8370b8fa5fa530927613c94" approved="yes">
+        <source>An error occurred while trying to remove a product from the merchandise return.</source>
+        <target state="final">Tuotteen poistamisessa palautuksesta tapahtui virhe.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/CustomerService/OrderReturnController.php [Line: 262]</note>
+      </trans-unit>
       <trans-unit id="dc30c095a6e57c3146babe8f9088984f" approved="yes">
         <source>An error occurred while trying to update merchandise return.</source>
-        <target state="final">Tapahtui virhe, palautuksen luonnissa.</target>
+        <target state="final">Tapahtui virhe palautuksen päivittämisessä.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/CustomerService/OrderReturnController.php [Line: 252]</note>
       </trans-unit>
       <trans-unit id="beaa75cbedc3443661b894ed66c76b13" approved="yes">
@@ -59,12 +84,12 @@
       </trans-unit>
       <trans-unit id="b3d571edf77b87b3be5cb3db48d88aa6" approved="yes">
         <source>An error occurred. Your message was not sent. Please contact your system administrator.</source>
-        <target state="final">Virhe: Viestiä ei voitu lähettää</target>
+        <target state="final">Tapahtui virhe. Viestiäsi ei lähetetty. Ota yhteyttä järjestelmän ylläpitäjään.</target>
         <note>File: controllers/admin/AdminCustomerThreadsController.php [Line: 485]</note>
       </trans-unit>
       <trans-unit id="a536fd360caf34452a84d97775aeb74a" approved="yes">
         <source>An order message with the same name already exists in %s.</source>
-        <target state="final">Annettu nimi on jo käytössä %s.</target>
+        <target state="final">Samanniminen tilausviesti on jo olemassa (%s).</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/CustomerService/OrderMessageController.php [Line: 240]</note>
       </trans-unit>
       <trans-unit id="e2103a9e878a2280b3163e5ee098cbdf" approved="yes">
@@ -86,6 +111,16 @@
         <source>Cannot create message in a new thread.</source>
         <target state="final">Ei voi luoda viestiä uudessa ketjussa.</target>
         <note>File: controllers/admin/AdminCustomerThreadsController.php [Line: 1098]</note>
+      </trans-unit>
+      <trans-unit id="9c118b2bea17d0237608a634507f9caf" approved="yes">
+        <source>Choose the products you wish to combine into another shipment. These products will be moved from their current shipment to the selected destination shipment.</source>
+        <target state="final">Valitse tuotteet, jotka haluat yhdistää toiseen lähetykseen. Nämä tuotteet siirretään nykyisestä lähetyksestään valittuun kohdelähetykseen.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/merge_shipment_form.html.twig [Line: 24]</note>
+      </trans-unit>
+      <trans-unit id="68d199965a726b3f85b8e42e4f5a6343" approved="yes">
+        <source>Choose the products you wish to separate into new, distinct shipments. These products will be moved from their original shipment.</source>
+        <target state="final">Valitse tuotteet, jotka haluat erottaa uusiksi, erillisiksi lähetyksiksi. Nämä tuotteet siirretään alkuperäisestä lähetyksestään.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/split_shipment_form.html.twig [Line: 21]</note>
       </trans-unit>
       <trans-unit id="14542f5997c4a02d4276da364657f501" approved="yes">
         <source>Direct link</source>
@@ -134,7 +169,7 @@
       </trans-unit>
       <trans-unit id="9178a1a9fc82617864593a784163d86a" approved="yes">
         <source>Invalid "From" date</source>
-        <target state="final">Virheellinen \"Alkaen\"-päivä</target>
+        <target state="final">Virheellinen "Alkaen"-päivä</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/Invoices/InvoicesByDateDataProvider.php [Line: 66]</note>
       </trans-unit>
       <trans-unit id="915bd2c5cf6e420095a64d309e443849" approved="yes">
@@ -154,7 +189,7 @@
       </trans-unit>
       <trans-unit id="e1e95b3cea70730a922b35808ca3dce3" approved="yes">
         <source>Invalid new order status</source>
-        <target state="final">Uuden tilauksen tila on virheellinen</target>
+        <target state="final">Tilauksen uusi tila on virheellinen</target>
         <note>File: classes/order/OrderHistory.php [Line: 263]</note>
       </trans-unit>
       <trans-unit id="fb31a2cb28ec3e7dee5df6dce5e1a68f" approved="yes">
@@ -187,6 +222,11 @@
         <target state="final">Tällä tunnisteella ei löytynyt ostoskoria:</target>
         <note>File: controllers/admin/AdminSearchController.php [Line: 183]</note>
       </trans-unit>
+      <trans-unit id="74a72e017429d21a61cf0c0e98b20469" approved="yes">
+        <source>No change is persisted until you click Save.</source>
+        <target state="final">Muutoksia ei tallenneta ennen kuin napsautat Tallenna.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/CustomerService/OrderReturn/Blocks/form.html.twig [Line: 114]</note>
+      </trans-unit>
       <trans-unit id="afdbd71037839ec5a581febacab7bad7" approved="yes">
         <source>No customers found</source>
         <target state="final">Asiakkaita ei löytynyt</target>
@@ -194,7 +234,7 @@
       </trans-unit>
       <trans-unit id="3ffd1b6c5e4ab9c98104475480477307" approved="yes">
         <source>No delivery slip was found for this period.</source>
-        <target state="final">Ei vahvistuksia valitulla jaksolla.</target>
+        <target state="final">Tältä ajalta ei löytynyt toimituskuitteja.</target>
         <note>File: src/Adapter/Order/Delivery/SlipPdfConfiguration.php [Line: 56]</note>
       </trans-unit>
       <trans-unit id="f775c161c8662af8f70a128ad5779036" approved="yes">
@@ -219,7 +259,7 @@
       </trans-unit>
       <trans-unit id="14c7a12fdbf437a0545aed3365ce3f84" approved="yes">
         <source>No merchandise returned yet</source>
-        <target state="final">Kauppias ei ole vielä tehnyt hyvitystä</target>
+        <target state="final">Tuotteita ei ole vielä palautettu</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/merchandise_returns.html.twig [Line: 33]</note>
       </trans-unit>
       <trans-unit id="16f2adf6c4fd1317acba5871267a60f2" approved="yes">
@@ -229,12 +269,12 @@
       </trans-unit>
       <trans-unit id="cdbb58c797028e137b1ebf1dcc9efe92" approved="yes">
         <source>No order slips were found for this period.</source>
-        <target state="final">Ei tilausvahvistuksia tälle ajalle.</target>
+        <target state="final">Tältä ajalta ei löytynyt hyvityslaskuja.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/CreditSlipController.php [Line: 162]</note>
       </trans-unit>
       <trans-unit id="57bf4b0dd7dd3e5af10533785a343f88" approved="yes">
         <source>No order slips were found.</source>
-        <target state="final">Tilaushyvityksiä ei löytynyt.</target>
+        <target state="final">Hyvityslaskuja ei löytynyt.</target>
         <note>File: controllers/admin/AdminPdfController.php [Line: 119]</note>
       </trans-unit>
       <trans-unit id="5844cf5e9f752e6eb7cc1166a3022183" approved="yes">
@@ -284,7 +324,7 @@
       </trans-unit>
       <trans-unit id="2a11327ffe3e46a9ffadddf38b4b9fff" approved="yes">
         <source>Please enter a maximum quantity of [1].</source>
-        <target state="final">Anna enimmäismäärä [1].</target>
+        <target state="final">Syötä määräksi enintään [1].</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 2367]</note>
       </trans-unit>
       <trans-unit id="d31c479bcda04bd5b859f7cff371c3d0" approved="yes">
@@ -304,7 +344,7 @@
       </trans-unit>
       <trans-unit id="2e66149518ba8dc45a9e51c4f153cebf" approved="yes">
         <source><![CDATA[Please note that carrier change will not recalculate your shipping costs, if you want to change this please visit Shop Parameters > Order Settings]]></source>
-        <target state="final"><![CDATA[Huomaa, että kuljetusliikkeen vaihto ei laske uudestaan toimituskustanuksiasi. Jos haluat muuttaa tätä, siirry kohtaan Myymälän asetukset > Tilausasetukset]]></target>
+        <target state="final"><![CDATA[Huomaa, että kuljetusliikkeen vaihto ei laske uudestaan toimituskustanuksiasi. Jos haluat muuttaa tätä, siirry kohtaan Kaupan asetukset > Tilausasetukset]]></target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/Modal/update_shipping_modal.html.twig [Line: 22]</note>
       </trans-unit>
       <trans-unit id="97f014aa339f5b37951f100fb1a086d8" approved="yes">
@@ -327,10 +367,30 @@
         <target state="final">Etsitään tuotteita</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/Create/cart.html.twig [Line: 30]</note>
       </trans-unit>
+      <trans-unit id="63bc73a8d5d3a542e2df2ca701864dda" approved="yes">
+        <source>Select an existing shipment to add the chosen products. Only shipments without a tracking number and not yet shipped are available.</source>
+        <target state="final">Valitse olemassa oleva lähetys, johon valitut tuotteet lisätään. Vain lähetykset, joilla ei ole seurantanumeroa ja joita ei ole vielä lähetetty, ovat käytettävissä.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/merge_shipment_form.html.twig [Line: 85]</note>
+      </trans-unit>
+      <trans-unit id="e5bd2646e708767c77375896ead2d26e" approved="yes">
+        <source>Select the carrier that will be responsible for shipping the newly created shipment(s) containing the selected products.</source>
+        <target state="final">Valitse toimitustapa, jolla valitut tuotteet sisältävät uudet lähetykset toimitetaan.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/split_shipment_form.html.twig [Line: 88]</note>
+      </trans-unit>
       <trans-unit id="0e6becfb4c6566c35a8fda2d94891c70" approved="yes">
         <source>Shipping discount value cannot exceed the total price of this order.</source>
-        <target state="final">Alennus ei voi olla suurempi kuin tilauksen kokonaishinta.</target>
+        <target state="final">Toimitusalennus ei voi olla suurempi kuin tilauksen kokonaishinta.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 2350]</note>
+      </trans-unit>
+      <trans-unit id="d9770c44bc420a10b0e3d0958b48ce52" approved="yes">
+        <source>Some merchandise returns could not be deleted.</source>
+        <target state="final">Joitakin palautuksia ei voitu poistaa.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/CustomerService/OrderReturnController.php [Line: 277]</note>
+      </trans-unit>
+      <trans-unit id="db8e51088cbaa601710b424a5023f3fb" approved="yes">
+        <source>Some products could not be removed from the merchandise return.</source>
+        <target state="final">Joitakin tuotteita ei voitu poistaa palautuksesta.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/CustomerService/OrderReturnController.php [Line: 267]</note>
       </trans-unit>
       <trans-unit id="4174f012bc63b679f092acd1a933bf5c" approved="yes">
         <source>The email was sent to your customer.</source>
@@ -389,13 +449,28 @@
       </trans-unit>
       <trans-unit id="265b2b7a9f792e941faac362bc37f30b" approved="yes">
         <source>The product was successfully returned.</source>
-        <target state="final">Tuote on palautettu  onnistuneesti.</target>
+        <target state="final">Tuote on palautettu onnistuneesti.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 1073]</note>
+      </trans-unit>
+      <trans-unit id="50a716ef8c87fa70bec79e76b915f944" approved="yes">
+        <source>The return PDF is only available when the return is waiting for the package.</source>
+        <target state="final">Palautuksen PDF on saatavilla vain, kun palautus on tilassa "Odottaa pakettia".</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/CustomerService/OrderReturnController.php [Line: 162]</note>
       </trans-unit>
       <trans-unit id="6ab061ec12504fab2c41f0689579d623" approved="yes">
         <source>The selected payment method is invalid.</source>
         <target state="final">Valittu maksutapa on virheellinen.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 2472]</note>
+      </trans-unit>
+      <trans-unit id="1916f412aea69e61b4476b49832128e5" approved="yes">
+        <source>The shipment was successfully fulfilled.</source>
+        <target state="final">Lähetys merkittiin lähetetyksi.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 887]</note>
+      </trans-unit>
+      <trans-unit id="79a466105be38ea072ddd923730383c6" approved="yes">
+        <source>The shipment with ID %id% cannot be found within your database.</source>
+        <target state="final">Lähetystä tunnuksella %id% ei löydy tietokannasta.</target>
+        <note>File: src/Adapter/PDF/ShipmentDeliverySlipPdfGenerator.php [Line: 72]</note>
       </trans-unit>
       <trans-unit id="6513e5e8645f98d950d6174b30c151b8" approved="yes">
         <source>There are two ways of deleting a customer. Please choose your preferred method.</source>
@@ -419,13 +494,33 @@
       </trans-unit>
       <trans-unit id="1c623b291d95f4f1b1d0c03d0dc0ffa1" approved="yes">
         <source>This email address is not registered.</source>
-        <target state="final">E-mail osoitetta ei ole rekisteröity</target>
+        <target state="final">Tätä sähköpostiosoitetta ei ole rekisteröity.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Customer/CustomerController.php [Line: 949]</note>
+      </trans-unit>
+      <trans-unit id="51c467b71c2b622f2bbcf3496b57ff2f" approved="yes">
+        <source>This order already has a free shipping discount.</source>
+        <target state="final">Tilauksella on jo ilmaisen toimituksen alennus.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 2355]</note>
       </trans-unit>
       <trans-unit id="282426403b9a14678d5dd35e024ec84c" approved="yes">
         <source>This product is out of stock:</source>
         <target state="final">Tätä tuotetta ei ole varastossa:</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 1101]</note>
+      </trans-unit>
+      <trans-unit id="341d3a855a06bc0c407826405504635e" approved="yes">
+        <source>This product will be removed from the merchandise return when you save the page.</source>
+        <target state="final">Tämä tuote poistetaan palautuksesta, kun tallennat sivun.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/CustomerService/OrderReturn/Blocks/form.html.twig [Line: 113]</note>
+      </trans-unit>
+      <trans-unit id="d89d6327e7e7f00b1aee73c12ee5c0a8" approved="yes">
+        <source>This shipment can't be merged because a tracking number has already been assigned, indicating that it has already been shipped.</source>
+        <target state="final">Tätä lähetystä ei voi yhdistää, koska sille on jo annettu seurantanumero, mikä tarkoittaa, että se on jo lähetetty.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/merge_shipment_form.html.twig [Line: 33]</note>
+      </trans-unit>
+      <trans-unit id="7c0e6fb2f9d772993e8e4dac43adaf69" approved="yes">
+        <source>This shipment can't be modified because a tracking number has already been assigned, indicating that it has already been shipped.</source>
+        <target state="final">Tätä lähetystä ei voi muokata, koska sille on jo annettu seurantanumero, mikä tarkoittaa, että se on jo lähetetty.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/split_shipment_form.html.twig [Line: 35]</note>
       </trans-unit>
       <trans-unit id="4d734cc32a5cac86597621969696baa8" approved="yes">
         <source>This value must include taxes.</source>
@@ -442,10 +537,45 @@
         <target state="final">Tämä varoitus koskee myös seuraavia tilauksia:</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/payments_alert.html.twig [Line: 17]</note>
       </trans-unit>
+      <trans-unit id="2c4570e803942e8a79b25156c80bec57" approved="yes">
+        <source>You can transform this guest to a registered customer. The customer will receive an email with a link to set a password.</source>
+        <target state="final">Tämä vierasasiakas voidaan muuntaa rekisteröidyksi asiakkaaksi. Asiakas saa sähköpostin, jossa on linkki salasanan asettamista varten.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Customer/Blocks/View/personal_information.html.twig [Line: 176]</note>
+      </trans-unit>
+      <trans-unit id="4489aa990b1be20fcfe1bbac827947ef" approved="yes">
+        <source>You can't create a registered customer with email "%s", because a registered customer with this email already exists.</source>
+        <target state="final">Et voi luoda rekisteröityä asiakasta sähköpostilla "%s", koska rekisteröity asiakas tällä sähköpostiosoitteella on jo olemassa.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Customer/CustomerController.php [Line: 933]</note>
+      </trans-unit>
+      <trans-unit id="f28229c2f922945da0fda2b88872c8d7" approved="yes">
+        <source>You can't transform this guest to a registered customer, because a registered customer with this email address already exists. </source>
+        <target state="final">Tätä vierasasiakasta ei voi muuntaa rekisteröidyksi asiakkaaksi, koska rekisteröity asiakas samalla sähköpostiosoitteella on jo olemassa. </target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Customer/Blocks/View/personal_information.html.twig [Line: 174]</note>
+      </trans-unit>
+      <trans-unit id="4cd3d04366db371e6157a4eb1c3af5b0" approved="yes">
+        <source>You can't update the email to "%s", because a registered customer with this email already exists.</source>
+        <target state="final">Sähköpostiosoitetta ei voi päivittää arvoon "%s", koska rekisteröity asiakas tällä sähköpostilla on jo olemassa.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Customer/CustomerController.php [Line: 938]</note>
+      </trans-unit>
       <trans-unit id="f77fd3f9865f0c725901d48dbc00619f" approved="yes">
         <source>You cannot edit the cart once the order delivered.</source>
-        <target state="final">Ostoskoria ei voi muokata tilauksen lähettämisen jälkeen.</target>
+        <target state="final">Ostoskoria ei voi muokata, kun tilaus on lähetetty.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 2298]</note>
+      </trans-unit>
+      <trans-unit id="3c55c4e4f0f6d7be29df9ded3d51459d" approved="yes">
+        <source>You cannot merge shipment when is already shipped.</source>
+        <target state="final">Lähetystä ei voi yhdistää, kun se on jo lähetetty.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 805]</note>
+      </trans-unit>
+      <trans-unit id="e30e7be7409ca04e3ea3df998b46c65e" approved="yes">
+        <source>You cannot split shipment when is already shipped.</source>
+        <target state="final">Lähetystä ei voi jakaa, kun se on jo lähetetty.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 916]</note>
+      </trans-unit>
+      <trans-unit id="863f9820de8513ef6318191f496891dd" approved="yes">
+        <source>You can’t select all items to split the shipment. At least one item must remain in the original package to proceed.</source>
+        <target state="final">Et voi valita kaikkia tuotteita lähetyksen jakamista varten. Alkuperäiseen pakettiin on jäätävä vähintään yksi tuote, jotta voit jatkaa.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/split_shipment_form.html.twig [Line: 30]</note>
       </trans-unit>
       <trans-unit id="aea807cc550550acd7b8d9a7bc469f6a" approved="yes">
         <source>You have to select a shop before creating new orders.</source>
@@ -459,7 +589,7 @@
       </trans-unit>
       <trans-unit id="53a60d3bbec32a4bf2777704834dc35e" approved="yes">
         <source>You must add a minimum quantity of %d</source>
-        <target state="final">Sinun pitää asettaa minimimäärä %d</target>
+        <target state="final">Lisää vähintään %d kpl</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/CartController.php [Line: 773]</note>
       </trans-unit>
       <trans-unit id="43c2b5547b84d3fe632a8297c27ed20e" approved="yes">
@@ -504,7 +634,7 @@
       </trans-unit>
       <trans-unit id="153c7809e6b00b6cbfa01b8aa9db43e3" approved="yes">
         <source>paid instead of</source>
-        <target state="final">maksettu sen sijaan</target>
+        <target state="final">maksettu, kun summan piti olla</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/payments_alert.html.twig [Line: 10]</note>
       </trans-unit>
     </body>

@@ -17,6 +17,11 @@
         <target state="final">%amount% (veroton)</target>
         <note>File: src/Adapter/Kpi/AverageOrderValueKpi.php [Line: 41]</note>
       </trans-unit>
+      <trans-unit id="b710ad0751a6ec5f60549f3237954e18" approved="yes">
+        <source>%firstname% %lastname% did not create any cart yet</source>
+        <target state="final">%firstname% %lastname% ei ole luonut vielä yhtään ostoskoria</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Customer/Blocks/View/carts.html.twig [Line: 18]</note>
+      </trans-unit>
       <trans-unit id="e1835dc45bbdc7f7d3ca94f4ab002f84" approved="yes">
         <source>%firstname% %lastname% has never contacted you</source>
         <target state="final">%firstname% %lastname% ei ole koskaan ottanut yhteyttä</target>
@@ -49,7 +54,7 @@
       </trans-unit>
       <trans-unit id="efca1ad6911feea6ec4f5172f28ff135" approved="yes">
         <source>3 - Pending receipt</source>
-        <target state="final">3 - Odottaa vahvistusta</target>
+        <target state="final">3 - Odottaa vastaanottoa</target>
         <note>File: classes/lang/KeysReference/SupplyOrderStateLang.php [Line: 10]</note>
       </trans-unit>
       <trans-unit id="947d8520f04473da621f2718138f3bc6" approved="yes">
@@ -194,7 +199,7 @@
       </trans-unit>
       <trans-unit id="51ebf726bac579d61910a5425e3128c5" approved="yes">
         <source>Awaiting Cash On Delivery validation</source>
-        <target state="final">Odottaa maksuvahvistusta</target>
+        <target state="final">Odottaa postiennakon vahvistusta</target>
         <note>File: classes/lang/KeysReference/OrderStateLang.php [Line: 19]</note>
       </trans-unit>
       <trans-unit id="688a337ab9864a53b41cd6ccd7f8880d" approved="yes">
@@ -204,7 +209,7 @@
       </trans-unit>
       <trans-unit id="d698e777b19f6f487ae0490950174fde" approved="yes">
         <source>Awaiting check payment</source>
-        <target state="final">Odottaa maksusuoritusta</target>
+        <target state="final">Odottaa sekkimaksua</target>
         <note>File: classes/lang/KeysReference/OrderStateLang.php [Line: 7]</note>
       </trans-unit>
       <trans-unit id="267806034cfac4481cabe7b81c81f91d" approved="yes">
@@ -297,6 +302,16 @@
         <target state="final">Vaihda valuutta</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/payments.html.twig [Line: 114]</note>
       </trans-unit>
+      <trans-unit id="498a02362447c2b31f2e5c38dfee6fb1" approved="yes">
+        <source>Choose a carrier</source>
+        <target state="final">Valitse toimitustapa</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/AddProductRowType.php [Line: 76]</note>
+      </trans-unit>
+      <trans-unit id="95b7b866af201ea47389737cc7fd6f30" approved="yes">
+        <source>Choose a shipment</source>
+        <target state="final">Valitse lähetys</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/AddProductRowType.php [Line: 68]</note>
+      </trans-unit>
       <trans-unit id="448e9885f58aad30823ddde9996114d6" approved="yes">
         <source>Choose an order status</source>
         <target state="final">Valitse tilauksen tila</target>
@@ -332,6 +347,11 @@
         <target state="final">Luo uusi lasku</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/add_product_row.html.twig [Line: 46]</note>
       </trans-unit>
+      <trans-unit id="26734e083587368cf976b8082c25907c" approved="yes">
+        <source>Create a shipment</source>
+        <target state="final">Luo toimitus</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 958]</note>
+      </trans-unit>
       <trans-unit id="1c590347506b8083685d0aa753598513" approved="yes">
         <source>Create an order from this cart</source>
         <target state="final">Luo tilaus tästä ostoskorista</target>
@@ -349,7 +369,7 @@
       </trans-unit>
       <trans-unit id="cf3bae95c5f6023d5a10fe415b205a45" approved="yes">
         <source>Credit slip</source>
-        <target state="final">Palautushyvitys</target>
+        <target state="final">Hyvityslasku</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/documents.html.twig [Line: 37]</note>
       </trans-unit>
       <trans-unit id="d201284604b35aa9392cb9c1acc434a6" approved="yes">
@@ -392,10 +412,25 @@
         <target state="final">Asiakkaan tiedot</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Cart/Blocks/View/customer_information.html.twig [Line: 8]</note>
       </trans-unit>
+      <trans-unit id="bfb35543297766fd38fc76a19a656a53" approved="yes">
+        <source>Customer private note</source>
+        <target state="final">Sisäinen asiakashuomautus</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/customer.html.twig [Line: 147]</note>
+      </trans-unit>
       <trans-unit id="3bf63a999cda6c9d95c3827e7942f41d" approved="yes">
         <source>Customer since: %s</source>
         <target state="final">Asiakas alkaen: %s</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/CustomerService/CustomerThread/Block/customer_information.html.twig [Line: 58]</note>
+      </trans-unit>
+      <trans-unit id="d1c47e623490542293eb941de038e9ff" approved="yes">
+        <source>Customer thread #%id%</source>
+        <target state="final">Asiakaskeskustelu #%id%</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/CustomerService/CustomerThread/view.html.twig [Line: 10]</note>
+      </trans-unit>
+      <trans-unit id="c04965cf9c9f0e08f96f03e36d5d07e3" approved="yes">
+        <source>Customer type</source>
+        <target state="final">Asiakastyyppi</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Customer/Blocks/View/personal_information.html.twig [Line: 168]</note>
       </trans-unit>
       <trans-unit id="e6d0e1c8fc6a4fcf47869df87e04cd88" approved="yes">
         <source>Customers</source>
@@ -449,7 +484,7 @@
       </trans-unit>
       <trans-unit id="947c66d55a8038fd0c16fef605186573" approved="yes">
         <source>Delivery slip options</source>
-        <target state="final">Toimitusvahvistuksen asetukset</target>
+        <target state="final">Toimituskuitin asetukset</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Delivery/slip.html.twig [Line: 40]</note>
       </trans-unit>
       <trans-unit id="f14b582c1b0eab88ed5904fb781568c0" approved="yes">
@@ -464,7 +499,7 @@
       </trans-unit>
       <trans-unit id="0945359809dad1fbf3dea1c95a0da951" approved="yes">
         <source>Document</source>
-        <target state="final">Seloste</target>
+        <target state="final">Asiakirja</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/documents.html.twig [Line: 13]</note>
       </trans-unit>
       <trans-unit id="f28128b38efbc6134dc40751ee21fd29" approved="yes">
@@ -477,15 +512,40 @@
         <target state="final">Lataa hyvityslasku</target>
         <note>File: src/Core/Grid/Data/Factory/CreditSlipGridDataFactory.php [Line: 68]</note>
       </trans-unit>
+      <trans-unit id="7a1ca95f6acacf166e34024f939aa2f7" approved="yes">
+        <source>Download delivery slip</source>
+        <target state="final">Lataa lähetyslista</target>
+        <note>File: src/Core/Grid/Definition/Factory/ShipmentGridDefinitionFactory.php [Line: 150]</note>
+      </trans-unit>
+      <trans-unit id="60a842e40426612cc03e95bcc7b9e787" approved="yes">
+        <source>Download delivery slips</source>
+        <target state="final">Lataa lähetyslistat</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/order_actions.html.twig [Line: 103]</note>
+      </trans-unit>
       <trans-unit id="90bf4568676d012fc21b3556fbd0303b" approved="yes">
         <source>Duplicate this order</source>
         <target state="final">Kopioi tämä tilaus</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/Create/customer.html.twig [Line: 193]</note>
       </trans-unit>
+      <trans-unit id="6f329b1a160420e52803dd5875267faf" approved="yes">
+        <source>Edit a product</source>
+        <target state="final">Muokkaa tuotetta</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/Modal/edit_product_modal.html.twig [Line: 17]</note>
+      </trans-unit>
+      <trans-unit id="6184e421976bbb88c6f0a3390e203145" approved="yes">
+        <source>Edit customer</source>
+        <target state="final">Muokkaa asiakasta</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Customer/CustomerController.php [Line: 1071]</note>
+      </trans-unit>
       <trans-unit id="71e2851d86b252a44c658b896c486921" approved="yes">
         <source>Edit note</source>
         <target state="final">Muokkaa huomautusta</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/documents.html.twig [Line: 87]</note>
+      </trans-unit>
+      <trans-unit id="994af9657c69d4387cae43eaf486fa21" approved="yes">
+        <source>Edit shipment</source>
+        <target state="final">Muokkaa toimitusta</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/Modal/edit_shipping_modal.html.twig [Line: 10]</note>
       </trans-unit>
       <trans-unit id="74b9e5d9e68f0fcc9326fab959a8ed4b" approved="yes">
         <source>Edit shipping details</source>
@@ -582,6 +642,16 @@
         <target state="final">Alkaen</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/sources.html.twig [Line: 19]</note>
       </trans-unit>
+      <trans-unit id="ce76d61f2b5850f939e8466e3b335ae7" approved="yes">
+        <source>From %date1% to %date2% per unique visitors</source>
+        <target state="final">Ajanjaksolta %date1% – %date2% ainutkertaisia kävijöitä kohden</target>
+        <note>File: src/Adapter/Kpi/AbandonedCartKpi.php [Line: 44]</note>
+      </trans-unit>
+      <trans-unit id="738f7d282de4e93c94ba64377f40ad0f" approved="yes">
+        <source>Fulfill the shipment</source>
+        <target state="final">Merkitse lähetys lähetetyksi</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/Modal/fulfill_shipment_modal.html.twig [Line: 10]</note>
+      </trans-unit>
       <trans-unit id="91ee5169ce4265b5ace262d703edbb5c" approved="yes">
         <source>Generate PDF</source>
         <target state="final">Luo PDF</target>
@@ -599,7 +669,7 @@
       </trans-unit>
       <trans-unit id="e413f403aa8d5253b487d09fc84e47a0" approved="yes">
         <source>Generate a credit slip</source>
-        <target state="final">Luo hyvityskuitti</target>
+        <target state="final">Luo hyvityslasku</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/CancelProductType.php [Line: 91]</note>
       </trans-unit>
       <trans-unit id="400264c3cd8f2e65b9f19375230b59b8" approved="yes">
@@ -642,6 +712,11 @@
         <target state="final">Ryhmät</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/create.html.twig [Line: 34]</note>
       </trans-unit>
+      <trans-unit id="e6d0187b223d75f1a78bf6405da0c0cb" approved="yes">
+        <source>Guest customer</source>
+        <target state="final">Vierasasiakas</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Customer/Blocks/View/personal_information.html.twig [Line: 172]</note>
+      </trans-unit>
       <trans-unit id="2a442c1a811c488f4aad5d970f1047c5" approved="yes">
         <source>Hi,
 
@@ -649,14 +724,27 @@ Unfortunately, an item on your order is currently out of stock. This may cause a
 Please accept our apologies and rest assured that we are working hard to rectify this.
 
 Best regards,</source>
-        <target state="final">Valitettavasti yksi tai usemapi tilaamistasi tuotteista on loppunut varastostamme ja tämän vuoksi toimitus viivästyy. Pahoittelemme tilannetta ja pyrimme toimittamaan tilauksenne mahdollisimman nopeasti.
+        <target state="final">Hei,
+
+Valitettavasti yksi tilaamistasi tuotteista on tällä hetkellä loppunut varastosta. Tämä voi viivästyttää toimitusta hieman.
+Pahoittelemme tilannetta ja teemme parhaamme korjataksemme asian mahdollisimman pian.
 
 Terveisin,</target>
+      </trans-unit>
+      <trans-unit id="65120384670c59159d3deee12f81dd83" approved="yes">
+        <source>Hi,\n\nUnfortunately, an item on your order is currently out of stock. This may cause a slight delay in delivery.\nPlease accept our apologies and rest assured that we are working hard to rectify this.\n\nBest regards,</source>
+        <target state="final">Hei,\n\nValitettavasti yksi tilaamasi tuote on tällä hetkellä loppunut varastosta. Tämä voi aiheuttaa pienen viiveen toimitukseen.\nPahoittelemme tilannetta ja vakuutamme, että teemme parhaamme sen korjaamiseksi.\n\nYstävällisin terveisin,</target>
+        <note>File: classes/lang/KeysReference/OrderMessageLang.php [Line: 8]</note>
       </trans-unit>
       <trans-unit id="655d20c1ca69519ca647684edbb2db35" approved="yes">
         <source>High</source>
         <target state="final">Korkea</target>
         <note>File: classes/lang/KeysReference/RiskLang.php [Line: 10]</note>
+      </trans-unit>
+      <trans-unit id="0cec4c577a7e76284c0eeb89baf38939" approved="yes">
+        <source>I confirm the creation of a new invoice</source>
+        <target state="final">Vahvistan uuden laskun luomisen</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/AddProductRowType.php [Line: 83]</note>
       </trans-unit>
       <trans-unit id="5b8c99dad1893a85076709b2d3c2d2d0" approved="yes">
         <source>IP Address</source>
@@ -665,7 +753,7 @@ Terveisin,</target>
       </trans-unit>
       <trans-unit id="b60bb13a87fe3ae5463aeb0980a5a8a1" approved="yes">
         <source>Identification number</source>
-        <target state="final">Henkilötunnus</target>
+        <target state="final">Tunnistenumero</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/Address/CustomerAddressType.php [Line: 117]</note>
       </trans-unit>
       <trans-unit id="fcebe56087b9373f15514831184fa572" approved="yes">
@@ -720,7 +808,7 @@ Terveisin,</target>
       </trans-unit>
       <trans-unit id="93bd48ecb9c4d5c4eec7fefffbb2070f" approved="yes">
         <source>Last connections</source>
-        <target state="final">Katkenneet yhteydet</target>
+        <target state="final">Viimeisimmät yhteydet</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Customer/Blocks/View/last_connections.html.twig [Line: 10]</note>
       </trans-unit>
       <trans-unit id="b70a3b711156c78fa558c596980b2e30" approved="yes">
@@ -745,7 +833,7 @@ Terveisin,</target>
       </trans-unit>
       <trans-unit id="3dea916f8f5db8eb7167832fc3679059" approved="yes">
         <source>Legal free text</source>
-        <target state="final">Vastuuvapauslauseke</target>
+        <target state="final">Vapaamuotoinen lakiteksti</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/Invoices/InvoiceOptionsType.php [Line: 173]</note>
       </trans-unit>
       <trans-unit id="010cd82f1f972dc6b720536adb555533" approved="yes">
@@ -797,6 +885,11 @@ Terveisin,</target>
         <source>Merchandise returns</source>
         <target state="final">Tuotepalautukset</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/details.html.twig [Line: 15]</note>
+      </trans-unit>
+      <trans-unit id="2f1812d7e666f007a4faca95781a5453" approved="yes">
+        <source>Merge shipment</source>
+        <target state="final">Yhdistä lähetys</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/Modal/merge_shipment_modal.html.twig [Line: 10]</note>
       </trans-unit>
       <trans-unit id="0e2f5e3f12561ac94047979ec5406946" approved="yes">
         <source>Message ID:</source>
@@ -875,7 +968,7 @@ Terveisin,</target>
       </trans-unit>
       <trans-unit id="90855df1b2d1240c62d81bd35d4cfb06" approved="yes">
         <source>Non ordered</source>
-        <target state="final">Järjestelemätön</target>
+        <target state="final">Ei tilattu</target>
         <note>File: src/Core/Grid/Definition/Factory/CartGridDefinitionFactory.php [Line: 217]</note>
       </trans-unit>
       <trans-unit id="6adf97f83acf6453d4a6a4b1070f3754" approved="yes">
@@ -907,6 +1000,11 @@ Terveisin,</target>
         <source>On backorder (paid)</source>
         <target state="final">Jälkitoimitus (maksettu)</target>
         <note>File: classes/lang/KeysReference/OrderStateLang.php [Line: 15]</note>
+      </trans-unit>
+      <trans-unit id="cb812fdc32434c9c11b651ba32118114" approved="yes">
+        <source>Only %fulfilled% on %total% shipments have been fulfilled</source>
+        <target state="final">Vain %fulfilled%/%total% lähetystä on merkitty lähetetyksi</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/order_actions.html.twig [Line: 92]</note>
       </trans-unit>
       <trans-unit id="c3bf447eabe632720a3aa1a7ce401274" approved="yes">
         <source>Open</source>
@@ -958,6 +1056,11 @@ Terveisin,</target>
         <target state="final">Tilausviestit</target>
         <note>File: src/Core/Grid/Definition/Factory/OrderMessageGridDefinitionFactory.php [Line: 46]</note>
       </trans-unit>
+      <trans-unit id="69e4180e5d51c4ada35aedb17733db01" approved="yes">
+        <source>Order private note</source>
+        <target state="final">Sisäinen tilaushuomautus</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/internal_note.html.twig [Line: 11]</note>
+      </trans-unit>
       <trans-unit id="57297718fdb439175177cf6b196172d1" approved="yes">
         <source>Order status</source>
         <target state="final">Tilauksen tila</target>
@@ -967,6 +1070,11 @@ Terveisin,</target>
         <source>Order statuses</source>
         <target state="final">Tilausten tilat</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/Invoices/GenerateByStatusType.php [Line: 57]</note>
+      </trans-unit>
+      <trans-unit id="26e09a1ee1517389c7b07f42df65561a" approved="yes">
+        <source>Ordered</source>
+        <target state="final">Tilattu</target>
+        <note>File: src/Core/Grid/Definition/Factory/CartGridDefinitionFactory.php [Line: 216]</note>
       </trans-unit>
       <trans-unit id="7442e29d7d53e549b78d93c46b8cdcfc" approved="yes">
         <source>Orders</source>
@@ -990,7 +1098,7 @@ Terveisin,</target>
       </trans-unit>
       <trans-unit id="fbd4adba582628ae10db8ae408116e49" approved="yes">
         <source>Outstanding allowance</source>
-        <target state="final">Avoin saldo</target>
+        <target state="final">Sallittu maksamaton summa</target>
         <note>File: src/Core/Grid/Definition/Factory/OutstandingGridDefinitionFactory.php [Line: 136]</note>
       </trans-unit>
       <trans-unit id="b383cc6d0e4ab5bfab94b4452a916ee5" approved="yes">
@@ -1088,6 +1196,11 @@ Terveisin,</target>
         <target state="final">Tuotteiden hinta:</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/CancelProductType.php [Line: 113]</note>
       </trans-unit>
+      <trans-unit id="dc9435a2d26f4b0d56a4a569b4b117d3" approved="yes">
+        <source>Products in carts</source>
+        <target state="final">Tuotteita ostoskoreissa</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Customer/Blocks/View/viewed_products.html.twig [Line: 10]</note>
+      </trans-unit>
       <trans-unit id="698e0d3e044a7ebe56308e190b82b326" approved="yes">
         <source>Purchased products</source>
         <target state="final">Ostetut tuotteet</target>
@@ -1122,6 +1235,11 @@ Terveisin,</target>
         <source>Refunded</source>
         <target state="final">Hyvitetty</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/products.html.twig [Line: 64]</note>
+      </trans-unit>
+      <trans-unit id="59f0981d0f1e01bcc689ee92d54a5833" approved="yes">
+        <source>Registered customer</source>
+        <target state="final">Rekisteröitynyt asiakas</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Customer/Blocks/View/personal_information.html.twig [Line: 184]</note>
       </trans-unit>
       <trans-unit id="0f98b7f230f3c91292f0de4c99e263f2" approved="yes">
         <source>Registration</source>
@@ -1195,12 +1313,12 @@ Terveisin,</target>
       </trans-unit>
       <trans-unit id="53f2da10b8b14a1db85d28656a4cc489" approved="yes">
         <source>Return window</source>
-        <target state="final">Palauta ikkuna</target>
+        <target state="final">Palautusaika</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/CustomerService/OrderReturn/OrderReturnOptionsType.php [Line: 43]</note>
       </trans-unit>
       <trans-unit id="6d72e074fdface4ae892543d39434175" approved="yes">
         <source>Returns form</source>
-        <target state="final">Palautukset</target>
+        <target state="final">Palautuslomake</target>
         <note>File: controllers/admin/AdminReturnController.php [Line: 123]</note>
       </trans-unit>
       <trans-unit id="942fb8edc78a4c5be5b86cc4ad009538" approved="yes">
@@ -1253,6 +1371,46 @@ Terveisin,</target>
         <target state="final">Näytä lisää</target>
         <note>File: admin-dev/themes/default/template/controllers/customer_threads/helpers/view/timeline_item.tpl [Line: 15]</note>
       </trans-unit>
+      <trans-unit id="a58f0a5c8ca56309af25346c508d66de" approved="yes">
+        <source>Select a carrier</source>
+        <target state="final">Valitse toimitustapa</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/Shipment/SplitShipmentType.php [Line: 49]</note>
+      </trans-unit>
+      <trans-unit id="75f478da7d0bbf671a357dcbca99f59b" approved="yes">
+        <source>Select a carrier for the new shipment</source>
+        <target state="final">Valitse toimitustapa uudelle lähetykselle</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/AddProductRowType.php [Line: 74]</note>
+      </trans-unit>
+      <trans-unit id="ce0eee0088e2b4573bf734e8ba4bb58b" approved="yes">
+        <source>Select a shipment</source>
+        <target state="final">Valitse toimitus</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/AddProductRowType.php [Line: 66]</note>
+      </trans-unit>
+      <trans-unit id="c951548d41c81605c9471081a0ba7c92" approved="yes">
+        <source>Select items to merge</source>
+        <target state="final">Valitse yhdistettävät tuotteet</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/merge_shipment_form.html.twig [Line: 19]</note>
+      </trans-unit>
+      <trans-unit id="bef7a703b57f594877ee057052345617" approved="yes">
+        <source>Select quantity</source>
+        <target state="final">Valitse määrä</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/merge_shipment_form.html.twig [Line: 41]</note>
+      </trans-unit>
+      <trans-unit id="6b80a29697977886b2d1ddfd12f79eeb" approved="yes">
+        <source>Select shipment</source>
+        <target state="final">Valitse toimitus</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/Shipment/MergeShipmentType.php [Line: 67]</note>
+      </trans-unit>
+      <trans-unit id="8097f715f52f4acfe52fac2c59c3a657" approved="yes">
+        <source>Select shipment to merge to</source>
+        <target state="final">Valitse lähetys, johon yhdistetään</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/merge_shipment_form.html.twig [Line: 79]</note>
+      </trans-unit>
+      <trans-unit id="8cad304ba8c092e60f5f2f5ad409f08a" approved="yes">
+        <source>Select the items to send separately</source>
+        <target state="final">Valitse erikseen lähetettävät tuotteet</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/split_shipment_form.html.twig [Line: 16]</note>
+      </trans-unit>
       <trans-unit id="747c6a3564774149c989884e0c581d53" approved="yes">
         <source>Send message</source>
         <target state="final">Lähetä viesti</target>
@@ -1293,6 +1451,16 @@ Terveisin,</target>
         <target state="final">Jaa ostoskori</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Cart/view.html.twig [Line: 36]</note>
       </trans-unit>
+      <trans-unit id="5683c1ddfa1148c2f5c1986656804a06" approved="yes">
+        <source>Shipment %shipment_id% - carrier %carrier_name%</source>
+        <target state="final">Lähetys %shipment_id% - toimitustapa %carrier_name%</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/Shipment/MergeShipmentType.php [Line: 51]</note>
+      </trans-unit>
+      <trans-unit id="8d4ccea46ae307dd39e42153dff2d92e" approved="yes">
+        <source>Shipment number: %shipment_id%</source>
+        <target state="final">Lähetysnumero: %shipment_id%</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/product.html.twig [Line: 36]</note>
+      </trans-unit>
       <trans-unit id="747cf5c8587184b9e489ff897d97c20d" approved="yes">
         <source>Shipped</source>
         <target state="final">Lähetetty</target>
@@ -1327,6 +1495,11 @@ Terveisin,</target>
         <source>Sources</source>
         <target state="final">Lähteet</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/sources.html.twig [Line: 10]</note>
+      </trans-unit>
+      <trans-unit id="2e60dcf2bc7ec6003ffd1560fb5f3ef0" approved="yes">
+        <source>Split shipment</source>
+        <target state="final">Jaa toimitus</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/Modal/split_shipment_modal.html.twig [Line: 10]</note>
       </trans-unit>
       <trans-unit id="4ad439b4f7069964e258259e049fa90c" approved="yes">
         <source>Standard refund</source>
@@ -1465,7 +1638,7 @@ Terveisin,</target>
       </trans-unit>
       <trans-unit id="5c63fcad7f3534fdcf4ee426a54a6e00" approved="yes">
         <source>Total spent since registration:</source>
-        <target state="final">Maksut yhteensä rekistöitymisen jälkeen:</target>
+        <target state="final">Maksut yhteensä rekisteröitymisen jälkeen:</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/customer.html.twig [Line: 59]</note>
       </trans-unit>
       <trans-unit id="7bf753e0cbb2d38818ba2a3ee3b36f4d" approved="yes">
@@ -1545,7 +1718,7 @@ Terveisin,</target>
       </trans-unit>
       <trans-unit id="ddd167afc1441dcab03a9546c8ef8b51" approved="yes">
         <source>View delivery slip</source>
-        <target state="final">Näytä toimitusvahvistus</target>
+        <target state="final">Näytä toimituskuitti</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Sell/Order/Order/Blocks/View/order_actions.html.twig [Line: 72]</note>
       </trans-unit>
       <trans-unit id="6fe76eb16b53e5008f51db59a7dae7b3" approved="yes">

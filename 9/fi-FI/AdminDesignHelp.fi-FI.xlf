@@ -2,6 +2,11 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
   <file original="Admin.Design.Help.xlf" source-language="en" target-language="fi" datatype="plaintext">
     <body>
+      <trans-unit id="5f6351d93e3f3e0338df5dad4d62f37f" approved="yes">
+        <source>AVIF is disabled because it's not supported on your server, check your configuration if you want to use it.</source>
+        <target state="final">AVIF-tuki ei ole käytössä palvelimellasi. Tarkista palvelimen asetukset, jos haluat ottaa sen käyttöön.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Improve/Design/ImageSettings/ImageSettingsType.php [Line: 37]</note>
+      </trans-unit>
       <trans-unit id="aa6f77f824eff8e896510f1bbaf9f8e5" approved="yes">
         <source>Add new page</source>
         <target state="final">Lisää uusi sivu</target>
@@ -16,8 +21,18 @@
         <source>Be careful! Please check your theme in an RTL language before generating the RTL stylesheet: your theme could be already adapted to RTL.
 Once you enable the "%generate_rtl_label%" option, any RTL-specific file that you might have added to your theme might be deleted by the created stylesheet.</source>
         <target state="final">Varoitus! Tarkista teemasi yhteensopivuus RTL-kielen kanssa ennen RTL-tyylitiedoston muodostamista. Teemasi saattaa jo olla RTL-yhteensopiva.
-Kun aktivoit "%regenerate_label%" asetuksen teemassasi jo mahdollisesti oleva RTL-tyylitiedosto saatetaan ylikirjoittaa.</target>
+Kun aktivoit "%generate_rtl_label%" asetuksen teemassasi jo mahdollisesti oleva RTL-tyylitiedosto saatetaan ylikirjoittaa.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/Theme/Blocks/rtl_configuration.html.twig [Line: 17]</note>
+      </trans-unit>
+      <trans-unit id="4cd30cbec90b9e4a0b25f4e3222e417b" approved="yes">
+        <source>Because it is not just selling products but also creating a universe, build pages to tell stories and catch your visitors’ interest, to turn them into loyal customers.</source>
+        <target state="final">Kyse ei ole vain myynnistä, vaan myös yhteisön luomisesta, kerronnallisten sivujen rakentamisesta, vierailijoiden kiinnostuksen herättämisestä ja uskollisten asiakkaiden hankkimisesta.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/Cms/Blocks/showcase_card.html.twig [Line: 14]</note>
+      </trans-unit>
+      <trans-unit id="1735866a7ed259bb1ffe1cbb17b57e18" approved="yes">
+        <source>Beware that to benefit from modern image formats, they must be supported by your theme.</source>
+        <target state="final">Varmista, että teemasi tukee moderneja kuvaformaatteja, jotta voit hyödyntää niitä.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/ImageSettings/form-settings.html.twig [Line: 16]</note>
       </trans-unit>
       <trans-unit id="0d03fc8cc7c22c4ff80c5cda6f56ce8e" approved="yes">
         <source>Browse your computer files and select the Zip file for your new theme.</source>
@@ -29,15 +44,35 @@ Kun aktivoit "%regenerate_label%" asetuksen teemassasi jo mahdollisesti oleva RT
         <target state="final">Kaikki kuvien asetukset ovat oletuksena asennettuna kauppaasi. Älä poista, tarvitset niitä!</target>
         <note>File: admin-dev/themes/default/template/controllers/images/content.tpl [Line: 7]</note>
       </trans-unit>
+      <trans-unit id="0705d2ffde737b9365c1f84715f6f66f" approved="yes">
+        <source>By default, existing email template files are not modified to avoid deleting any modification you may have done. Enable this option to force the overwrite.</source>
+        <target state="final">Oletuksena olemassa olevia sähköpostipohjia ei muokata, jotta mahdollisesti tekemäsi muutokset eivät häviä. Tällä valinnalla voit pakottaa ylikirjoittamisen.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/MailTheme/Blocks/generate_mails_form.html.twig [Line: 56]</note>
+      </trans-unit>
+      <trans-unit id="28d9b9d3957d5a73b13cba557c158dca" approved="yes">
+        <source>Choose which image formats you want to be generated. Base image will always have .jpg extension, other formats will have .webp or .avif. Think twice before enabling all of them, because it can easily double the size of your shop.</source>
+        <target state="final">Valitse, mitkä kuvatiedostomuodot haluat luotavan. Peruskuvalla on aina .jpg-pääte, ja muut formaatit tallennetaan .webp- tai .avif-muodossa. Harkitse tarkkaan ennen kaikkien formaattien käyttöönottoa, sillä se voi helposti kaksinkertaistaa kauppasi tallennustilavaatimukset.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Improve/Design/ImageSettings/ImageSettingsType.php [Line: 34]</note>
+      </trans-unit>
       <trans-unit id="80ccab2796a85566dac9af41ab0bf89b" approved="yes">
         <source>Create meaningful content</source>
         <target state="final">Luo mielekästä sisältöä</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/Cms/Blocks/showcase_card.html.twig [Line: 13]</note>
       </trans-unit>
+      <trans-unit id="c7e101d7d7a89f2b576b745dc4ca69b2" approved="yes">
+        <source>Defines how source images are resized into this image type. Fit keeps the configured thumbnail dimensions and fills empty space when ratios differ. Fill and crop keeps the configured thumbnail dimensions and crops overflowing image parts. Keep ratio uses the configured dimensions as maximum bounds, keeps the original ratio, does not upscale, and does not add empty space.</source>
+        <target state="final">Määrittää, miten lähdekuvat skaalataan tähän kuvatyyppiin. "Sovita" säilyttää määritetyt pikkukuvan mitat ja täyttää tyhjän tilan, jos kuvasuhteet eroavat. "Täytä ja rajaa" säilyttää määritetyt pikkukuvan mitat ja rajaa yli menevät kuvan osat pois. "Säilytä kuvasuhde" käyttää määritettyjä mittoja enimmäisrajoina, säilyttää alkuperäisen kuvasuhteen, ei suurenna kuvaa eikä lisää tyhjää tilaa.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Improve/Design/ImageSettings/ImageTypeType.php [Line: 101]</note>
+      </trans-unit>
       <trans-unit id="a06929291c19a7718975cb8c24dea961" approved="yes">
         <source>E.g. address, addresses, attachment</source>
         <target state="final">Esim. osoite, osoitteet, liite</target>
         <note>File: controllers/admin/AdminModulesPositionsController.php [Line: 341]</note>
+      </trans-unit>
+      <trans-unit id="8109ac5ba127d78f35c53c148b467848" approved="yes">
+        <source>Edit page category</source>
+        <target state="final">Muokkaa sivun kategoriaa</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/Design/CmsPageController.php [Line: 1093]</note>
       </trans-unit>
       <trans-unit id="fd70ea0d8dbbe0a675d717812b3253fe" approved="yes">
         <source>Height of product customization pictures that customers can upload (in pixels).</source>
@@ -48,6 +83,11 @@ Kun aktivoit "%regenerate_label%" asetuksen teemassasi jo mahdollisesti oleva RT
         <source>If you check a field, change its value, and save, the multistore behavior will not apply to this shop (or group), for this particular parameter.</source>
         <target state="final">Jos valitset kentän, muutat sen arvon, ja tallennat, monikauppa-toiminto ei koske tätä kauppaa (tai ryhmää) tässä parametrissa.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/macros.html.twig [Line: 274]</note>
+      </trans-unit>
+      <trans-unit id="d5d6e522f913b7f263e64aa3336ade15" approved="yes">
+        <source>Indicate page file names for which the module will not be displayed (e.g., "product, category"). Separate them with commas.</source>
+        <target state="final">Anna niiden sivujen tiedostonimet, joilla moduulia ei näytetä (esim. "product, category"). Erota ne pilkuilla.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Improve/Design/HookModuleType.php [Line: 64]</note>
       </trans-unit>
       <trans-unit id="f545e8220cd6f37617c495e59695f7f3" approved="yes">
         <source>Indicate the complete URL to an online Zip file that contains your new theme. For instance, "http://example.com/files/theme.zip".</source>
@@ -74,6 +114,16 @@ Kun aktivoit "%regenerate_label%" asetuksen teemassasi jo mahdollisesti oleva RT
         <target state="final">Kuvan maksimileveys pikseleinä.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Improve/Design/ImageSettings/ImageTypeType.php [Line: 64]</note>
       </trans-unit>
+      <trans-unit id="160d53f98b968295cc6dca24815af812" approved="yes">
+        <source>Most common setup is to have the base JPG/PNG format and one modern WebP or AVIF format - the browser will choose the format it likes the most.</source>
+        <target state="final">Tavallisin kokoonpano on käyttää peruskuvamuotona JPG/PNG ja yhtä uudemmista WebP- tai AVIF-formaateista – selain valitsee parhaiten tukemansa formaatin.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/ImageSettings/form-settings.html.twig [Line: 15]</note>
+      </trans-unit>
+      <trans-unit id="d8533de1b9f083f6a42b644fea80a6a0" approved="yes">
+        <source>No emails were detected in any theme folder so this field is disabled.</source>
+        <target state="final">Teemakansioista ei löytynyt sähköposteja, joten tämä kenttä on pois käytöstä.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/MailTheme/Blocks/generate_mails_form.html.twig [Line: 48]</note>
+      </trans-unit>
       <trans-unit id="c1a1204bac358b5068446c93ec34bc87" approved="yes">
         <source>PNG compression is lossless: unlike JPG, you do not lose image quality with a high compression ratio. However, photographs will compress very badly.</source>
         <target state="final">PNG-pakkaus ei menetä kuvanlaatua. JPG-kuvilla et häviä kuvanlaadussa jos laitat kuvanlaadun hyväksi. Valokuvat pakkautuvat huonosti joka tapauksessa.</target>
@@ -93,6 +143,11 @@ Kun aktivoit "%regenerate_label%" asetuksen teemassasi jo mahdollisesti oleva RT
         <source>Please specify the files for which you do not want the module to be displayed.</source>
         <target state="final">Määrittele ne tiedostot, joissa et halua moduulin näkyvän.</target>
         <note>File: admin-dev/themes/default/template/controllers/modules_positions/form.tpl [Line: 81]</note>
+      </trans-unit>
+      <trans-unit id="a286fbcf840903be7c9251c14ce9ac03" approved="yes">
+        <source>PrestaShop's email templates are stored in the "mails" folder, but they can be overridden by your current theme's own "mails" folder. Using this option enables to overwrite emails from your current theme.</source>
+        <target state="final">PrestaShopin sähköpostipohjat talletetaan "mails"-kansioon mutta niitä voidaan ylikirjoittaa teemasi "mails"-kansiolla. Tällä asetuksella voit ottaa käyttöön sähköpostien ylikirjoittamisen teemallasi.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/MailTheme/Blocks/generate_mails_form.html.twig [Line: 42]</note>
       </trans-unit>
       <trans-unit id="ce1cd64739c592c80f58012b38f5c42f" approved="yes">
         <source>Ranges from 0 (biggest file) to 9 (smallest file, slowest decompression).</source>
@@ -124,6 +179,11 @@ Kun aktivoit "%regenerate_label%" asetuksen teemassasi jo mahdollisesti oleva RT
         <target state="final">Suurin tiedostokoko kuville joita asiakkaat voivat lähettää räätälöidäkseen tuotetta (tavuissa).</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Improve/Design/ImageSettings/ImageSettingsType.php [Line: 141]</note>
       </trans-unit>
+      <trans-unit id="785a3d4c6d7bb30d370a177ed575636e" approved="yes">
+        <source>The original images of objects you create are almost never used, optimized thumbnails are used instead. In this section, you can define the formats of thumbnails and their quality.</source>
+        <target state="final">Alkuperäisiä kuvia ei juuri koskaan käytetä, vaan niiden sijaan hyödynnetään optimoituja pienoiskuvia. Tässä voit määrittää pienoiskuvien formaatit ja laadun.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/ImageSettings/form-settings.html.twig [Line: 14]</note>
+      </trans-unit>
       <trans-unit id="87c309a4d1deb851c8522127c1aeae54" approved="yes">
         <source>This selector lists the Zip files that you uploaded in the '/themes' folder.</source>
         <target state="final">Tämä valitsin luettelee zip-tiedostot, jotka olet ladannut /themes-kansioon.</target>
@@ -154,6 +214,21 @@ Kun aktivoit "%regenerate_label%" asetuksen teemassasi jo mahdollisesti oleva RT
         <target state="final">Tätä käytetään toimittajien kuvissa.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Improve/Design/ImageSettings/ImageTypeType.php [Line: 120]</note>
       </trans-unit>
+      <trans-unit id="1dda8b854d639e61bee497c7d22f8057" approved="yes">
+        <source>This won't regenerate email templates, it only sets the default email theme for future generation (when a language is installed for example).</source>
+        <target state="final">Tämä ei luo uudelleen sähköpostipohjia vaan asettaa oletusteeman seuraavaa generointia varten (esim. kun uusi kieli asennetaan).</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/MailTheme/Blocks/configuration_form.html.twig [Line: 20]</note>
+      </trans-unit>
+      <trans-unit id="2acc315907b6b57c444b1885666f5bdd" approved="yes">
+        <source>Used in the h1 page tag, and as the default title tag value.</source>
+        <target state="final">Käytetään sivun h1 otsikkona ja oletus meta title tietona.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Improve/Design/Pages/CmsPageType.php [Line: 84]</note>
+      </trans-unit>
+      <trans-unit id="27043bc0eeca71692edf6c51fef16ee0" approved="yes">
+        <source>Used to override the title tag value. If left blank, the default title value is used.</source>
+        <target state="final">Käytetään ylikirjoittamaan title tag arvo. Jos kenttä jätetään tyhjäksi, käytetään oletusarvoa.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Improve/Design/Pages/CmsPageType.php [Line: 135]</note>
+      </trans-unit>
       <trans-unit id="544cd7788ebd8916e7191e7a8fd0db57" approved="yes">
         <source>Warning: if no invoice logo is available, the main logo will be used instead.</source>
         <target state="final">Varoitus: jos laskun logoa ei ole saatavilla, käytetään sen sijaan päälogoa.</target>
@@ -173,6 +248,11 @@ Kun aktivoit "%regenerate_label%" asetuksen teemassasi jo mahdollisesti oleva RT
         <source>Will appear on invoice headers.</source>
         <target state="final">Näkyy laskujen ylätunnisteessa.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/Theme/Blocks/logo_configuration.html.twig [Line: 85]</note>
+      </trans-unit>
+      <trans-unit id="04f1f93771bf12b0b80ae6a86ceb5cae" approved="yes">
+        <source>Will appear on your main page. Recommended size for the default theme: height %height% and width %width%.</source>
+        <target state="final">Näytetään pääsivulla. Oletusteemalle suositeltava koko: korkeus %height% ja leveys %width%.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/Design/Theme/Blocks/logo_configuration.html.twig [Line: 14]</note>
       </trans-unit>
       <trans-unit id="a1db50531c5baec8c2b17b2c58790c09" approved="yes">
         <source>You are editing this page for a specific shop or group. Click "%yes_label%" to check all fields, "%no_label%" to uncheck all.</source>
