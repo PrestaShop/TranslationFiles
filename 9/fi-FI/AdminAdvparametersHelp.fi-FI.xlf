@@ -2,6 +2,16 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
   <file original="Admin.Advparameters.Help.xlf" source-language="en" target-language="fi" datatype="plaintext">
     <body>
+      <trans-unit id="fe050086c8e957bb40299c4611b4bbc3" approved="yes">
+        <source>(Optional) Insert a cookie name to enable the debug mode only when this cookie is set.</source>
+        <target state="final">(Valinnainen) Kirjoita evästeen nimi, jotta debug-tila käynnistyy vain tämän evästeen ollessa asetettu.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/Performance/DebugModeType.php [Line: 39]</note>
+      </trans-unit>
+      <trans-unit id="9bf478ab5066ec64ad324dc382ae9f4d" approved="yes">
+        <source>(Optional) Insert a value to enable the debug mode only when the cookie configured above is set to this value.</source>
+        <target state="final">(Valinnainen) Kirjoita arvo, jonka avulla debug-tila otetaan käyttöön vain, jos yllä määritetty eväste on asetettu tähän arvoon.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/Performance/DebugModeType.php [Line: 48]</note>
+      </trans-unit>
       <trans-unit id="10402f7c5b23f2156415aefabea831d2" approved="yes">
         <source>A DKIM selector usually looks like 12345.domain. It must match the name of your DNS record.</source>
         <target state="final">DKIM-valitsin näyttää yleensä seuraavalta: 12345.domain. Sen on vastattava DNS-tietueesi nimeä.</target>
@@ -11,6 +21,16 @@
         <source>A category root is where a category tree can begin. This is used with multistore.</source>
         <target state="final">Perustuoteryhmään liittyvät kaikki muut tuoteryhmät. Tätä käytetään Monta kauppaa -asetuksen kanssa.</target>
         <note>File: src/Core/Import/EntityField/Provider/CategoryFieldsProvider.php [Line: 44]</note>
+      </trans-unit>
+      <trans-unit id="9afeb8748337da04d433f34b5a4e2ae8" approved="yes">
+        <source>A friendly name to identify this API client.</source>
+        <target state="final">Helposti tunnistettava nimi tälle API-asiakkaalle.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/AdminAPI/ApiClientType.php [Line: 35]</note>
+      </trans-unit>
+      <trans-unit id="256977e036c3b9977b5ad2057ce25747" approved="yes">
+        <source>Admin API forces the use of HTTPS with TLSv1.2 or higher, you can disable this check for debug mode only.</source>
+        <target state="final">Admin API edellyttää HTTPS-yhteyttä, jossa käytetään vähintään TLSv1.2:ta. Tämä tarkistus voidaan poistaa käytöstä vain debug-tilassa.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/AdminAPI/ConfigurationType.php [Line: 66]</note>
       </trans-unit>
       <trans-unit id="54cde7677b5a5624041c00c100224cbc" approved="yes">
         <source>All outdated sessions will be automatically cleared after the first connection attempt, but you can do it manually now if needed.</source>
@@ -52,20 +72,40 @@
         <target state="final">Ennen kuin valitset "Kyllä", tarkista, että PHP ei ole määritetty Apache-moduulina palvelimellasi.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Webservice/WebserviceConfigurationType.php [Line: 57]</note>
       </trans-unit>
+      <trans-unit id="a69a11ce9386d040c3f8190631a94405" approved="yes">
+        <source>Before enabling the Admin API, you must be sure to:</source>
+        <target state="final">Ennen Admin API:n käyttöönottoa varmista seuraavat asiat:</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/AdminAPI/ConfigurationType.php [Line: 30]</note>
+      </trans-unit>
       <trans-unit id="460e080fb0af5e1ca93a24dbf1e3da2f" approved="yes">
         <source>CCC allows you to reduce the loading time of your page. With these settings you will gain performance without even touching the code of your theme. Make sure, however, that your theme is compatible with PrestaShop 1.7+. Otherwise, CCC will cause problems.</source>
         <target state="final">CCC mahdollistaa sivun lataamisajan vähentämisen. Näillä asetuksilla lisäät suorituskykyä koskematta teemasi koodiin. Varmista kuitenkin, että teemasi on yhteensopiva PrestaShop 1.7+:n kanssa. Muussa tapauksessa CCC aiheuttaa ongelmia.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/performance.html.twig [Line: 149]</note>
+      </trans-unit>
+      <trans-unit id="571696489833d0436b478e10c526d6f2" approved="yes">
+        <source>Can be changed at any time.</source>
+        <target state="final">Voidaan muuttaa milloin tahansa.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionFieldDefinitionType.php [Line: 95]</note>
       </trans-unit>
       <trans-unit id="45d7b1d28cb1afbb45fdb620db725c10" approved="yes">
         <source>Check that URL rewriting is available on this server.</source>
         <target state="final">Tarkista, että URL uudelleenkirjoitus on saatavilla tällä palvelimella.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Webservice/WebserviceConfigurationType.php [Line: 32]</note>
       </trans-unit>
+      <trans-unit id="baa8a433ad80dca4cd8228bed0f9830a" approved="yes">
+        <source>Check that the ps_apiressources module is installed and enabled.</source>
+        <target state="final">Varmista, että ps_apiressources-moduuli on asennettu ja aktivoitu.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/AdminAPI/ConfigurationType.php [Line: 35]</note>
+      </trans-unit>
       <trans-unit id="000552d95fb9e18ac08ca27098bf1d41" approved="yes">
         <source>Check that the six methods GET, POST, PUT, PATCH, DELETE and HEAD are supported by this server.</source>
         <target state="final">Tarkista, että viisi metodia GET, POST, PUT, DELETE ja HEAD ovat tuettuna palvelimella.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Webservice/WebserviceConfigurationType.php [Line: 37]</note>
+      </trans-unit>
+      <trans-unit id="4fd3837cfea9a5bd4ff2e83318df2cd5" approved="yes">
+        <source>Check that your Admin API endpoint uses HTTPS protocol.</source>
+        <target state="final">Varmista, että Admin API -päätepiste on suojattu HTTPS-protokollalla.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/AdminAPI/ConfigurationType.php [Line: 50]</note>
       </trans-unit>
       <trans-unit id="0f81567617bb8ebc23f48e74d8ae8acf" approved="yes">
         <source>Check the IP address of the cookie in order to prevent your cookie from being stolen.</source>
@@ -84,7 +124,7 @@
       </trans-unit>
       <trans-unit id="07e451f21d83658a364e0548c86926b3" approved="yes">
         <source>Choose "No" to disable Customer Groups.</source>
-        <target state="final">Valitse "Ei" poistaakseni käyttäjäryhmät.</target>
+        <target state="final">Valitse "Ei" poistaaksesi asiakasryhmät käytöstä.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/Performance/OptionalFeaturesType.php [Line: 57]</note>
       </trans-unit>
       <trans-unit id="dadb7368382c41e65db131dde4acbddd" approved="yes">
@@ -137,6 +177,16 @@
         <target state="final">Yhdistä phpMyAdminiin ja valitse nykyinen tietokantasi.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/Backup/Blocks/backup_info.html.twig [Line: 14]</note>
       </trans-unit>
+      <trans-unit id="a603905470e2a5b8c13e96b579ef0dba" approved="yes">
+        <source>Debug</source>
+        <target state="final">Debug</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/LogsPage/Blocks/severity_levels.html.twig [Line: 16]</note>
+      </trans-unit>
+      <trans-unit id="37d7cc8fbd7928aa4a070298b5c65f65" approved="yes">
+        <source>Default: %type% — derived from the field type</source>
+        <target state="final">Oletus: %type% — johdettu kentän tyypistä</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 130]</note>
+      </trans-unit>
       <trans-unit id="dae623d110235f2837ca0a6e753305b8" approved="yes">
         <source>Define the upload limit for a downloadable product (in megabytes). This value has to be lower or equal to the maximum file upload allotted by your server (currently: %size% MB).</source>
         <target state="final">Määritä latausraja ladattaville tuotteille (megatavuina). Tämä arvo on oltava pienempi tai yhtä suuri kuin palvelimellasi asetettu raja (tällä hetkellä: %size% Mt).</target>
@@ -157,6 +207,55 @@
         <target state="final">Poista olemassaolevat taulut tuonnin yhteydessä.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Backup/BackupOptionsType.php [Line: 47]</note>
       </trans-unit>
+      <trans-unit id="2b04cfec31e54bfc9116278681c88c54" approved="yes">
+        <source>Enable / Disable the customer group page.</source>
+        <target state="final">Aktivoi tai poista käytöstä asiakasryhmäsivu.</target>
+        <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 51]</note>
+      </trans-unit>
+      <trans-unit id="e3b0435c3f0d00986c9a3c36f2adc541" approved="yes">
+        <source>Enable / Disable the merchandise return page.</source>
+        <target state="final">Aktivoi tai poista käytöstä tuotteiden palautussivu.</target>
+        <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 57]</note>
+      </trans-unit>
+      <trans-unit id="653da7468215e92375e35507b38e8baa" approved="yes">
+        <source>Enable / Disable the migrated quick access page.</source>
+        <target state="final">Ota käyttöön / poista käytöstä uudistettu pikalinkkisivu.</target>
+        <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 74]</note>
+      </trans-unit>
+      <trans-unit id="ba40d461815161e3564db4c519f5ba32" approved="yes">
+        <source>Enable / Disable the module configuration page.</source>
+        <target state="final">Aktivoi tai poista käytöstä modulien asetussivu.</target>
+      </trans-unit>
+      <trans-unit id="aa98968d82b215222dd5e4b3518050a9" approved="yes">
+        <source>Enable / Disable the new discount system.</source>
+        <target state="final">Ota uusi alennusjärjestelmä käyttöön tai poista se käytöstä.</target>
+        <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 63]</note>
+      </trans-unit>
+      <trans-unit id="15298e67b30b928fd857c6d2625debda" approved="yes">
+        <source>Enable / Disable the new front container.</source>
+        <target state="final">Aktivoi tai poista käytöstä uusi frontend-kontti.</target>
+        <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 48]</note>
+      </trans-unit>
+      <trans-unit id="996e7f50eaeadbb91f9dca2c2d1b9003" approved="yes">
+        <source>Enable / Disable the new pricing system. This feature introduces an improved pricing engine.</source>
+        <target state="final">Ota käyttöön / poista käytöstä uusi hinnoittelujärjestelmä. Tämä ominaisuus tuo mukanaan parannetun hinnoittelumoottorin.</target>
+        <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 70]</note>
+      </trans-unit>
+      <trans-unit id="619c636194b7d9017b2f76f37ae7e781" approved="yes">
+        <source>Enable / Disable the newly improved shipment system.</source>
+        <target state="final">Ota uusi parannettu lähetysjärjestelmä käyttöön tai poista se käytöstä.</target>
+        <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 60]</note>
+      </trans-unit>
+      <trans-unit id="437ad32eb05dae211c16bff63c093e05" approved="yes">
+        <source>Enable / Disable the store page.</source>
+        <target state="final">Aktivoi tai poista käytöstä myymäläsivu.</target>
+        <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 54]</note>
+      </trans-unit>
+      <trans-unit id="791671e0c5bc533d24d236d1f03c554a" approved="yes">
+        <source>Enable / Disable the tag page.</source>
+        <target state="final">Ota tunnistesivu käyttöön tai poista se käytöstä.</target>
+        <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 66]</note>
+      </trans-unit>
       <trans-unit id="3d24e5589702a2ecfd1d65813b4a892e" approved="yes">
         <source>Enable DKIM, fill in the fields and give it a try. If no email is sent, check logs.</source>
         <target state="final">Ota DKIM käyttöön, täytä kentät ja kokeile. Jos sähköpostia ei lähetetä, tarkista lokit.</target>
@@ -172,13 +271,18 @@
         <target state="final">Ota käyttöön tai poista käytöstä virheenkorjausprofilointi. Vianmääritys näyttää suorituskykyyn liittyvät tiedot jokaisen sivun alla ja auttaa löytämään kauppasi suorituskyvyn pullonkaulat.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/Performance/DebugModeType.php [Line: 56]</note>
       </trans-unit>
+      <trans-unit id="54fc44d77b5d7cbb0234880a1931dad9" approved="yes">
+        <source>Enable or disable the Admin API when multistore is enabled.</source>
+        <target state="final">Ota käyttöön tai poista käytöstä Admin API monikauppatilassa.</target>
+        <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 9]</note>
+      </trans-unit>
       <trans-unit id="a536359574c27ee963de828ff56241c7" approved="yes">
         <source>Enable or disable the migrated attribute page.</source>
         <target state="final">Ota käyttöön tai poista käytöstä siirretty määritesivu.</target>
       </trans-unit>
       <trans-unit id="8437c82aa6a57b80f6956352690d7e47" approved="yes">
         <source>Enable or disable the migrated carriers page.</source>
-        <target state="final">Ota käyttöön tai poista käytöstä siirretyt operaattorit -sivu.</target>
+        <target state="final">Ota käyttöön tai poista käytöstä uudistettu toimitustapasivu.</target>
         <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 29]</note>
       </trans-unit>
       <trans-unit id="f86c7bed82286a17b1e557d7235ed4a0" approved="yes">
@@ -212,7 +316,7 @@
       </trans-unit>
       <trans-unit id="21686cbcfb36e6039ba2f0af0909b05b" approved="yes">
         <source>Enable or disable the migrated states page.</source>
-        <target state="final">Ota käyttöön tai poista käytöstä siirretyt tilat -sivu.</target>
+        <target state="final">Ota käyttöön tai poista käytöstä uudistettu osavaltiosivu.</target>
         <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 25]</note>
       </trans-unit>
       <trans-unit id="acf9650ec7716ce837f6865d0dcc289b" approved="yes">
@@ -222,7 +326,7 @@
       </trans-unit>
       <trans-unit id="375f32d57378784ca73de6ae649adf60" approved="yes">
         <source>Enable or disable the migrated titles page.</source>
-        <target state="final">Ota käyttöön tai poista käytöstä siirretty otsikkosivu.</target>
+        <target state="final">Ota käyttöön tai poista käytöstä uudistettu tittelisivu.</target>
       </trans-unit>
       <trans-unit id="e667b16af30e0820218ad32242e284dc" approved="yes">
         <source>Enable or disable this shop group?</source>
@@ -239,10 +343,30 @@
         <target state="final">Usean lausekkeen kyselyjen ottaminen käyttöön lisää SQL-injektiohaavoittuvuuksien hyödyntämisen riskiä.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/RequestSql/SqlRequestSettingsType.php [Line: 43]</note>
       </trans-unit>
+      <trans-unit id="eaa93d46f6f13f8a30e57da7614aab9e" approved="yes">
+        <source>Entity or ObjectModel table name (e.g. product, customer, order, combination, attribute).</source>
+        <target state="final">Entiteetin tai ObjectModel-luokan taulun nimi (esim. product, customer, order, combination, attribute).</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionFieldDefinitionType.php [Line: 59]</note>
+      </trans-unit>
       <trans-unit id="902b0d55fddef6f8d651fe1035b7d4bd" approved="yes">
         <source>Error</source>
         <target state="final">Virhe</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/LogsPage/Blocks/severity_levels.html.twig [Line: 31]</note>
+      </trans-unit>
+      <trans-unit id="e6eadec0336eb998ef6d6f4ef534fc41" approved="yes">
+        <source>Experimental API endpoints are disabled by default in prod environment, this configuration allows to forcefully enable them.</source>
+        <target state="final">Oletusarvoisesti kokeelliset API-päätepisteet eivät ole käytössä tuotantoympäristössä. Tällä asetuksella ne voidaan ottaa käyttöön pakotetusti.</target>
+        <note>File: classes/lang/KeysReference/FeatureFlagLang.php [Line: 13]</note>
+      </trans-unit>
+      <trans-unit id="9801b5b0fd3f6e9dd65fe57fc5414b03" approved="yes">
+        <source>Expose this field in front-office presenters (Smarty templates).</source>
+        <target state="final">Näytä tämä kenttä verkkokaupan esittäjissä (Smarty-pohjissa).</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionVisibilityType.php [Line: 42]</note>
+      </trans-unit>
+      <trans-unit id="1978b25a26b9b14b908d39cf95e627c1" approved="yes">
+        <source>Extra options merged into the Symfony form type constructor, as a JSON object. Example: {"attr": {"class": "my-class"}, "row_attr": {"data-toggle": "tooltip"}}</source>
+        <target state="final">Symfony-lomaketyypin konstruktoriin yhdistettävät lisäasetukset JSON-objektina. Esimerkki: {"attr": {"class": "my-class"}, "row_attr": {"data-toggle": "tooltip"}}</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionAdvancedType.php [Line: 76]</note>
       </trans-unit>
       <trans-unit id="b8dc7c80939667637db7ac31ece215b9" approved="yes">
         <source>Fabulous</source>
@@ -268,6 +392,11 @@
         <target state="final">Tarkka domainnimi (pidä tämä tyhjänä jos et tiedä).</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Email/SmtpConfigurationType.php [Line: 30]</note>
       </trans-unit>
+      <trans-unit id="e74177cfd62cc619b5801c684550f633" approved="yes">
+        <source>Fully-qualified Symfony form type class name to override the default type mapping (e.g. Symfony\Component\Form\Extension\Core\Type\UrlType).</source>
+        <target state="final">Symfony-lomaketyypin täydellinen luokkanimi, joka ohittaa oletustyyppimäärityksen (esim. Symfony\Component\Form\Extension\Core\Type\UrlType).</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionAdvancedType.php [Line: 71]</note>
+      </trans-unit>
       <trans-unit id="0c6ad70beb3a7e76c3fc7adab7c46acc" approved="yes">
         <source>Good</source>
         <target state="final">Hyvä</target>
@@ -287,6 +416,11 @@
         <source>IP address or server name (e.g. smtp.mydomain.com).</source>
         <target state="final">IP-osoite tai palvelimen nimi (esim. smtp.minundomain.fi).</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Email/SmtpConfigurationType.php [Line: 38]</note>
+      </trans-unit>
+      <trans-unit id="6719fa135d15e3a9e1ec09409e5e09da" approved="yes">
+        <source>Identifier used as the column name (e.g. internal_code). Only letters, digits, and underscores.</source>
+        <target state="final">Sarakkeen nimenä käytettävä tunniste (esim. internal_code). Vain kirjaimia, numeroita ja alaviivoja.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionFieldDefinitionType.php [Line: 67]</note>
       </trans-unit>
       <trans-unit id="a1e749fdff79ab0d40843bacb8fe0de2" approved="yes">
         <source>If enabled, the backup script will drop your tables prior to restoring data. (ie. "DROP TABLE IF EXISTS")</source>
@@ -318,6 +452,11 @@
         <target state="final">Älä välitä tästä kentästä jos et käytä multistore-työkalua. Jos jätät tämän kentän tyhjäksi, käytetään oletuskauppaa.</target>
         <note>File: src/Core/Import/EntityField/Provider/SupplierFieldsProvider.php [Line: 47]</note>
       </trans-unit>
+      <trans-unit id="78718fcedf6e109eefb8fc2da41946b3" approved="yes">
+        <source>Indicate the minimum log levels that will be saved in database.</source>
+        <target state="final">Määritä vähimmäislokitasot, jotka tallennetaan tietokantaan.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Logs/DatabaseLogsType.php [Line: 32]</note>
+      </trans-unit>
       <trans-unit id="b80c52e7f679fba3c2837b42705fe779" approved="yes">
         <source>Informative only</source>
         <target state="final">Vain tiedoksi</target>
@@ -333,6 +472,21 @@
         <target state="final">Jätä tyhjäksi, jos ei ole.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Email/SmtpConfigurationType.php [Line: 56]</note>
       </trans-unit>
+      <trans-unit id="0160220cb7ffdabbf65ab9628c3992a2" approved="yes">
+        <source>Leave empty to follow the module's store association (currently: %stores%).</source>
+        <target state="final">Jätä tyhjäksi, jos haluat noudattaa moduulin kauppaliitosta (tällä hetkellä: %stores%).</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionShopsType.php [Line: 85]</note>
+      </trans-unit>
+      <trans-unit id="ab4ea187261018530663c29fffe4b8d9" approved="yes">
+        <source>Leave empty to follow the module's store association.</source>
+        <target state="final">Jätä tyhjäksi, jos haluat noudattaa moduulin kauppaliitosta.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionShopsType.php [Line: 81]</note>
+      </trans-unit>
+      <trans-unit id="47a636ae564deade7959d78321beb2ca" approved="yes">
+        <source>Leave empty to make this property available in all stores.</source>
+        <target state="final">Jätä tyhjäksi, jos haluat ominaisuuden olevan käytettävissä kaikissa kaupoissa.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionVisibilityType.php [Line: 57]</note>
+      </trans-unit>
       <trans-unit id="f88eb52dea2a0d6eb6d90304a91be4a0" approved="yes">
         <source>Log alerts will be sent to these emails. Please use a comma to separate them (e.g. pub@prestashop.com, anonymous@psgdpr.com).</source>
         <target state="final">Lokihälytykset lähetetään näihin sähköposteihin. Erottele ne pilkulla (esim. pub@prestashop.com, anonymous@psgdpr.com).</target>
@@ -342,6 +496,11 @@
         <source>Major issue (crash)!</source>
         <target state="final">Vakava ongelma (kaatuminen)!</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/LogsPage/Blocks/severity_levels.html.twig [Line: 36]</note>
+      </trans-unit>
+      <trans-unit id="a2e5956fbf71415db2731d4a42a312ad" approved="yes">
+        <source>Mark the field as required in the BO form and in the Admin API schema. This only drives the HTML/OpenAPI "required" flag — it never adds a server-side validation constraint by itself.</source>
+        <target state="final">Merkitse kenttä pakolliseksi hallintapaneelin lomakkeessa ja Admin API -skeemassa. Tämä ohjaa vain HTML/OpenAPI-"required"-lippua — se ei itsessään koskaan lisää palvelinpuolen validointirajoitetta.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionVisibilityType.php [Line: 47]</note>
       </trans-unit>
       <trans-unit id="1e4e1915fcb0b296ce2ffb029b27d730" approved="yes">
         <source>Name of the fourth domain of your shop, (e.g. myshop-media-server-3.com). If you do not have another domain, leave this field blank.</source>
@@ -358,10 +517,24 @@
         <target state="final">Myymäläsi kolmannen toimialueen nimi (esim. myshop-media-server-2.com). Jos sinulla ei ole toista toimialuetta, jätä tämä kenttä tyhjäksi.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/Performance/MediaServersType.php [Line: 32]</note>
       </trans-unit>
+      <trans-unit id="3ba4d8f6bfe74084fe07e4af68de0b41" approved="yes">
+        <source>No rules — any value is accepted.</source>
+        <target state="final">Ei sääntöjä — mikä tahansa arvo hyväksytään.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 267]</note>
+      </trans-unit>
+      <trans-unit id="a41f275826ca47fb692cd336d4592706" approved="yes">
+        <source>Not exposed on the Admin API yet.</source>
+        <target state="final">Ei vielä julkaistu Admin API:ssa.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 113]</note>
+      </trans-unit>
       <trans-unit id="2566fed9ede40ae26636b773594094cf" approved="yes">
         <source>Notifications are numbered bubbles displayed at the very top of your back office, right next to the shop's name. They display the number of new items since you last clicked on them.</source>
         <target state="final">Ilmoitukset on numeroituja kuplia hallintapaneelin yläosassa, liikkeesi nimen vieressä. Ne näyttävät uusien kohteiden määrän edellisen klikkauksen jälkeen.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/administration.html.twig [Line: 66]</note>
+      </trans-unit>
+      <trans-unit id="63516ccf290d2c29026e49372588fc26" approved="yes">
+        <source>ObjectModel table name (e.g. product, customer, order).</source>
+        <target state="final">ObjectModel-luokan taulun nimi (esim. product, customer, order).</target>
       </trans-unit>
       <trans-unit id="26b63f278101527e06a5547719568bb5" approved="yes">
         <source>Okay</source>
@@ -378,10 +551,25 @@
         <target state="final">Jos tämä valinta on käytössä, tämän ryhmän myymälöillä on yhteisiä asiakkaita. Jos asiakas rekisteröityy johonkin näistä myymälöistä, tili on automaattisesti käytössä tämän ryhmän muissakin myymälöissä.</target>
         <note>File: controllers/admin/AdminShopGroupController.php [Line: 207]</note>
       </trans-unit>
+      <trans-unit id="7c9a4bcccbddf2c0e59d5fab8a3c36b9" approved="yes">
+        <source>One value per line. Only used for the "Choice list" field type.</source>
+        <target state="final">Yksi arvo per rivi. Käytetään vain "Valintalista"-kenttätyypille.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionFieldDefinitionType.php [Line: 118]</note>
+      </trans-unit>
+      <trans-unit id="22536a0dd81fcab274a357e29a36d0d6" approved="yes">
+        <source>One value per line. Only used for the "Choice list" field type. Existing values cannot be removed, only new ones added.</source>
+        <target state="final">Yksi arvo per rivi. Käytetään vain "Valintalista"-kenttätyypille. Olemassa olevia arvoja ei voi poistaa, vain lisätä uusia.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionFieldDefinitionType.php [Line: 117]</note>
+      </trans-unit>
       <trans-unit id="c9f7248e8f5712f5438def77389e1c46" approved="yes">
         <source>Only UTF-8 and ISO 8859-1 encodings are allowed</source>
         <target state="final">Vain UTF-8 ja ISO 8859-1 koodaukset on sallittu</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/Blocks/import_panel.html.twig [Line: 71]</note>
+      </trans-unit>
+      <trans-unit id="6d490db61b8ecf0265c12a19a569cf70" approved="yes">
+        <source>Optional description to help identify the purpose of this API client.</source>
+        <target state="final">Valinnainen kuvaus, joka auttaa tunnistamaan tämän API-asiakkaan käyttötarkoituksen.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/AdminAPI/ApiClientType.php [Line: 79]</note>
       </trans-unit>
       <trans-unit id="d222c4d0463bd3f146536ac89c0d7c77" approved="yes">
         <source>Password should be at least %num% characters long.</source>
@@ -413,6 +601,11 @@
         <target state="final">Lähettää sähköpostin, kun tuonti on valmis. Siitä voi olla hyötyä suurten tiedostojen käsittelyssä, koska tuonti voi kestää jonkun aikaa.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Import/ImportType.php [Line: 105]</note>
       </trans-unit>
+      <trans-unit id="93374083974efdc447b9dff0c649a670" approved="yes">
+        <source>SQL DEFAULT clause value. Leave empty for no default.</source>
+        <target state="final">SQL DEFAULT -lausekkeen arvo. Jätä tyhjäksi, jos oletusarvoa ei tarvita.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionFieldDefinitionType.php [Line: 124]</note>
+      </trans-unit>
       <trans-unit id="04da1735a100af1089236ff39c5021ca" approved="yes">
         <source>Scores are integers from 0 to 4.</source>
         <target state="final">Pisteet ovat kokonaislukuja välillä 0-4.</target>
@@ -422,6 +615,11 @@
         <source>Select the stores the employee is allowed to access.</source>
         <target state="final">Valitse kaupat joihin työntekijällä on oikeus.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Employee/EmployeeType.php [Line: 202]</note>
+      </trans-unit>
+      <trans-unit id="3671c56ff8fdb767b599fa7f0942de2a" approved="yes">
+        <source>Serialized as All[…]</source>
+        <target state="final">Sarjallistetaan muodossa All[…]</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 250]</note>
       </trans-unit>
       <trans-unit id="7bf215c957e661c3bd8ad7f6221675c9" approved="yes">
         <source>Set "Enable Shop" to "No" in the "Maintenance" page under the "Preferences" menu.</source>
@@ -458,6 +656,26 @@
         <target state="final">Jotkut ominaisuudet voidaan poistaa käytöstä suorituskyvyn parantamiseksi.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/performance.html.twig [Line: 117]</note>
       </trans-unit>
+      <trans-unit id="405fb020d5b119508ae22b0c885fb0df" approved="yes">
+        <source>Symfony translation domain for the description wording.</source>
+        <target state="final">Kuvaustekstin Symfony-käännösalue.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionLabelsType.php [Line: 46]</note>
+      </trans-unit>
+      <trans-unit id="11760cb45895447ee908431c7d706b9e" approved="yes">
+        <source>Symfony translation domain for the label wording (e.g. "Admin.Catalog.Feature").</source>
+        <target state="final">Otsikkotekstin Symfony-käännösalue (esim. "Admin.Catalog.Feature").</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionLabelsType.php [Line: 36]</note>
+      </trans-unit>
+      <trans-unit id="0b89d9e2b2fcb4f0c78ba70999eb2e94" approved="yes">
+        <source>The URL must start with "index.php" (e.g. index.php?controller=AdminProducts).</source>
+        <target state="final">URL-osoitteen on alettava merkkijonolla "index.php" (esim. index.php?controller=AdminProducts).</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/QuickAccess/QuickAccessType.php [Line: 47]</note>
+      </trans-unit>
+      <trans-unit id="632302a9aad39525dd7c924a2cd01053" approved="yes">
+        <source>The duration for which an access token remains valid.</source>
+        <target state="final">Aika, jonka käyttöoikeustunnus pysyy voimassa.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/AdminAPI/ApiClientType.php [Line: 101]</note>
+      </trans-unit>
       <trans-unit id="7256aed5ef7ebd86c3b3d98480d9cc60" approved="yes">
         <source>The private key starts with -----BEGIN RSA PRIVATE KEY-----.</source>
         <target state="final">Yksityinen avain alkaa: -----BEGIN RSA PRIVATE KEY-----.</target>
@@ -468,10 +686,30 @@
         <target state="final">Valitsemallasi myymälällä on jo pääasiallinen URL. Näin ollen, jos asetat tämän pääasialliseksi URL:ksi, vanhempi pääasiallinen URL asetetaan tavalliseksi URL:ksi.</target>
         <note>File: controllers/admin/AdminShopUrlController.php [Line: 188]</note>
       </trans-unit>
+      <trans-unit id="4c63a96067c3efe7d753b811696f7bac" approved="yes">
+        <source>The unique identifier for this client, used for API authentication. Only lowercase letters, numbers and hyphens are allowed.</source>
+        <target state="final">Tämän API-asiakkaan yksilöllinen tunniste, jota käytetään API-avaimen todennuksessa. Vain pienet kirjaimet, numerot ja yhdysmerkit ovat sallittuja.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/AdminAPI/ApiClientType.php [Line: 57]</note>
+      </trans-unit>
+      <trans-unit id="dde647098e1fb2236dc49df662679a7f" approved="yes">
+        <source>This FeatureFlag is forced by Env.</source>
+        <target state="final">Tämä FeatureFlag on pakotettu Env-asetuksilla.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/FeatureFlag/FormTheme/feature_flag_form.html.twig [Line: 31]</note>
+      </trans-unit>
       <trans-unit id="767bd2cbfe41f0aa3f3e4ff306a75b89" approved="yes">
         <source>This feature allows you to identify modules that might be causing bugs on your store. Disable all non-built-in modules (not listed in composer.json). Then, re-enable each module one by one and check that everything works properly before moving on to the next one.</source>
         <target state="final">Tämän ominaisuuden avulla voit tunnistaa moduulit, jotka saattavat aiheuttaa virheitä kaupassasi. Poista käytöstä kaikki muut kuin sisäänrakennetut moduulit (joita ei ole lueteltu composer.json-tiedostossa). Ota sitten jokainen moduuli uudelleen käyttöön yksi kerrallaan ja tarkista, että kaikki toimii kunnolla, ennen kuin siirryt seuraavaan moduuliin.</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/performance.html.twig [Line: 73]</note>
+      </trans-unit>
+      <trans-unit id="e24cfb028e792dcb7072b340106e7b86" approved="yes">
+        <source>This field doesn't appear in any back-office form yet.</source>
+        <target state="final">Tämä kenttä ei vielä näy missään hallintapaneelin lomakkeessa.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 90]</note>
+      </trans-unit>
+      <trans-unit id="4ad6dbf7bfa141bb4acd0c80563ab577" approved="yes">
+        <source>This field doesn't appear in any back-office grid yet.</source>
+        <target state="final">Tämä kenttä ei vielä näy missään hallintapaneelin listauksessa.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 102]</note>
       </trans-unit>
       <trans-unit id="7e7b350e5cee624789b1e263ec59db26" approved="yes">
         <source>This is the physical folder for your store on the web server. Leave this field empty if your store is installed on the root path. For instance, if your store is available at www.example.com/my-store/, you must input my-store/ in this field.</source>
@@ -488,6 +726,16 @@
         <target state="final">Tämä lisää sääntöjä htaccess-tiedostoon, joka parantaa mm. välimuistin toimintaa.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/Performance/CombineCompressCacheType.php [Line: 32]</note>
       </trans-unit>
+      <trans-unit id="19255a75ba7ff68fd04da7f41d7601ce" approved="yes">
+        <source>Translation wording shown as help text below the BO form field.</source>
+        <target state="final">Käännösteksti, joka näytetään ohjetekstinä hallintapaneelin lomakekentän alla.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionLabelsType.php [Line: 41]</note>
+      </trans-unit>
+      <trans-unit id="b15d3d3b1286c0558048cfc81a2f6dde" approved="yes">
+        <source>Translation wording shown as label in BO forms and grids (e.g. "Internal code").</source>
+        <target state="final">Käännösteksti, joka näytetään otsikkona hallintapaneelin lomakkeissa ja listauksissa (esim. "Internal code").</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionLabelsType.php [Line: 31]</note>
+      </trans-unit>
       <trans-unit id="f6e7829277b67d5a8805d6728a810362" approved="yes">
         <source>URL rewriting must be activated on your server to use this feature.</source>
         <target state="final">URL uudelleen kirjoitus on oltava aktivoituna palvelimellasi käyttääksesi tätä ominaisuutta.</target>
@@ -502,6 +750,16 @@
         <source>Use this option to associate data (products, modules, etc.) the same way for each selected shop.</source>
         <target state="final">Käytä tätä valintaa liittääksesi tietoja (tuotteita, moduuleita jne.) samalla tavoin jokaiseen valittuun myymälään.</target>
         <note>File: controllers/admin/AdminShopController.php [Line: 638]</note>
+      </trans-unit>
+      <trans-unit id="5d35a5091a1ea7c3463a9d36938921fa" approved="yes">
+        <source>VARCHAR size for string type only (defaults to 255). Can only be increased once set.</source>
+        <target state="final">VARCHAR-koko, vain merkkijonotyypille (oletus 255). Asettamisen jälkeen kokoa voi vain kasvattaa.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionFieldDefinitionType.php [Line: 102]</note>
+      </trans-unit>
+      <trans-unit id="6157d830a73f46b873bfd8f80622bc2d" approved="yes">
+        <source>VARCHAR size for string type only (defaults to 255). Ignored for other types.</source>
+        <target state="final">VARCHAR-koko, vain merkkijonotyypille (oletus 255). Ohitetaan muilla tyypeillä.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionFieldDefinitionType.php [Line: 103]</note>
       </trans-unit>
       <trans-unit id="0eaadb4fcb48a0a0ed7bc9868be9fbaa" approved="yes">
         <source>Warning</source>
@@ -538,6 +796,21 @@
         <target state="final">Jossa asiakkaat lähettävät viestin tilaussivulla.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Email/EmailConfigurationType.php [Line: 58]</note>
       </trans-unit>
+      <trans-unit id="482587f62d9271292565e699a38d1fdc" approved="yes">
+        <source>Where this field appears in the back office and Admin API.</source>
+        <target state="final">Missä tämä kenttä näkyy hallintapaneelissa ja Admin API:ssa.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionAdvancedType.php [Line: 166]</note>
+      </trans-unit>
+      <trans-unit id="8c9efd21dc4745179cd578c8288f0766" approved="yes">
+        <source>Whether the storage column allows NULL values.</source>
+        <target state="final">Salliiko tallennussarake NULL-arvot.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionFieldDefinitionType.php [Line: 111]</note>
+      </trans-unit>
+      <trans-unit id="09b11e8e027ae8a936c05c1920ff3cd5" approved="yes">
+        <source>Whether the storage column allows NULL values. Can only be relaxed (not tightened) once set.</source>
+        <target state="final">Salliiko tallennussarake NULL-arvot. Asettamisen jälkeen rajoitusta voi vain löysentää (ei tiukentaa).</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionFieldDefinitionType.php [Line: 110]</note>
+      </trans-unit>
       <trans-unit id="09fac4ee316f450e3defd79540c2d9fe" approved="yes">
         <source>You can also export the query results as a CSV file by clicking on the "%export_label%" button</source>
         <target state="final">Voit myös viedä kyselyn tulokset CSV-tiedostona klikkaamalla "%export_label%"-painiketta</target>
@@ -568,6 +841,11 @@
         <target state="final">Tätä parametria ei voi asettaa "Ei", jos jotkut tuotteesi käyttävät jo yhdistelmiä</target>
         <note>File: src/PrestaShopBundle/Form/Admin/AdvancedParameters/Performance/OptionalFeaturesType.php [Line: 48]</note>
       </trans-unit>
+      <trans-unit id="8db282bbacb665026960e0792359ed0a" approved="yes">
+        <source>common: one value per entity. lang: one value per entity × language. shop: one value per entity × shop.</source>
+        <target state="final">common: yksi arvo per entiteetti. lang: yksi arvo per entiteetti × kieli. shop: yksi arvo per entiteetti × kauppa.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/ExtraPropertyDefinitionFieldDefinitionType.php [Line: 87]</note>
+      </trans-unit>
       <trans-unit id="45af6698125d6f9be9517cd8879d0285" approved="yes">
         <source>e.g. 1; Blouse; 129.90; 5</source>
         <target state="final">esim. 1; Pusero; 129,90; 5</target>
@@ -578,10 +856,20 @@
         <target state="final">esim. Pusero; punainen.jpg, sininen.jpg, vihrea.jpg; 129,90 </target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Import/ImportType.php [Line: 68]</note>
       </trans-unit>
+      <trans-unit id="69b2fa39bac2b03f7b5c8e63bf5c6e99" approved="yes">
+        <source>https://docs.prestashop-project.org/v.8-documentation/user-guide/configuring-shop/advanced-parameters/import</source>
+        <target state="final">https://docs.prestashop-project.org/v.8-documentation/user-guide/configuring-shop/advanced-parameters/import</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/Blocks/import_panel.html.twig [Line: 21]</note>
+      </trans-unit>
       <trans-unit id="9d23c31f2dcc1ace9296037f327563a4" approved="yes">
         <source>https://en.wikipedia.org/wiki/Comma-separated_values</source>
         <target state="final">https://en.wikipedia.org/wiki/Comma-separated_values</target>
         <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/Blocks/import_panel.html.twig [Line: 27]</note>
+      </trans-unit>
+      <trans-unit id="8f721ea172bf088a113e7ba6a62f381d" approved="yes">
+        <source>no options</source>
+        <target state="final">ei asetuksia</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Configure/AdvancedParameters/ExtraPropertyDefinition/FormTheme/definition_form_theme.html.twig [Line: 350]</note>
       </trans-unit>
       <trans-unit id="e81c4e4f2b7b93b481e13a8553c2ae1b" approved="yes">
         <source>or</source>

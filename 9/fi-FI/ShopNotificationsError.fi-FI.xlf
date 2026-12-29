@@ -9,7 +9,7 @@
       </trans-unit>
       <trans-unit id="7cc92687130ea12abb80556681538001" approved="yes">
         <source>An error occurred during the image upload process.</source>
-        <target state="final">Aikana tapahtui virhe kuva upload.</target>
+        <target state="final">Kuvan lataamisessa tapahtui virhe.</target>
         <note>File: controllers/front/ProductController.php [Line: 980]</note>
       </trans-unit>
       <trans-unit id="636ae3559a19937ca8e53781d804a34d" approved="yes">
@@ -24,7 +24,7 @@
       </trans-unit>
       <trans-unit id="619469491be87d328254b6f41cd73770" approved="yes">
         <source>An error occurred with your account, which prevents us from updating the new password. Please report this issue using the contact form.</source>
-        <target state="final">Tililläsi virhe, joka estää meitä lähettämästä sinulle uutta salasanaa. Ilmoita yhteydenottolomakkeella tästä virheestä.</target>
+        <target state="final">Tililläsi on virhe, joka estää uuden salasanan päivittämisen. Ilmoita ongelmasta yhteydenottolomakkeella.</target>
         <note>File: controllers/front/PasswordController.php [Line: 236]</note>
       </trans-unit>
       <trans-unit id="97f79d53b078e529949d5c3c8b676d52" approved="yes">
@@ -79,7 +79,7 @@
       </trans-unit>
       <trans-unit id="d2f614cac7a0f970168f6d129860a1c0" approved="yes">
         <source>Invalid email/password combination</source>
-        <target state="final">Virheellinen salasana tai käyttäjätunnus</target>
+        <target state="final">Virheellinen sähköpostiosoite tai salasana</target>
         <note>File: classes/form/CustomerPersister.php [Line: 60]</note>
       </trans-unit>
       <trans-unit id="456e77e04e2e26231ee352304627b26d" approved="yes">
@@ -109,7 +109,7 @@
       </trans-unit>
       <trans-unit id="9730e222894d4568ed4cd2de30cb233a" approved="yes">
         <source>Null quantity.</source>
-        <target state="final">Tuotetta ei ole.</target>
+        <target state="final">Määrä ei voi olla nolla.</target>
         <note>File: controllers/front/CartController.php [Line: 371]</note>
       </trans-unit>
       <trans-unit id="b55e152dc0683c3d315b6baabb98495d" approved="yes">
@@ -172,6 +172,11 @@
         <target state="final">Jotkin tuotteet eivät ole enää saatavilla, ja emme voi uusia tilaustasi.</target>
         <note>File: controllers/front/OrderController.php [Line: 75]</note>
       </trans-unit>
+      <trans-unit id="09389b199ea8bfbfbaae78c3ba7a22e9" approved="yes">
+        <source>Some of the countries used in your cart are not available and cannot be used.</source>
+        <target state="final">Osa ostoskorissasi käytetyistä maista ei ole saatavilla, eikä niitä voi käyttää.</target>
+        <note>File: controllers/front/CartController.php [Line: 74]</note>
+      </trans-unit>
       <trans-unit id="56ca67fde405db4d75fb5fc3350db81b" approved="yes">
         <source>Sorry. We cannot renew your order.</source>
         <target state="final">Valitettavasti emme voi uusia tilaustasi.</target>
@@ -181,6 +186,11 @@
         <source>The %1$s field is too long (%2$d chars max).</source>
         <target state="final">Kenttä %1$s on liian pitkä (enintään %2$d merkkiä).</target>
         <note>File: classes/form/CustomerForm.php [Line: 239]</note>
+      </trans-unit>
+      <trans-unit id="fd1126287a58ab175c3b0897e7edd58c" approved="yes">
+        <source>The %1$s field is too short (%2$d chars min).</source>
+        <target state="final">Kenttä %1$s on liian lyhyt (vähintään %2$d merkkiä).</target>
+        <note>File: classes/form/AbstractForm.php [Line: 172]</note>
       </trans-unit>
       <trans-unit id="f3e3f424a084383aa2931fae612b1ff1" approved="yes">
         <source>The confirmation is empty: please fill in the password confirmation as well</source>
@@ -202,6 +212,26 @@
         <target state="final">Sähköpostiosoite on jo käytössä, käytä toista tai kirjaudu sisään</target>
         <note>File: classes/form/CustomerPersister.php [Line: 197]</note>
       </trans-unit>
+      <trans-unit id="9f959372268fda5f06b49d077ed941e1" approved="yes">
+        <source>The gift product does not exist.</source>
+        <target state="final">Lahjatuotetta ei ole olemassa.</target>
+        <note>File: classes/CartRule.php [Line: 933]</note>
+      </trans-unit>
+      <trans-unit id="4baa4e35a1173de37bce58af05803bda" approved="yes">
+        <source>The gift product does not meet the minimum quantity.</source>
+        <target state="final">Lahjatuote ei täytä vähimmäismäärää.</target>
+        <note>File: classes/CartRule.php [Line: 942]</note>
+      </trans-unit>
+      <trans-unit id="0364c76b309bba9067ed6ef5e7d97682" approved="yes">
+        <source>The gift product is not available for order.</source>
+        <target state="final">Lahjatuote ei ole tilattavissa.</target>
+        <note>File: classes/CartRule.php [Line: 938]</note>
+      </trans-unit>
+      <trans-unit id="ed56a97de28eeeda0a69ab1b81076ff9" approved="yes">
+        <source>The gift product is out of stock.</source>
+        <target state="final">Lahjatuote on loppu varastosta.</target>
+        <note>File: classes/CartRule.php [Line: 958]</note>
+      </trans-unit>
       <trans-unit id="2ef90fa1b9369f1ad3ca66852ca464a2" approved="yes">
         <source>The invoice was not found.</source>
         <target state="final">Laskua ei löydy</target>
@@ -209,7 +239,7 @@
       </trans-unit>
       <trans-unit id="9fa9fed2500d3834c9ab9ed7509eabd2" approved="yes">
         <source>The item %product% in your cart is now a product with attributes. Please delete it and choose one of its combinations to proceed with your order.</source>
-        <target state="final">Tuote %product% ostoskorissasi on nyt tuote optioilla. Ole hyvä ja poista se ja valitse joku sen yhdistelmistä edetäksesi tilauksessasi.</target>
+        <target state="final">Ostoskorisi tuotteesta %product% on nyt eri vaihtoehtoja. Poista tuote ja valitse jokin vaihtoehdoista jatkaaksesi tilausta.</target>
         <note>File: controllers/front/CartController.php [Line: 659]</note>
       </trans-unit>
       <trans-unit id="3dc245110e1f3601860c20299d97c01d" approved="yes">
@@ -219,7 +249,7 @@
       </trans-unit>
       <trans-unit id="a5e06c56adb314048d97a666db5c1d5a" approved="yes">
         <source>The minimum amount to benefit from this promo code is %s.</source>
-        <target state="final">Vähimmäismäärä tämän koodin käyttöön on %s.</target>
+        <target state="final">Vähimmäissumma tämän koodin käyttöön on %s.</target>
         <note>File: classes/CartRule.php [Line: 1009]</note>
       </trans-unit>
       <trans-unit id="feb34b89eb5bf8066025f508b9b86ab2" approved="yes">
@@ -229,7 +259,7 @@
       </trans-unit>
       <trans-unit id="f43333ea2272fed37fc121a2e09755c3" approved="yes">
         <source>The minimum score must be: %s</source>
-        <target state="final">Minimi tulee olla: %s</target>
+        <target state="final">Salasanan vahvuuden on oltava vähintään: %s</target>
         <note>File: controllers/front/PasswordController.php [Line: 169]</note>
       </trans-unit>
       <trans-unit id="ffabab221ec5c24fbdb4a70ad48bc985" approved="yes">
@@ -254,7 +284,7 @@
       </trans-unit>
       <trans-unit id="2d30f823fe8f59bbcbec1fec853e4549" approved="yes">
         <source>The product deadline is in the past.</source>
-        <target state="final">Tuotteen deadline on menneisyydessä.</target>
+        <target state="final">Tuotteen latausaika on päättynyt.</target>
         <note>File: controllers/front/GetFileController.php [Line: 328]</note>
       </trans-unit>
       <trans-unit id="d5304279c07642327b2909efd15ff539" approved="yes">
@@ -266,6 +296,11 @@
         <source>The voucher code is invalid.</source>
         <target state="final">Kupongin koodi on virheellinen.</target>
         <note>File: controllers/front/CartController.php [Line: 245]</note>
+      </trans-unit>
+      <trans-unit id="b4467fe25466af11a606a43505ca709b" approved="yes">
+        <source>There are %d% errors:</source>
+        <target state="final">Löytyi %d% virhettä:</target>
+        <note>File: themes/hummingbird/templates/_partials/form-errors.tpl [Line: 11]</note>
       </trans-unit>
       <trans-unit id="a923575984949608ce04c4984806ec2a" approved="yes">
         <source>There are not enough products in stock</source>
@@ -287,6 +322,11 @@
         <target state="final">Tämä kori oli jo käytössä tilauksessa ja se on vanhentunut.</target>
         <note>File: classes/controller/FrontController.php [Line: 1417]</note>
       </trans-unit>
+      <trans-unit id="79658ac80c7883992c8a1963edf9a15b" approved="yes">
+        <source>This category is no longer available.</source>
+        <target state="final">Kategoria ei ole enää saatavilla.</target>
+        <note>File: controllers/front/listing/CategoryController.php [Line: 129]</note>
+      </trans-unit>
       <trans-unit id="c9615dc36879116ef8c5f1ab08543191" approved="yes">
         <source>This file no longer exists.</source>
         <target state="final">Tiedostoa ei enää ole.</target>
@@ -304,7 +344,7 @@
       </trans-unit>
       <trans-unit id="1347119d36ae31564a89763f21476c1a" approved="yes">
         <source>This product does not exist in our store.</source>
-        <target state="final">Tämä tuotetta ei ole myymälästämme.</target>
+        <target state="final">Tätä tuotetta ei ole kaupassamme.</target>
         <note>File: controllers/front/GetFileController.php [Line: 324]</note>
       </trans-unit>
       <trans-unit id="38d5595927b80b331239ef904341b07c" approved="yes">
@@ -362,6 +402,16 @@
         <target state="final">Tämä alennuskuponki ei ole vielä voimassa</target>
         <note>File: classes/CartRule.php [Line: 800]</note>
       </trans-unit>
+      <trans-unit id="a20fe641706c6d834ac58b38b9f51e68" approved="yes">
+        <source>This voucher is not valid.</source>
+        <target state="final">Tämä alennuskuponki ei ole voimassa.</target>
+        <note>File: classes/CartRule.php [Line: 758]</note>
+      </trans-unit>
+      <trans-unit id="ed939db0f58724536e02ee865759f6aa" approved="yes">
+        <source>Unknown type of product restriction</source>
+        <target state="final">Tuntematon tuoterajoituksen tyyppi</target>
+        <note>File: classes/CartRule.php [Line: 1399]</note>
+      </trans-unit>
       <trans-unit id="909179695703d6a048fab0bcc9af4758" approved="yes">
         <source>We cannot regenerate your password with the data you've submitted</source>
         <target state="final">Antamiesi tietojen perusteella emme voi luoda uutta salasanaa</target>
@@ -374,7 +424,7 @@
       </trans-unit>
       <trans-unit id="de10fc28511b894f704c1a67fcff7b4f" approved="yes">
         <source>You already have the maximum quantity available for this product.</source>
-        <target state="final">Sinulla on jo enimmäismäärää tästä tuotteesta.</target>
+        <target state="final">Sinulla on jo enimmäismäärä tätä tuotetta.</target>
         <note>File: controllers/front/CartController.php [Line: 520]</note>
       </trans-unit>
       <trans-unit id="eacc42ec99f31bde627c93b8ab96c0e5" approved="yes">
@@ -391,6 +441,11 @@
         <source>You can't transform your account into a customer account, because a registered customer with the same email already exists.</source>
         <target state="final">Et voi muuttaa tiliäsi asiakastiliksi, koska rekisteröity asiakas jolla on sama sähköpostiosoite on jo olemassa.</target>
         <note>File: controllers/front/OrderConfirmationController.php [Line: 181]</note>
+      </trans-unit>
+      <trans-unit id="8fe66c3c46ecf419981de3f251abc7e3" approved="yes">
+        <source>You cannot have a customizable gift.</source>
+        <target state="final">Lahjatuote ei voi olla muokattava tuote.</target>
+        <note>File: classes/CartRule.php [Line: 946]</note>
       </trans-unit>
       <trans-unit id="194496a52d41fba1c9e6140c4eb34f83" approved="yes">
         <source>You cannot regenerate the password for this account.</source>
@@ -454,7 +509,7 @@
       </trans-unit>
       <trans-unit id="15ef0f1f63c1e8a9fb8abad024939262" approved="yes">
         <source>You have no merchandise return authorizations.</source>
-        <target state="final">Sinulla ei ole palautusnumeroita.</target>
+        <target state="final">Sinulla ei ole tuotepalautuksia.</target>
         <note>File: themes/hummingbird/templates/customer/order-follow.tpl [Line: 62]</note>
       </trans-unit>
       <trans-unit id="98bc3b9df6852d17661209b9c969128b" approved="yes">

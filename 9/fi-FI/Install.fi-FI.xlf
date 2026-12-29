@@ -22,6 +22,11 @@
         <target state="final"><![CDATA[<b>Varoitus: Et voi käyttää enää tätä työkalua kauppasi päivittämiseen.</b><br /><br />Sinulla on jo <b>PrestaShop-versio %version% asennettuna</b>.<br /><br />Jos haluat päivittää uusimpaan versioon, ole hyvä ja käytä 1-Click Upgrade moduulia ja noudata sen ohjeita.]]></target>
         <note>File: install-dev/theme/views/welcome.php [Line: 12]</note>
       </trans-unit>
+      <trans-unit id="b806a1ab08328688f0ffd7ddae7ca0b9" approved="yes">
+        <source>A warning was triggered during installation</source>
+        <target state="final">Asennuksen aikana annettiin varoitus</target>
+        <note>File: install-dev/theme/views/process.php [Line: 40]</note>
+      </trans-unit>
       <trans-unit id="5b56439cb79f3a01ae56d92e52be2218" approved="yes">
         <source><![CDATA[An SQL error occurred for entity <i>%entity%</i>: <i>%message%</i>]]></source>
         <target state="final"><![CDATA[SQL-virhe yksikölle <i>%entity%</i>: <i>%message%</i>]]></target>
@@ -34,7 +39,7 @@
       </trans-unit>
       <trans-unit id="7433acfc71c103b95ddc7f861ecd55ee" approved="yes">
         <source>At least one table with same prefix was already found, please change your prefix or drop your database</source>
-        <target state="final">Ainakin yhdessä taulukossa on sama _prefix, muuta _prefix tai poista tietokanta</target>
+        <target state="final">Tietokannassa on jo vähintään yksi taulu samalla etuliitteellä. Vaihda etuliite tai poista tietokanta.</target>
         <note>File: src/PrestaShopBundle/Install/Database.php [Line: 67]</note>
       </trans-unit>
       <trans-unit id="0462e75865c8794c7785f7c6952ae7a3" approved="yes">
@@ -154,7 +159,7 @@
       </trans-unit>
       <trans-unit id="fa6724c724e5524034b09c9bbac81f07" approved="yes">
         <source>Choose your language</source>
-        <target state="final">valikko_tervetuloa</target>
+        <target state="final">Valitse kieli</target>
         <note>File: install-dev/classes/controllerHttp.php [Line: 84]</note>
       </trans-unit>
       <trans-unit id="039c15f5a6879d4a65fb0f67f8f90f09" approved="yes">
@@ -331,6 +336,11 @@
         <source>Files</source>
         <target state="final">Tiedostot</target>
         <note>File: install-dev/controllers/http/system.php [Line: 95]</note>
+      </trans-unit>
+      <trans-unit id="54f1d2c740c2bc4f7866c1cdb42ae9c9" approved="yes">
+        <source>Finalization</source>
+        <target state="final">Viimeistely</target>
+        <note>File: install-dev/controllers/http/process.php [Line: 341]</note>
       </trans-unit>
       <trans-unit id="20db0bfeecd8fe60533206a2b5e9891a" approved="yes">
         <source>First name</source>
@@ -669,12 +679,12 @@
       </trans-unit>
       <trans-unit id="3aea774cdcd8f2c45549f10758a71323" approved="yes">
         <source>Store information</source>
-        <target state="final">valikko_määritykset</target>
+        <target state="final">Kaupan tiedot</target>
         <note>File: install-dev/classes/controllerHttp.php [Line: 99]</note>
       </trans-unit>
       <trans-unit id="b68b681631a5198ce1120f9ffd06f77a" approved="yes">
         <source>Store installation</source>
-        <target state="final">valikko_edistyminen</target>
+        <target state="final">Kaupan asennus</target>
         <note>File: install-dev/classes/controllerHttp.php [Line: 114]</note>
       </trans-unit>
       <trans-unit id="e72dca5d5a8a4706a206f3225324bf44" approved="yes">
@@ -707,6 +717,11 @@
         <target state="final">Testaa tietokantayhteys nyt!</target>
         <note>File: install-dev/theme/views/database.php [Line: 43]</note>
       </trans-unit>
+      <trans-unit id="c331bfefd5fde2616161931bcc9e0c3c" approved="yes">
+        <source>The admin folder could not be renamed into %folderName%</source>
+        <target state="final">Admin-kansion uudelleennimeäminen kohteeksi %folderName% epäonnistui.</target>
+        <note>File: src/PrestaShopBundle/Install/Install.php [Line: 1250]</note>
+      </trans-unit>
       <trans-unit id="bc4b85255c14de3bf09748a093c63529" approved="yes">
         <source>The default port is 3306. To use a different port, add the port number at the end of your server's address i.e ":4242".</source>
         <target state="final">Oletusportti on 3306. Käyttääksesi toista porttia, lisää portin numero palvelimen osoitteen loppuun, esim. ":4242".</target>
@@ -717,6 +732,11 @@
         <target state="final">Kenttä %field% voi olla enintään %limit% merkkiä</target>
         <note>File: install-dev/controllers/http/configure.php [Line: 95]</note>
       </trans-unit>
+      <trans-unit id="ac58f665b88ea5e66cdffde22681474a" approved="yes">
+        <source>The file app/config/parameters.php from a previous installation targets the database "%name%" on "%server%", which cannot be reached. Delete it and the var/cache folder, then run the installation again.</source>
+        <target state="final">Aiemman asennuksen tiedosto app/config/parameters.php viittaa palvelimen "%server%" tietokantaan "%name%", johon ei saada yhteyttä. Poista tiedosto ja var/cache-kansio ja suorita asennus sitten uudelleen.</target>
+        <note>File: install-dev/controllers/console/process.php [Line: 218]</note>
+      </trans-unit>
       <trans-unit id="239e971a06ff313e2b8aafa9b51286c9" approved="yes">
         <source>The language selection above only applies to the Installation Assistant. Once your store is installed, you can choose the language of your store from over %d% translations, all for free!</source>
         <target state="final">Kielivalinta yllä koskee vain "Asennusapua". Kun myymälä on asennettu, voit valita kielen yli %d% käännöksestä, kaikki ilmaiseksi!</target>
@@ -724,7 +744,7 @@
       </trans-unit>
       <trans-unit id="f43333ea2272fed37fc121a2e09755c3" approved="yes">
         <source>The minimum score must be: %s</source>
-        <target state="final">Minimi tulee olla: %s</target>
+        <target state="final">Vähimmäispistemäärä on: %s</target>
         <note>File: install-dev/theme/views/configure.php [Line: 155]</note>
       </trans-unit>
       <trans-unit id="74d36cb95a84f88728b3d69678aba185" approved="yes">
@@ -761,6 +781,11 @@
         <source>To install PrestaShop, you need to have JavaScript enabled in your browser.</source>
         <target state="final">Selaimen JavaScript-tuki tulee olla käytössä PrestaShopia asennettaessa.</target>
         <note>File: install-dev/theme/views/layout.php [Line: 73]</note>
+      </trans-unit>
+      <trans-unit id="2c1443814274bb61e95631e43a85d642" approved="yes">
+        <source><![CDATA[To use PrestaShop, you must <a href="https://devdocs.prestashop-project.org/9/basics/installation/#creating-a-database-for-your-shop" target="_blank">create a database</a> to collect all of your store's data-related activities.]]></source>
+        <target state="final"><![CDATA[PrestaShopin käyttö edellyttää, että <a href="https://devdocs.prestashop-project.org/9/basics/installation/#creating-a-database-for-your-shop" target="_blank">luot tietokannan</a> kauppasi tietoja varten.]]></target>
+        <note>File: install-dev/theme/views/database.php [Line: 12]</note>
       </trans-unit>
       <trans-unit id="8406b91fd5a290de3a1e1516db6e79b8" approved="yes">
         <source>Unable to generate private keys using openssl_pkey_new. Check your OpenSSL configuration, especially the path to openssl.cafile.</source>
@@ -824,7 +849,7 @@
       </trans-unit>
       <trans-unit id="a0623b78a5f2cfe415d9dbbd4428ea40" approved="yes">
         <source>Your Account</source>
-        <target state="final">Asiakassivut</target>
+        <target state="final">Tilisi</target>
         <note>File: install-dev/theme/views/configure.php [Line: 67]</note>
       </trans-unit>
       <trans-unit id="2c3fc7088c5715d31d1f0a33d1e7c79c" approved="yes">

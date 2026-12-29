@@ -22,10 +22,20 @@
         <target state="final">%1$s rivillä %2$s tiedostossa %3$s</target>
         <note>File: admin-dev/themes/new-theme/template/error.tpl [Line: 11]</note>
       </trans-unit>
+      <trans-unit id="c4cb30b5b82b83b374d454c004b3194a" approved="yes">
+        <source>%error_message% - Language: %language_name%</source>
+        <target state="final">%error_message% - Kieli: %language_name%</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/macros.html.twig [Line: 196]</note>
+      </trans-unit>
       <trans-unit id="87ecb83d305a6af0e0438a0587e31de8" approved="yes">
         <source>%s is invalid.</source>
         <target state="final">%s on virheellinen.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/Supplier/SupplierType.php [Line: 138]</note>
+      </trans-unit>
+      <trans-unit id="1c4c6cc0c43756c723e1c9ebfc6748ab" approved="yes">
+        <source>%s is invalid. Please enter an integer between 0 and %s.</source>
+        <target state="final">%s on virheellinen. Anna kokonaisluku väliltä 0 - %s.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Customer/CustomerType.php [Line: 353]</note>
       </trans-unit>
       <trans-unit id="8f2569cb25ecb7b7540661a20ac65e68" approved="yes">
         <source>%s is invalid. Please enter an integer greater than %s.</source>
@@ -54,7 +64,7 @@
       </trans-unit>
       <trans-unit id="b2b0bd0f32c2dcb52c3e2feb24f33a31" approved="yes">
         <source>A PHP extension stopped the file upload</source>
-        <target state="final">PHP-laajennus pysähtyi tiedostoa lähetettäessä</target>
+        <target state="final">PHP-laajennus keskeytti tiedoston lähetyksen</target>
         <note>File: classes/Uploader.php [Line: 309]</note>
       </trans-unit>
       <trans-unit id="50b668816d2acbdb62484bb5ea5d25ab" approved="yes">
@@ -99,7 +109,7 @@
       </trans-unit>
       <trans-unit id="7cc92687130ea12abb80556681538001" approved="yes">
         <source>An error occurred during the image upload process.</source>
-        <target state="final">Aikana tapahtui virhe kuva upload.</target>
+        <target state="final">Kuvan lähetyksessä tapahtui virhe.</target>
         <note>File: modules/ps_imageslider/ps_imageslider.php [Line: 523]</note>
       </trans-unit>
       <trans-unit id="3fa720301fb9c9badc23c00c1e88b4f7" approved="yes">
@@ -147,6 +157,11 @@
         <target state="final">Virhe laadittaessa.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/TaxRulesGroupController.php [Line: 686]</note>
       </trans-unit>
+      <trans-unit id="abd6ba024a6de5f225469d315c338275" approved="yes">
+        <source>An error occurred while creating the object.</source>
+        <target state="final">Objektia luodessa tapahtui virhe.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/QuickAccessController.php [Line: 268]</note>
+      </trans-unit>
       <trans-unit id="7f290594963a303db17a5e21dc4cf0b7" approved="yes">
         <source>An error occurred while deleting the object.</source>
         <target state="final">Objektin poistamisen aikana tapahtui virhe.</target>
@@ -156,6 +171,11 @@
         <source>An error occurred while deleting this selection.</source>
         <target state="final">Virhe poistettaessa.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/CustomerService/OrderMessageController.php [Line: 229]</note>
+      </trans-unit>
+      <trans-unit id="e541ffe359f08b7e4ba16136ee27382b" approved="yes">
+        <source>An error occurred while saving.</source>
+        <target state="final">Tallennettaessa tapahtui virhe.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/CommonController.php [Line: 151]</note>
       </trans-unit>
       <trans-unit id="9764b5693aa5cfa087814309050c34ad" approved="yes">
         <source>An error occurred while toggling this selection.</source>
@@ -170,6 +190,16 @@
         <source>An error occurred while updating an object.</source>
         <target state="final">Objektin päivittäminen ei onnistunut.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Catalog/CatalogPriceRuleController.php [Line: 281]</note>
+      </trans-unit>
+      <trans-unit id="32f301ecad189ab63743501849b67991" approved="yes">
+        <source>An error occurred while updating the discount.</source>
+        <target state="final">Alennuksen päivittämisessä tapahtui virhe.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Catalog/DiscountController.php [Line: 386]</note>
+      </trans-unit>
+      <trans-unit id="ab5ef62aafa819b26b5f91fd582104e2" approved="yes">
+        <source>An error occurred while updating the object.</source>
+        <target state="final">Objektia päivittäessä tapahtui virhe.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/QuickAccessController.php [Line: 273]</note>
       </trans-unit>
       <trans-unit id="815e471ea2970db0b63b9b09feacc70f" approved="yes">
         <source>An error occurred while updating the status for an object.</source>
@@ -191,10 +221,55 @@
         <target state="final">Odottamaton virhe tapahtui.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/StateController.php [Line: 444]</note>
       </trans-unit>
+      <trans-unit id="e8ae00af8575f645bf6e4358f120cba3" approved="yes">
+        <source>An unexpected error occurred. [%type% code %code%]</source>
+        <target state="final">Tapahtui odottamaton virhe. [%type% koodi %code%]</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/PrestaShopAdminController.php [Line: 254]</note>
+      </trans-unit>
       <trans-unit id="5ab1978ae9ce868183a34316327be062" approved="yes">
         <source>An unexpected error occurred. [%type% code %code%]: %message%</source>
         <target state="final">Tapahtui odottamaton virhe. [%type% koodi %code%]: %message%</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/PrestaShopAdminController.php [Line: 243]</note>
+      </trans-unit>
+      <trans-unit id="e90b7d853212b37c8ebd277803a0b671" approved="yes">
+        <source>At least one product segment must be selected.</source>
+        <target state="final">Vähintään yksi tuotesegmentti on valittava.</target>
+        <note>File: src/Core/ConstraintValidator/DiscountProductSegmentValidator.php [Line: 35]</note>
+      </trans-unit>
+      <trans-unit id="fa7f44fdd62689c43d0f8f372ce5d1e5" approved="yes">
+        <source>Attribute color is invalid </source>
+        <target state="final">Attribuutin väri on virheellinen </target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Catalog/AttributeController.php [Line: 343]</note>
+      </trans-unit>
+      <trans-unit id="4496b5be6539dd817e80c50f5a52c949" approved="yes">
+        <source>Attribute group is invalid</source>
+        <target state="final">Attribuuttiryhmä on virheellinen</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Catalog/AttributeController.php [Line: 348]</note>
+      </trans-unit>
+      <trans-unit id="b6064b175aca1507103559599479a144" approved="yes">
+        <source>Attribute name is invalid</source>
+        <target state="final">Attribuutin nimi on virheellinen</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Catalog/AttributeController.php [Line: 338]</note>
+      </trans-unit>
+      <trans-unit id="e332bf6bafc5d3dc35a650b13e169728" approved="yes">
+        <source>Authorization not allowed for all stores.</source>
+        <target state="final">Valtuutus ei ole sallittu kaikille kaupoille.</target>
+        <note>File: src/PrestaShopBundle/EventListener/Admin/Context/ShopContextSubscriber.php [Line: 268]</note>
+      </trans-unit>
+      <trans-unit id="6e338cdc7323a043140583ef4d6555cd" approved="yes">
+        <source>Authorization not allowed for this group of stores.</source>
+        <target state="final">Valtuutus ei ole sallittu tälle kaupparyhmälle.</target>
+        <note>File: src/PrestaShopBundle/EventListener/Admin/Context/ShopContextSubscriber.php [Line: 280]</note>
+      </trans-unit>
+      <trans-unit id="4a907d14cc0943cc2d44515f07267f18" approved="yes">
+        <source>Authorization not allowed for this store context.</source>
+        <target state="final">Valtuutus ei ole sallittu tälle kauppakontekstille.</target>
+        <note>File: src/PrestaShopBundle/EventListener/Admin/Context/ShopContextSubscriber.php [Line: 286]</note>
+      </trans-unit>
+      <trans-unit id="96a01e03fa91cafcf72ee464ee7b718e" approved="yes">
+        <source>Authorization not allowed for this store.</source>
+        <target state="final">Valtuutus ei ole sallittu tälle kaupalle.</target>
+        <note>File: src/PrestaShopBundle/EventListener/Admin/Context/ShopContextSubscriber.php [Line: 274]</note>
       </trans-unit>
       <trans-unit id="ee77ea46b0c548ed60eadf31bdd68613" approved="yes">
         <source>Bad SQL query</source>
@@ -221,6 +296,21 @@
         <target state="final">Tiedostoa ei voi poistaa</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Catalog/Product/ImageController.php [Line: 316]</note>
       </trans-unit>
+      <trans-unit id="eb98c1e496a76fc9a930ed4731977498" approved="yes">
+        <source>Cannot generate email templates: %s.</source>
+        <target state="final">Ei voitu luoda sähköpostipohjia: %s.</target>
+        <note>File: classes/Language.php [Line: 1350]</note>
+      </trans-unit>
+      <trans-unit id="c1c3fb9e8ca710c7a958c50d03829415" approved="yes">
+        <source>Cannot generate emails because the Symfony container is unavailable.</source>
+        <target state="final">Sähköposteja ei voitu luoda, koska Symfony container ei ole käytettävissä.</target>
+        <note>File: classes/Language.php [Line: 1329]</note>
+      </trans-unit>
+      <trans-unit id="bf413509dac07690b304373338fc1149" approved="yes">
+        <source>Cannot open export file for writing</source>
+        <target state="final">Vientitiedostoa ei voitu avata kirjoittamista varten</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/SqlManagerController.php [Line: 464]</note>
+      </trans-unit>
       <trans-unit id="e07269088946aa33a280b8c05529b46c" approved="yes">
         <source>Cannot parse feed.</source>
         <target state="final">Ei voida parsia syötettä.</target>
@@ -240,6 +330,16 @@
         <source>Cannot scan root directory</source>
         <target state="final">Juurihakemistoa ei voi lukea</target>
         <note>File: classes/Meta.php [Line: 51]</note>
+      </trans-unit>
+      <trans-unit id="042b67d6d246fe6ddf24d6d5b3c7e511" approved="yes">
+        <source>Cannot send test email for layout %layout%</source>
+        <target state="final">Asettelun %layout% testisähköpostia ei voitu lähettää</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/Design/MailThemeController.php [Line: 326]</note>
+      </trans-unit>
+      <trans-unit id="0f411b3d0a4cca67f710f4b5d181154a" approved="yes">
+        <source>Cannot send test email for theme %theme% because it is not your current theme</source>
+        <target state="final">Testisähköpostia ei voida lähettää teemalle %theme%, koska se ei ole nykyinen teemasi</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/Design/MailThemeController.php [Line: 269]</note>
       </trans-unit>
       <trans-unit id="26c322633921fe508bb9a03de1124986" approved="yes">
         <source>Cannot translate emails body content</source>
@@ -321,6 +421,10 @@
         <target state="final">Kriittinen virhe: Moduulikansiota ei löydy.</target>
         <note>File: controllers/admin/AdminTranslationsController.php [Line: 1984]</note>
       </trans-unit>
+      <trans-unit id="c839647d452118c441886bd4e812caa5" approved="yes">
+        <source>Field not found.</source>
+        <target state="final">Kenttää ei löydy.</target>
+      </trans-unit>
       <trans-unit id="80034ab2323115584ed4c5b05e222f60" approved="yes">
         <source>File "%file%" cannot be created</source>
         <target state="final">Tiedostoa "%file%" ei voi luoda</target>
@@ -338,7 +442,7 @@
       </trans-unit>
       <trans-unit id="5dcea1234ac01d22f40ffc81d0bc4c2f" approved="yes">
         <source>File too large (limit of %s bytes).</source>
-        <target state="final">Liian suuri tiedosto (rajoitus %s bittiä).</target>
+        <target state="final">Liian suuri tiedosto (enintään %s tavua).</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Improve/Design/ThemeController.php [Line: 550]</note>
       </trans-unit>
       <trans-unit id="85fb1cf47b9543043438ba7ed901b626" approved="yes">
@@ -356,6 +460,21 @@
         <target state="final">Lahjaviestin sisältö on virheellinen</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/CartController.php [Line: 768]</note>
       </trans-unit>
+      <trans-unit id="6b2bd67e6f59d45845a496888d11260c" approved="yes">
+        <source>Graph module could not be loaded.</source>
+        <target state="final">Kaaviomoduulia ei voitu ladata.</target>
+        <note>File: controllers/admin/AdminStatsController.php [Line: 984]</note>
+      </trans-unit>
+      <trans-unit id="90ac55dafa8dbb3a4329ed3960402eef" approved="yes">
+        <source>Grid module could not be loaded.</source>
+        <target state="final">Taulukkomoduulia ei voitu ladata.</target>
+        <note>File: controllers/admin/AdminStatsController.php [Line: 1028]</note>
+      </trans-unit>
+      <trans-unit id="4dedf35a15365e00b8a151fc1daed3af" approved="yes">
+        <source>Image format not recognized, allowed format(s) is(are): .%s</source>
+        <target state="final">Kuvatiedoston muotoa ei tunnistettu. Sallitut muodot ovat: .%s</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/Design/ThemeController.php [Line: 539]</note>
+      </trans-unit>
       <trans-unit id="c8c0514e93ea92be8895754e128348a0" approved="yes">
         <source>Image format not recognized, allowed formats are: %s</source>
         <target state="final">Kuvatiedoston muotoa ei tunnistettu. Sallitut muodot ovat: %s</target>
@@ -365,6 +484,11 @@
         <source>Image format not recognized, allowed formats are: .gif, .jpg, .png</source>
         <target state="final">Kuvan tiedostotyyppiä ei tunnistettu, hyväksytyt tiedostopäätteet ovat: .gif, .jpg .png</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/CartController.php [Line: 762]</note>
+      </trans-unit>
+      <trans-unit id="43283dacb50e230ef54e32da2f6a1b95" approved="yes">
+        <source>Image format not recognized, allowed formats are: .gif, .jpg, .png, .svg, .avif</source>
+        <target state="final">Kuvan tiedostotyyppiä ei tunnistettu, hyväksytyt muodot ovat: .gif, .jpg, .png, .svg, .avif</target>
+        <note>File: modules/blockreassurance/controllers/admin/AdminBlockListingController.php [Line: 154]</note>
       </trans-unit>
       <trans-unit id="d01e90d69347d836d72fbae16abf2ad3" approved="yes">
         <source>Image format not recognized, allowed formats are: .gif, .jpg, .png, .webp</source>
@@ -431,6 +555,11 @@
         <target state="final">Virheellinen tieto</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Improve/Design/ThemeController.php [Line: 447]</note>
       </trans-unit>
+      <trans-unit id="ddb7f719baea8c9f335937b683e8f155" approved="yes">
+        <source>Invalid data supplied.</source>
+        <target state="final">Tiedot eivät kelpaa.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Address/AddressController.php [Line: 592]</note>
+      </trans-unit>
       <trans-unit id="e267d34972b3ab66b987fbad59fba513" approved="yes">
         <source>Invalid date format.</source>
         <target state="final">Virheellinen päiväyksen muoto.</target>
@@ -480,6 +609,11 @@
         <source>Link to database cannot be established: %s</source>
         <target state="final">Yhteyttä ei voi luoda tietokantaan: %s</target>
         <note>File: classes/db/DbMySQLi.php [Line: 54]</note>
+      </trans-unit>
+      <trans-unit id="25e49a9ca73fb59fa5fdb618f136ed48" approved="yes">
+        <source>Max file size allowed is "%s" bytes.</source>
+        <target state="final">Suurin sallittu tiedostokoko on "%s" tavua.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/CartController.php [Line: 755]</note>
       </trans-unit>
       <trans-unit id="23e0d4ecc25de9b2777fdaca3e2f3193" approved="yes">
         <source>Maximum depth: Invalid number.</source>
@@ -536,6 +670,11 @@
         <target state="final">salasana on pakollinen</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/Customer/CustomerType.php [Line: 135]</note>
       </trans-unit>
+      <trans-unit id="bc4b8805c947b08122f7cf67c8b7e7a3" approved="yes">
+        <source>Please enter a valid URL.</source>
+        <target state="final">Syötä kelvollinen URL-osoite.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Improve/Shipping/Carrier/GeneralSettings.php [Line: 119]</note>
+      </trans-unit>
       <trans-unit id="959c96ec640d353311dd9763d57daad6" approved="yes">
         <source>Please fill in all the required fields.</source>
         <target state="final">Täytä kaikki vaadittavat kentät</target>
@@ -560,9 +699,19 @@
         <source>Product price is invalid</source>
         <target state="final">Tuotteen hinta on virheellinen</target>
       </trans-unit>
+      <trans-unit id="fe3b8ef0ca123dc66a4fdc7fafba3c26" approved="yes">
+        <source>Product price is invalid.</source>
+        <target state="final">Tuotteen hinta on virheellinen.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Catalog/Product/ProductController.php [Line: 1499]</note>
+      </trans-unit>
       <trans-unit id="b64b49fceb6719b964e08084a3997eba" approved="yes">
         <source>Product price per unit is invalid</source>
         <target state="final">Tuotteen yksikköhinta on virheellinen</target>
+      </trans-unit>
+      <trans-unit id="74471fba5353d197ffffed4383391ccd" approved="yes">
+        <source>Product price per unit is invalid.</source>
+        <target state="final">Tuotteen yksikköhinta on virheellinen.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Catalog/Product/ProductController.php [Line: 1504]</note>
       </trans-unit>
       <trans-unit id="872d428c40b36bba9fc5fafaa76c6f22" approved="yes">
         <source>Property %1$s has a bad value (allowed values are: %2$s).</source>
@@ -608,6 +757,11 @@
         <source>Reply message is required</source>
         <target state="final">Viesti vaaditaan</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/CustomerService/ReplyToCustomerThreadType.php [Line: 42]</note>
+      </trans-unit>
+      <trans-unit id="876bf016176064bc6ef0cdfca73bdafb" approved="yes">
+        <source>Role(s) assigned to employee cannot be deleted</source>
+        <target state="final">Työntekijöihin liitettyjä rooleja ei voi poistaa</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ProfileController.php [Line: 294]</note>
       </trans-unit>
       <trans-unit id="e1f19b2938605ab0bdc64ba270815786" approved="yes">
         <source>Same product quantity is already in cart</source>
@@ -686,7 +840,7 @@
       </trans-unit>
       <trans-unit id="d2d0c6d9bcc804f2c59b8fc228dc671e" approved="yes">
         <source>The SSL domain is not valid.</source>
-        <target state="final">SSL-domain ei ole käytössä.</target>
+        <target state="final">SSL-verkkotunnus ei ole kelvollinen.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/ShopParameters/TrafficSeo/Meta/MetaSettingsShopUrlsFormDataProvider.php [Line: 98]</note>
       </trans-unit>
       <trans-unit id="e6c1e151f2554afad6c0d551046650e8" approved="yes">
@@ -706,7 +860,7 @@
       </trans-unit>
       <trans-unit id="84e4970c5c35731ac7084f09ca0a77cd" approved="yes">
         <source>The email address is invalid.</source>
-        <target state="final">Sähköposti kelpaa</target>
+        <target state="final">Sähköpostiosoite on virheellinen.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/CustomerService/CustomerThread/ForwardCustomerThreadType.php [Line: 61]</note>
       </trans-unit>
       <trans-unit id="2086311c1fd24419e3286804f69db13e" approved="yes">
@@ -714,10 +868,25 @@
         <target state="final">Sähköpostiosoite on jo käytössä, ole hyvä ja käytä toista</target>
         <note>File: classes/Customer.php [Line: 369]</note>
       </trans-unit>
+      <trans-unit id="111ca1faaef531298d7dfb58ac45644e" approved="yes">
+        <source>The expiration date must be after start date</source>
+        <target state="final">Päättymispäivän on oltava alkamispäivän jälkeen</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Discount/DiscountPeriodType.php [Line: 35]</note>
+      </trans-unit>
+      <trans-unit id="bc59794bf2e27147861f4014fb25ffe7" approved="yes">
+        <source>The field "%field%" cannot be longer than %limit% characters.</source>
+        <target state="final">Kenttä "%field%" ei voi olla pidempi kuin %limit% merkkiä.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/AdminAPIController.php [Line: 318]</note>
+      </trans-unit>
       <trans-unit id="2782e6f430c2658c79aecfcecdc0d0e8" approved="yes">
         <source>The field %field_name% is required at least in %lang%.</source>
         <target state="final">Kenttä %field_name% vaaditaan ainakin kielessä %lang%.</target>
         <note>File: classes/controller/AdminController.php [Line: 3631]</note>
+      </trans-unit>
+      <trans-unit id="7c67bd3f540cf0ec5e7346bcea963013" approved="yes">
+        <source>The field %field_name% is required at least in your default language.</source>
+        <target state="final">Kenttä %field_name% vaaditaan ainakin oletuskielelläsi.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Product/Details/FeatureValueType.php [Line: 64]</note>
       </trans-unit>
       <trans-unit id="708e8bb5546888ed29df354fa76fb962" approved="yes">
         <source>The field is invalid. Please enter a positive integer.</source>
@@ -744,6 +913,11 @@
         <target state="final">Lataamasi tiedosto on %2$d kt, mikä on suurempi kuin sallittu %1$d kt.</target>
         <note>File: classes/webservice/WebserviceSpecificManagementAttachments.php [Line: 338]</note>
       </trans-unit>
+      <trans-unit id="69468dd9222a2f7c9630338f3399a8ef" approved="yes">
+        <source>The form contains errors. Please fix them and save again.</source>
+        <target state="final">Lomakkeessa on virheitä. Korjaa ne ja tallenna uudelleen.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Catalog/DiscountController.php [Line: 376]</note>
+      </trans-unit>
       <trans-unit id="2674ff1d6f5ff826dae13cd4db1ca9b0" approved="yes">
         <source>The length of property %1$s is currently %2$d chars. It must be between %3$d and %4$d chars.</source>
         <target state="final">Ominaisuuden %1$s pituus on %2$d merkkiä. Pituuden tulee olla välillä %3$d ja %4$d merkkiä.</target>
@@ -768,6 +942,11 @@
         <source>The option selected in the %s field is invalid.</source>
         <target state="final">%s kenttään valittu vaihtoehto ei käy.</target>
         <note>File: classes/controller/AdminController.php [Line: 1517]</note>
+      </trans-unit>
+      <trans-unit id="7a9297dee3c09f4cd95c34f371812fca" approved="yes">
+        <source>The page you're looking for could not be found. This might be due to a typo in the URL, an outdated link, or because the page was part of a module that is no longer installed.</source>
+        <target state="final">Etsimääsi sivua ei löytynyt. Syynä voi olla kirjoitusvirhe URL-osoitteessa, vanhentunut linkki tai se, että sivu kuului moduuliin, jota ei ole enää asennettu.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Error/error404.html.twig [Line: 30]</note>
       </trans-unit>
       <trans-unit id="4094e2b5b97c257c5805be4554a7e589" approved="yes">
         <source>The password doesn't meet the password policy requirements.</source>
@@ -794,6 +973,11 @@
         <target state="final">Valittu ajanjakso ei ole pätevä.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/Product/Pricing/SpecificPriceType.php [Line: 140]</note>
       </trans-unit>
+      <trans-unit id="b9858844487d4453664143257f104266" approved="yes">
+        <source>The selected default page is not accessible by the selected profile.</source>
+        <target state="final">Valittu oletussivu ei ole valitun profiilin käytettävissä.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/EmployeeController.php [Line: 481]</note>
+      </trans-unit>
       <trans-unit id="1348633590e241b276cdbb7ceaeb8295" approved="yes">
         <source>The selected value belongs to another feature.</source>
         <target state="final">Valittu arvo kuuluu toiseen ominaisuuteen.</target>
@@ -816,7 +1000,7 @@
       </trans-unit>
       <trans-unit id="6e9550e40cc317663fbe81e759d098e8" approved="yes">
         <source>The uploaded file is too large.</source>
-        <target state="final">Lähetetty kuva on liian suuri.</target>
+        <target state="final">Lähetetty tiedosto on liian suuri.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Improve/Design/Theme/ImportThemeType.php [Line: 89]</note>
       </trans-unit>
       <trans-unit id="f8fe8cba1625eaf8e5c253b041d57dbd" approved="yes">
@@ -841,13 +1025,22 @@
       </trans-unit>
       <trans-unit id="23a61fdb216b255d81b0d49ca1abb8a4" approved="yes">
         <source>There are %d warnings.</source>
-        <target state="final">Täällä on %d varoitusta.</target>
+        <target state="final">%d varoitusta.</target>
         <note>File: admin-dev/themes/new-theme/template/components/layout/warning_messages.tpl [Line: 10]</note>
+      </trans-unit>
+      <trans-unit id="ab005f5caefd8f9f1481d2c303503091" approved="yes">
+        <source>There is no fulfilled shipment to download</source>
+        <target state="final">Ei lähetetyksi merkittyjä lähetyksiä ladattavaksi</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 389]</note>
       </trans-unit>
       <trans-unit id="48524477f4f52618e4ab9f1f6fb1d1a8" approved="yes">
         <source>This association has too many elements.</source>
         <target state="final">Tällä yhdistelmällä on liian monta elementtiä.</target>
         <note>File: classes/AddressFormat.php [Line: 158]</note>
+      </trans-unit>
+      <trans-unit id="fdd0f930eba8bb3e975eaeb7e8036ec2" approved="yes">
+        <source>This cart rule code is already used</source>
+        <target state="final">Tämä ostoskorisäännön koodi on jo käytetty.</target>
       </trans-unit>
       <trans-unit id="47be00818e1acd46db0092d6586204cf" approved="yes">
         <source>This class name does not exist.</source>
@@ -856,13 +1049,18 @@
       </trans-unit>
       <trans-unit id="8fb7465fec179740502812519d1a8182" approved="yes">
         <source>This domain is not valid.</source>
-        <target state="final">Tämä verkkotunnus ei ole käytössä.</target>
+        <target state="final">Tämä verkkotunnus ei ole kelvollinen.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/ShopParameters/TrafficSeo/Meta/MetaSettingsShopUrlsFormDataProvider.php [Line: 90]</note>
       </trans-unit>
       <trans-unit id="dada2d58c67cca61c8e6daeb0e4c79bb" approved="yes">
         <source>This field cannot be empty.</source>
         <target state="final">Tämä kenttä ei voi olla tyhjä.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Sell/Supplier/SupplierType.php [Line: 312]</note>
+      </trans-unit>
+      <trans-unit id="ce09b68fe980afcd2181771fe3bf5b31" approved="yes">
+        <source>This field cannot be longer than %limit% characters</source>
+        <target state="final">Tämän kentän maksimipituus on %limit% merkkiä</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Type/ChangePasswordType.php [Line: 161]</note>
       </trans-unit>
       <trans-unit id="3f19c85aaf117e786e30ce2d7f2c018f" approved="yes">
         <source>This field cannot be longer than %limit% characters (incl. HTML tags)</source>
@@ -874,15 +1072,40 @@
         <target state="final">Tämän kentän maksimipituus on %limit% merkkiä.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Type/FormattedTextareaType.php [Line: 67]</note>
       </trans-unit>
+      <trans-unit id="1a668ad0d1d7a5623d2710d2517bbdd1" approved="yes">
+        <source>This field cannot be shorter than %limit% characters</source>
+        <target state="final">Tämän kentän minimipituus on %limit% merkkiä</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Type/ChangePasswordType.php [Line: 147]</note>
+      </trans-unit>
+      <trans-unit id="24e70577722f76a8245415c0a344b96c" approved="yes">
+        <source>This field is invalid</source>
+        <target state="final">Kenttä ei kelpaa</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Address/CustomerAddressType.php [Line: 104]</note>
+      </trans-unit>
+      <trans-unit id="1cf26a08db6ef9cd67be91523c68ab6a" approved="yes">
+        <source>This field is invalid, it must contain numeric values</source>
+        <target state="final">Tämä kenttä on virheellinen, sen on sisällettävä numeerisia arvoja</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/CancelProductType.php [Line: 56]</note>
+      </trans-unit>
       <trans-unit id="5d332d96e4a2c480629c66ec0e0b9715" approved="yes">
         <source>This field is invalid.</source>
         <target state="final">Tämän kentän arvo on virheellinen.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Type/ApeType.php [Line: 35]</note>
       </trans-unit>
+      <trans-unit id="0511ee0d41117aa7b4abaaf102aa513d" approved="yes">
+        <source>This field is required</source>
+        <target state="final">Tämä kenttä on pakollinen.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Sell/Order/CreditSlip/GeneratePdfByDateType.php [Line: 32]</note>
+      </trans-unit>
       <trans-unit id="9303c9bd4f8178680dc382adbfcd62af" approved="yes">
         <source>This field is required.</source>
-        <target state="final">Kenttä  on pakollinen.</target>
+        <target state="final">Kenttä on pakollinen.</target>
         <note>File: src/PrestaShopBundle/Form/Admin/Configure/AdvancedParameters/Webservice/WebserviceKeyType.php [Line: 85]</note>
+      </trans-unit>
+      <trans-unit id="257ec95a959075f6af07ab976e07e87c" approved="yes">
+        <source>This field must be between %min% and %max%</source>
+        <target state="final">Tämän kentän arvon on oltava välillä %min% - %max%.</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Improve/Design/ImageSettings/ImageTypeType.php [Line: 79]</note>
       </trans-unit>
       <trans-unit id="e0a602c130d12d57cd4ca2a8b9240917" approved="yes">
         <source>This file must be writable:</source>
@@ -933,6 +1156,16 @@
         <source>This property does not exist in the class or is forbidden.</source>
         <target state="final">Tätä ominaisuutta ei löydy luokasta (class) tai se on estetty.</target>
         <note>File: classes/AddressFormat.php [Line: 131]</note>
+      </trans-unit>
+      <trans-unit id="0b23d15a0490ea1b57d347923236bde8" approved="yes">
+        <source>This value for "%field%" is already used and must be unique.</source>
+        <target state="final">Arvo kentälle "%field%" on jo käytössä ja sen on oltava yksilöllinen.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/AdminAPIController.php [Line: 282]</note>
+      </trans-unit>
+      <trans-unit id="a5d028cb6593937f07a5b50b210fc78d" approved="yes">
+        <source>This value should be greater than %value%</source>
+        <target state="final">Tämän arvon tulee olla isompi kuin %value%</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Improve/International/Currencies/CurrencyType.php [Line: 192]</note>
       </trans-unit>
       <trans-unit id="844ca4e119500cc9f8683704324a7e8e" approved="yes">
         <source>This value should be greater than or equal to %value%</source>
@@ -1009,6 +1242,11 @@
         <target state="final">Tätä tuotetta ei voi poistaa.</target>
         <note>File: classes/controller/AdminController.php [Line: 1125]</note>
       </trans-unit>
+      <trans-unit id="171460399d524a507ddf20a4c37275fa" approved="yes">
+        <source>You cannot delete your own role</source>
+        <target state="final">Et voi poistaa omaa rooliasi</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Configure/AdvancedParameters/ProfileController.php [Line: 299]</note>
+      </trans-unit>
       <trans-unit id="fd44c173b6a7897151a978b9015fec76" approved="yes">
         <source>You cannot disable the Main URL.</source>
         <target state="final">Et voi disabloida pääosoitetta (URL).</target>
@@ -1018,6 +1256,11 @@
         <source>You cannot edit the price of a product that no longer exists in your catalog.</source>
         <target state="final">Et voi muuttaa tuotteen hintaa, koska sitä ei enää ole luettelossasi.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Sell/Order/OrderController.php [Line: 2453]</note>
+      </trans-unit>
+      <trans-unit id="cc113ee155fdb3b844b7e95a864910ab" approved="yes">
+        <source>You do not have permission to access this page or perform this action. If you believe this is an error, please ask your shop administrator to grant you the necessary permissions.</source>
+        <target state="final">Sinulla ei ole oikeutta avata tätä sivua tai suorittaa tätä toimintoa. Jos uskot tämän olevan virhe, pyydä kauppasi ylläpitäjää myöntämään sinulle tarvittavat oikeudet.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Error/error403.html.twig [Line: 29]</note>
       </trans-unit>
       <trans-unit id="d8d4c3b79181fdcca8cb5159208fa56a" approved="yes">
         <source>You do not have permission to add this.</source>
@@ -1031,8 +1274,13 @@
       </trans-unit>
       <trans-unit id="11a257a80f8c8d76132470b171de6795" approved="yes">
         <source>You do not have permission to delete this.</source>
-        <target state="final">Ei oikeuttaa poistaa.</target>
+        <target state="final">Sinulla ei ole oikeutta poistaa tätä.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/FrameworkBundleAdminController.php [Line: 455]</note>
+      </trans-unit>
+      <trans-unit id="d3898eaa73cd333af874808eb0dbf13c" approved="yes">
+        <source>You do not have permission to do this</source>
+        <target state="final">Sinulla ei ole oikeutta tehdä tätä</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Error/error403.html.twig [Line: 25]</note>
       </trans-unit>
       <trans-unit id="1bdd228669c9dd995eb664737e60786e" approved="yes">
         <source>You do not have permission to edit this.</source>
@@ -1074,6 +1322,11 @@
         <target state="final">Tarvitset ainakin yhden objektin.</target>
         <note>File: classes/controller/AdminController.php [Line: 3963]</note>
       </trans-unit>
+      <trans-unit id="b3f69fdbd12765a4667492d013ea3d81" approved="yes">
+        <source>You need permission to edit this.</source>
+        <target state="final">Tarvitset oikeudet muokataksesi tätä.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/CurrencyController.php [Line: 378]</note>
+      </trans-unit>
       <trans-unit id="f759990f130f580695eae63e25558461" approved="yes">
         <source>Your Zip/Postal code is incorrect.</source>
         <target state="final">Postinumerosi on virheellinen.</target>
@@ -1111,7 +1364,7 @@
       </trans-unit>
       <trans-unit id="ee66f9c9930cb33d2a5dde9b240d3f7e" approved="yes">
         <source>is required.</source>
-        <target state="final">Vaadittu</target>
+        <target state="final">on pakollinen.</target>
         <note>File: classes/ObjectModel.php [Line: 1353]</note>
       </trans-unit>
     </body>
