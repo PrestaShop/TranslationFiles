@@ -2,6 +2,16 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
   <file original="Admin.International.Notification.xlf" source-language="en" target-language="fi" datatype="plaintext">
     <body>
+      <trans-unit id="d51f13fb7e04f0002b08f14370e565a9" approved="yes">
+        <source>%currency% is the default currency for shop %shop_name%, and therefore cannot be disabled</source>
+        <target state="final">%currency% on oletusvaluutta kaupassa %shop_name% ja siksi sitä ei voi poistaa käytöstä</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/CurrencyController.php [Line: 543]</note>
+      </trans-unit>
+      <trans-unit id="0bb1c64dda8dcd3473e0eee6c06c8a4e" approved="yes">
+        <source>%currency% is the default currency for shop %shop_name%, and therefore cannot be removed from shop association</source>
+        <target state="final">Kaupan %shop_name% oletusvaluutta on %currency%, eikä sitä voi poistaa kaupan valuutoista.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/CurrencyController.php [Line: 535]</note>
+      </trans-unit>
       <trans-unit id="bbfb7a636f839052067cc86c39fa595a" approved="yes">
         <source>%limit% for suhosin.post.max_vars.</source>
         <target state="final">%limit% muuttujalle suhosin.post.max_vars.</target>
@@ -112,6 +122,11 @@
         <target state="final">Tapahtui virhe asennettaessa moduulia: %s</target>
         <note>File: classes/LocalizationPack.php [Line: 480]</note>
       </trans-unit>
+      <trans-unit id="0c61fa91c77d83697b433553ae0f9669" approved="yes">
+        <source>An error occurred while processing the email template.</source>
+        <target state="final">Sähköpostipohjan prosessoinnissa tapahtui virhe.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/EmailBodyTranslationController.php [Line: 167]</note>
+      </trans-unit>
       <trans-unit id="28194875b1f41da98a320b0c31e658a2" approved="yes">
         <source>An error occurred while setting the units.</source>
         <target state="final">Yksiköiden asettamisessa tapahtui virhe.</target>
@@ -126,6 +141,11 @@
         <source>Apache mod_security is activated on your server. This could result in some Bad Request errors</source>
         <target state="final">Apache mod_security on aktivoitu palvelimellasi. Tästä voi aiheutua Virheellinen pyyntö -virheitä</target>
         <note>File: admin-dev/themes/default/template/controllers/translations/helpers/view/translation_modules.tpl [Line: 31]</note>
+      </trans-unit>
+      <trans-unit id="7a73c9567905bf2d6e7021d643c57638" approved="yes">
+        <source>Are you sure you want to clear this address format?</source>
+        <target state="final">Haluatko varmasti tyhjentää tämän osoitemuodon?</target>
+        <note>File: src/PrestaShopBundle/Form/Admin/Improve/International/Locations/AddressFormatType.php [Line: 208]</note>
       </trans-unit>
       <trans-unit id="708526e44bef1d8fcd0d67ddf61044d5" approved="yes">
         <source>Are you sure you want to restore the default address format for this country?</source>
@@ -207,6 +227,11 @@
         <target state="final">Hakemistoa "%folder%" ei voi luoda</target>
         <note>File: controllers/admin/AdminTranslationsController.php [Line: 1494]</note>
       </trans-unit>
+      <trans-unit id="25315acb1e5d59f1a4c36e6ecc776960" approved="yes">
+        <source>Email template "%template%" has been successfully updated.</source>
+        <target state="final">Sähköpostipohja "%template%" on päivitetty onnistuneesti.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/EmailBodyTranslationController.php [Line: 99]</note>
+      </trans-unit>
       <trans-unit id="5dc4babbd10d00e89d8e46a12942d394" approved="yes">
         <source>Empty string found, please edit: "%file%"</source>
         <target state="final">Löytyi tyhjä merkkijono, muokkaa tiedostoa "%file%"</target>
@@ -236,6 +261,16 @@
         <source>Fatal error: ISO code is not correct</source>
         <target state="final">Kriittinen virhe: ISO-koodi ei ole oikein</target>
         <note>File: src/Adapter/Language/LanguagePackInstaller.php [Line: 52]</note>
+      </trans-unit>
+      <trans-unit id="0e650556590ce8d7a52192d1c09c300d" approved="yes">
+        <source>If you switch from a single-language shop to a multi-language setup, be aware that URLs may change depending on your URL settings.</source>
+        <target state="final">Jos vaihdat yksikielisestä kaupasta monikieliseen asetukseen, huomaa, että URL-osoitteet voivat muuttua URL-asetustesi mukaan.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/International/Language/index.html.twig [Line: 31]</note>
+      </trans-unit>
+      <trans-unit id="998a2f89496b1cd62631d9e4e70e35da" approved="yes">
+        <source>Important information regarding languages:</source>
+        <target state="final">Tärkeää tietoa kielistä:</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/International/Language/index.html.twig [Line: 28]</note>
       </trans-unit>
       <trans-unit id="53802fa30d7e83f77eccfa376c33e6fa" approved="yes">
         <source>Importing a new language may fail without the OpenSSL module. Please enable "openssl.so" on your server configuration.</source>
@@ -347,6 +382,11 @@
         <target state="final">Ei veroa</target>
         <note>File: classes/tax/TaxRulesGroup.php [Line: 143]</note>
       </trans-unit>
+      <trans-unit id="cc7b31ac2b238048ae496e9e7a3928f7" approved="yes">
+        <source>Only active languages are available to customers in the front office. You can still edit content in disabled languages in the back office - it just won't be visible to customers until the language is activated.</source>
+        <target state="final">Asiakkaat voivat käyttää kaupan julkisella puolella vain aktiivisia kieliä. Voit silti muokata sisältöä käytöstä poistetuilla kielillä hallintapaneelissa - sisältö ei vain näy asiakkaille ennen kuin kieli otetaan käyttöön.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/International/Language/index.html.twig [Line: 30]</note>
+      </trans-unit>
       <trans-unit id="32308f335c5aca97078cb283ce88f9d3" approved="yes">
         <source>Oops... it looks like this ISO code already exists. If you are: [1][2]trying to create an alternative currency, you must type a different ISO code[/2][2]trying to modify the currency with ISO code %isoCode%, make sure you did not check the creation box[/2][/1]</source>
         <target state="final">Hups... näyttää siltä, että tämä ISO koodi on jo käytössä. Jos: [1][2]yrität luoda vaihtoehtoista valuuttaa, sinun on annettava toinen ISO koodi[/2][2]yrität muokata ISO koodin valuuttaa %isoCode%, niin varmista, että et rastittanut luonti valintaruutua[/2][/1]</target>
@@ -391,6 +431,16 @@
         <source>The Zip/Postal code is invalid. It must be typed as follows: %format% for %country%.</source>
         <target state="final">Postinumero on virheellinen. Sen tulee olla muodossa: %format% - %country%.</target>
         <note>File: controllers/admin/AdminTaxRulesGroupController.php [Line: 454]</note>
+      </trans-unit>
+      <trans-unit id="1dd03f15498f4fea8aa9e993f5ecaea0" approved="yes">
+        <source>The email template content is invalid. JavaScript is not allowed in HTML email templates.</source>
+        <target state="final">Sähköpostipohjan sisältö on virheellinen. JavaScript ei ole sallittua HTML-sähköpostipohjissa.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/EmailBodyTranslationController.php [Line: 162]</note>
+      </trans-unit>
+      <trans-unit id="ca01d4f77bfecf1b02f4911fae4d311e" approved="yes">
+        <source>The email template was not found.</source>
+        <target state="final">Sähköpostipohjaa ei löytynyt.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/EmailBodyTranslationController.php [Line: 157]</note>
       </trans-unit>
       <trans-unit id="7e093dcb7a9f75c8124b2adc265c5302" approved="yes">
         <source>The geolocation database is unavailable.</source>
@@ -442,6 +492,11 @@
         <target state="final">Tätä %type_content% tiedostotunnistetta ei hyväksytä.</target>
         <note>File: controllers/admin/AdminTranslationsController.php [Line: 1464]</note>
       </trans-unit>
+      <trans-unit id="9c2e0751b2731096ec18835c0660777a" approved="yes">
+        <source>This ISO code already exists. You cannot create two countries with the same ISO code.</source>
+        <target state="final">ISO-koodi on jo olemassa. Et voi luoda kahta maata samalla ISO-koodilla.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/CountryController.php [Line: 398]</note>
+      </trans-unit>
       <trans-unit id="e07a23e507642ef04f449a7a78f59d38" approved="yes">
         <source>This ISO code already exists.You cannot create two countries with the same ISO code.</source>
         <target state="final">ISO-koodi löytyy ennestään. Et voi luoda kahta maata samalla ISO-koodilla.</target>
@@ -487,6 +542,11 @@
         <target state="final">Varoitus! Hosting-palveluntarjoajasi käyttää Suhosin-patchia PHP:lla, joka rajoittaa kenttien määrää:</target>
         <note>File: admin-dev/themes/default/template/controllers/translations/helpers/view/translation_modules.tpl [Line: 37]</note>
       </trans-unit>
+      <trans-unit id="9fa7b75242d26a7b5fd7636bc3c1ead7" approved="yes">
+        <source>When you delete a language, all content for all objects related to that language will be permanently removed from the database.</source>
+        <target state="final">Kun poistat kielen, kaikkien siihen kieleen liittyvien kohteiden sisältö poistetaan pysyvästi tietokannasta.</target>
+        <note>File: src/PrestaShopBundle/Resources/views/Admin/Improve/International/Language/index.html.twig [Line: 32]</note>
+      </trans-unit>
       <trans-unit id="cc83a240095b0a0b6e1840bb7d43830c" approved="yes">
         <source>When you delete a language, all related translations in the database will be deleted.</source>
         <target state="final">Kun kieli poistetaan, kaikki siihen viittaavat käännökset tietokannassa poistetaan.</target>
@@ -495,6 +555,11 @@
         <source>You cannot change the status of the default language.</source>
         <target state="final">Oletuskielen tilaa ei voi vaihtaa.</target>
         <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/LanguageController.php [Line: 381]</note>
+      </trans-unit>
+      <trans-unit id="d0dc7a168a56734956e8a52f37d6c2fe" approved="yes">
+        <source>You cannot delete the default country of a store.</source>
+        <target state="final">Kaupan oletusmaata ei voi poistaa.</target>
+        <note>File: src/PrestaShopBundle/Controller/Admin/Improve/International/CountryController.php [Line: 409]</note>
       </trans-unit>
       <trans-unit id="8246d0c794e7db090587c4797b2a234f" approved="yes">
         <source>You cannot delete the default currency</source>
